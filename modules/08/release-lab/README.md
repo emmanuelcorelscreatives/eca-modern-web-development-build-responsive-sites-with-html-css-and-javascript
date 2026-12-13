@@ -10,7 +10,7 @@ L47's workflow and L49's Netlify example are separate again. No host, account, r
 
 ## Prerequisites and local route
 
-Use Node.js 22+ and Python 3 (standard library); no installations or network needed. The actual candidate subtree is [`project/site/`](../../../project/README.md). It has `index.html`, `services.html`, `about.html`, `contact.html`, assets, modules and synthetic `data/services.json`. There is **no build command** and no generated `dist/`. Do not assume the whole course repository is publishable or publish private evidence/test dependencies.
+Use Node.js 22+ for the preview and Python 3 (standard library) for L41 packaging. Start with either a Git checkout or the extracted **complete course materials ZIP**; the ZIP has no Git history. Keep `RESOURCE-MAP.json`, `project/site/`, and this lab in their original relative locations. With those tools already available, no installation or network is needed for the local exercise. The actual candidate subtree is [`project/site/`](../../../project/README.md). It has `index.html`, `services.html`, `about.html`, `contact.html`, assets, modules and synthetic `data/services.json`. There is **no build command** and no generated `dist/`. Do not assume the whole course repository is publishable or publish private evidence/test dependencies.
 
 In this directory run `node preview.mjs`. Open the printed URL ending **`/practice-project/`**. The read-only preview binds only an OS-selected loopback port. Stop with Ctrl+C. It deliberately does **not** serve `/` or silently fall back to the home page, so a root-absolute path cannot look correct accidentally. This tests a project-prefix layout, not GitHub's real hosting behavior.
 
@@ -18,9 +18,16 @@ Run `node --test check.test.mjs` here for focused member-byte/path checks. These
 
 ## L41 · Prepare, inspect, distinguish identity
 
-Exercise: from this directory run `python3 prepare.py /path/to/your/new-private-artifact-directory`. Choose a **new directory outside the repository** that you own; never reuse a populated directory. The command fails rather than overwriting it. It writes `site-1.1.0.zip` and `artifact-record.json`; the latter belongs with your private review notes, **not** inside the public archive. It records source HEAD/tree, current Git status, exact member paths/sizes/hashes and archive hash, then reads back every member. Working-tree status must be considered: a commit identifier alone cannot describe uncommitted bytes.
+Choose the preparation command for your copy. Run it from this directory and use a **new output directory outside the course folder** that you own:
 
-Expected: 12 static members, top-level **index.html**, no enclosing `project/`, `site/` or `dist/`, no node_modules, records or credentials. Open the ZIP to verify. Compare its manifest to the site tree. The script reads the actual candidate; it does not build one or choose a historical known-good release. A second attempt at the same destination should fail without changing it.
+| Your copy | Command | What the record can identify |
+| --- | --- | --- |
+| Complete course materials ZIP, extracted without Git history | `python3 prepare-download.py /path/to/new-artifact-directory` | The unchanged shipped site, verified against the included `RESOURCE-MAP.json` file list and hashes. Git revision/tree are blank; the matching manifest is not a signature or deployment receipt. |
+| Git checkout | `python3 prepare.py /path/to/new-artifact-directory` | HEAD/tree, working-tree status and exact member paths, sizes and hashes. Review any changes: a commit identifier alone does not describe uncommitted bytes. |
+
+Both commands write `site-1.1.0.zip` and `artifact-record.json`; keep the record with your notes, **not** inside the candidate ZIP. Both verify the written archive and refuse to overwrite an existing output directory. The download command rejects missing, extra or modified site files; use a fresh full extraction if that check fails. It is for the supplied practice candidate, not for packaging edits to an unrelated site.
+
+Expected: **12 static members**, with **index.html at the top level** and no enclosing `project/`, `site/` or `dist/`. Open the ZIP and compare its members to the record. No dependencies, notes or credentials belong in the archive. A second attempt at the same output directory should fail without changing it. Neither route builds the site, uploads it, or identifies a previous known-good release.
 
 Worked adaptation of the original `release-runbook.txt`:
 
@@ -42,6 +49,8 @@ Complete a private copy of the original runbook before any real release. Recheck
 ## L42 · Review the exact files, not an imagined deployment
 
 Copy the original quality checklist outside the publishing folder and use [quality-inputs.md](quality-inputs.md). Record date, browser/version, printed local URL, reviewed full Git commit, release label and actual observations. Mark each PASS / FAIL / UNVERIFIED; required missing evidence means BLOCKED. A clean `git status --short`, `git branch --show-current` and `git rev-parse HEAD` are useful identity checks, not deployment evidence.
+
+A downloaded ZIP can run the local prefix rehearsal, but has no Git branch or revision to record. Leave those identity fields blank for that rehearsal; do not initialize Git just to supply a made-up release identity.
 
 **Real prerequisite gap:** current `project/site/` is nested. GitHub Pages branch publishing permits a chosen branch's **root or `/docs`**, not an arbitrary `/project/site` setting. Do not select the root of this whole course repository and expect this subtree to become the home page. Before an authorized branch deployment, the project owner must prepare a separate reviewed publishing layout/branch/repository with these static files at its root or `/docs`, preserve a byte manifest and repeat checks against that exact revision. This companion does not change branches, add a workflow, copy files into shared paths or push. The local prefix route is necessary path practice but does not solve that missing configuration.
 

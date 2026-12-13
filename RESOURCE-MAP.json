@@ -973,11 +973,15 @@
       "files": [
         {
           "path": "modules/08/release-lab/README.md",
-          "sha256": "03bd8748a229f6ec238b79a10e75f6f0c2d0662531d3822821ef304e914d2adc"
+          "sha256": "fea47aec8c3debc68590f5ed825ff2f528f29b7cb039959f1b82566d3851f084"
         },
         {
           "path": "modules/08/release-lab/check.test.mjs",
           "sha256": "162c80d82686d82a8a9f8437d1e0d8759eb0017491d6a9758e334133997a3801"
+        },
+        {
+          "path": "modules/08/release-lab/prepare-download.py",
+          "sha256": "a45ded4c1d585d69225e93c3f64496807ab4f77c0e32b267de909dc9effc614a"
         },
         {
           "path": "modules/08/release-lab/prepare.py",

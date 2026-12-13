@@ -1,0 +1,12 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 36: Guided build: API-driven content
+Resource: Local listing checks
+Purpose: Repeatable checks that distinguish simulated content from a request to the supplied service.
+
+1. From the directory containing services.html, run: python3 -m http.server 8000 --bind 127.0.0.1
+   Windows with the Python launcher: py -m http.server 8000 --bind 127.0.0.1
+2. Open http://127.0.0.1:8000/services.html. With mode set to fixture, check for the two sample cards, the simulated count, and the visible simulated-data label. This checks the fixture path, not API availability.
+3. Temporarily set serviceFixture.services to []. Reload. Check for an empty list, the no-services message, and the simulated-data label. Restore both fixture entries.
+4. Temporarily set mode to api and endpoint to ./missing-services.json. Reload. Check for the error message, Try again button, no fixture cards, and no simulated-data label. Restore the local-test configuration afterward.
+5. Record the supplied endpoint without a secret in browser code. Switch to api mode, then check the actual request address, status, and response in the browser Network panel. Check that accepted services become cards; a valid empty collection produces the empty message; an unusable response produces the error message. Do not describe a fixture result as a live-service result.
+
+Verified course plan date: 2026-11-03

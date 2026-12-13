@@ -1,0 +1,39 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 31: Challenge and review: DOM and persistent preferences
+Resource: preference-corruption-commands.txt
+Purpose: Provide copyable local-server and browser Console commands for reproducing and verifying the storage cases.
+
+LOCAL SERVER
+
+macOS or Linux:
+python3 -m http.server 8000
+
+Windows:
+py -m http.server 8000
+
+Project page:
+http://localhost:8000/services.html
+
+BROWSER CONSOLE TEST VALUES
+
+Inspect the current value:
+localStorage.getItem("business-site.preferences")
+
+Write a valid Compact preference:
+localStorage.setItem("business-site.preferences", '{"version":1,"cardDensity":"compact"}')
+
+Write malformed JSON with a missing closing brace:
+localStorage.setItem("business-site.preferences", '{"version":1,"cardDensity":"compact"')
+
+Write valid JSON with an unsupported cardDensity:
+localStorage.setItem("business-site.preferences", '{"version":1,"cardDensity":"dense"}')
+
+Write the valid default preference:
+localStorage.setItem("business-site.preferences", '{"version":1,"cardDensity":"comfortable"}')
+
+Remove the preference key:
+localStorage.removeItem("business-site.preferences")
+
+After setting each test value, reload:
+http://localhost:8000/services.html
+
+Verified course plan date: 2026-11-03

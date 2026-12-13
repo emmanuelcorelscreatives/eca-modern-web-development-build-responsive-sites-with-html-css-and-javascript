@@ -1,0 +1,17 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 27: DOM updates
+Resource: safe-dom-update-checklist
+Purpose: A reusable check for rendering supplied plain text without parsing it as HTML.
+
+[ ] Decide whether the supplied value is intended to be text or authored structure.
+[ ] For text, select the smallest element that owns only the content being replaced.
+[ ] Assign supplied plain text with textContent.
+[ ] Create new authored structure with document.createElement.
+[ ] Put supplied text into created elements with textContent.
+[ ] Append completed nodes instead of constructing an HTML string around supplied values.
+[ ] Do not assign a supplied plain-text string to innerHTML.
+[ ] Test with a value such as <strong>Garden room</strong>.
+[ ] Confirm that the angle brackets appear as visible text.
+[ ] Inspect the target in DevTools and confirm that no unexpected child element was created.
+[ ] Remember that setting textContent on a container removes all of that container's existing children.
+
+Verified course plan date: 2026-11-03

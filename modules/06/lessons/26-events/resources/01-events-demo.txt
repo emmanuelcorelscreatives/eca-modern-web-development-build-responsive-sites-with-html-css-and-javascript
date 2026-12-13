@@ -1,0 +1,55 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 26: Events
+Resource: events-demo.txt
+Purpose: Provides the prepared markup, final single-listener JavaScript, duplicate-listener reproduction, and verification steps.
+
+PREPARED HTML
+
+<button id="request-estimate" type="button">
+  Request an estimate
+</button>
+
+<script src="events.js" defer></script>
+
+
+FINAL events.js
+
+const estimateButton = document.querySelector("#request-estimate");
+
+function handleEstimateRequest(event) {
+  console.count("Estimate request handled");
+  console.log("Event type:", event.type);
+  console.log("Listener attached to:", event.currentTarget.id);
+}
+
+estimateButton.addEventListener("click", handleEstimateRequest);
+
+
+FINAL VERIFICATION
+
+1. Save events.js and reload the page.
+2. Clear the browser Console.
+3. Activate Request an estimate once.
+4. Confirm that the Console shows:
+   Estimate request handled: 1
+   Event type: click
+   Listener attached to: request-estimate
+5. Activate the button once more with the keyboard.
+6. Confirm that the count becomes 2, showing one response for each of two interactions.
+
+
+TEMPORARY DUPLICATE-LISTENER REPRODUCTION
+
+const estimateButton = document.querySelector("#request-estimate");
+
+function setupEstimateButton() {
+  estimateButton.addEventListener("click", () => {
+    console.count("Estimate request handled");
+  });
+}
+
+setupEstimateButton();
+setupEstimateButton();
+
+After reloading, one button activation produces two count messages because each setup call creates and registers a new arrow function. Restore the final events.js code after reproducing the defect.
+
+Verified course plan date: 2026-11-03

@@ -1,0 +1,20 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 1: Course Introduction and Landing-Page Video
+Resource: Eight-stage project map
+Purpose: Help you connect each course stage to a visible part of the business website and plan independent practice.
+
+Keep one copy as you work. For each stage, write the page or interaction you changed and one thing you checked yourself.
+
+1. Web foundations: connected pages and meaningful content. Changed: ________. Checked: ________.
+2. CSS layout: readable layouts at different widths. Changed: ________. Checked: ________.
+3. Accessible forms: usable enquiry form and menu. Changed: ________. Checked: ________.
+4. JavaScript fundamentals: quote-estimator rules. Changed: ________. Checked: ________.
+5. Page interaction: filtering, feedback, and a non-sensitive preference. Changed: ________. Checked: ________.
+6. API content: service listing and its loading, empty, and failure states. Changed: ________. Checked: ________.
+7. Quality and deployment: tests, review, published version, and recovery steps. Changed: ________. Checked: ________.
+8. Portfolio capstone: polished site, cross-browser journey, repair, and handover. Changed: ________. Checked: ________.
+
+Keep asking: Can someone find a service, understand it, and make an enquiry?
+
+Tool reference: Visual Studio Code brings file editing, an integrated terminal, and Git support into its workbench. ([code.visualstudio.com](https://code.visualstudio.com/docs/editing/getting-started/overview?utm_source=openai)) Chrome DevTools includes tools for inspecting network activity and approximating a narrow viewport. ([developer.chrome.com](https://developer.chrome.com/docs/devtools/network?utm_source=openai)) Git records project history. ([git-scm.com](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control?utm_source=openai)) Browser-side JavaScript can request data for page content. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Network_requests?utm_source=openai))
+
+Verified course plan date: 2026-11-03

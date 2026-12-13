@@ -1,0 +1,145 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 12: Guided build: CSS and responsive layout
+Resource: Example page markup
+Purpose: Reproducible example pages showing where the stylesheet classes attach; replace the sample business copy with the content and structure of your existing pages. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design?utm_source=openai))
+
+The following are three separate files. Keep the semantic elements and content order when adapting your own Stage 1 pages.
+
+--- index.html ---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Cedar Lane Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner shell">
+      <a class="site-brand" href="index.html">Cedar Lane Studio</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero shell">
+      <div class="hero__heading">
+        <h1>Design for everyday work</h1>
+        <a class="primary-link" href="contact.html">Contact us</a>
+      </div>
+      <p class="hero__summary">We help small teams turn clear ideas into useful, welcoming spaces.</p>
+    </section>
+    <section class="services shell" aria-labelledby="services-title">
+      <h2 id="services-title">What we offer</h2>
+      <div class="card-grid">
+        <article class="service-card">
+          <h3>Planning</h3>
+          <p>Make room for the people and work that matter most.</p>
+        </article>
+        <article class="service-card">
+          <h3>Interior design</h3>
+          <p>Bring practical needs and a distinct point of view together.</p>
+        </article>
+        <article class="service-card">
+          <h3>Project guidance</h3>
+          <p>Keep decisions clear as a project moves forward.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell"><p>Cedar Lane Studio</p></div></footer>
+</body>
+</html>
+
+--- services.html ---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | Cedar Lane Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner shell">
+      <a class="site-brand" href="index.html">Cedar Lane Studio</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <header class="page-intro shell">
+      <h1>Services</h1>
+      <p>Choose the kind of support that fits your project.</p>
+    </header>
+    <section class="services shell" aria-labelledby="services-list-title">
+      <h2 id="services-list-title">What we offer</h2>
+      <div class="card-grid">
+        <article class="service-card">
+          <h3>Planning</h3>
+          <p>Make room for the people and work that matter most.</p>
+        </article>
+        <article class="service-card">
+          <h3>Interior design</h3>
+          <p>Bring practical needs and a distinct point of view together.</p>
+        </article>
+        <article class="service-card">
+          <h3>Project guidance</h3>
+          <p>Keep decisions clear as a project moves forward.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell"><p>Cedar Lane Studio</p></div></footer>
+</body>
+</html>
+
+--- contact.html ---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Cedar Lane Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner shell">
+      <a class="site-brand" href="index.html">Cedar Lane Studio</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <header class="page-intro shell">
+      <h1>Contact</h1>
+      <p>Start a conversation about your space.</p>
+    </header>
+    <div class="page-content shell">
+      <p>Tell us what you are planning and what you would like to achieve.</p>
+      <p>We can begin by discussing the kind of support your project needs.</p>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="shell"><p>Cedar Lane Studio</p></div></footer>
+</body>
+</html>
+
+
+Verified course plan date: 2026-11-03

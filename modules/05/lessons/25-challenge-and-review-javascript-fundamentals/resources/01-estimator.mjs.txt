@@ -1,0 +1,12 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 25: Challenge and review: JavaScript fundamentals
+Resource: estimator.mjs
+Purpose: Starting calculation with an inclusive-boundary defect and no input validation; save as estimator.mjs.
+
+export function estimate(units) {
+  const serviceSubtotal = units * 40;
+  const discount = units > 10 ? serviceSubtotal * 0.1 : 0;
+  return 100 + serviceSubtotal - discount;
+}
+
+
+Verified course plan date: 2026-11-03

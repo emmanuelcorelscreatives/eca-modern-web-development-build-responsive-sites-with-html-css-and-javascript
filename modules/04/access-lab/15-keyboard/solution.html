@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>Keyboard focus sample</title>
+  <style>
+    body { max-width: 48rem; margin: 0 auto; padding: 2rem; font: 1.125rem/1.5 Arial, sans-serif; color: #172b4d; background: #fff; }
+    nav { display: flex; gap: 1rem; }
+    a { display: inline-block; padding: .3rem .5rem; color: #174ea6; }
+    section { margin-top: 2rem; }
+    label { display: block; margin-bottom: .4rem; }
+    input { display: block; box-sizing: border-box; width: min(100%, 24rem); padding: .6rem; border: 1px solid #65758b; font: inherit; }
+    details { margin-top: 1.5rem; }
+    summary { width: fit-content; padding: .3rem .5rem; cursor: pointer; }
+    a:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #174ea6; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Harbor Studio</h1>
+    <nav aria-label='Primary'>
+      <a class='services-link' href='#services'>Services</a>
+      <a href='#enquiry'>Enquiry</a>
+    </nav>
+  </header>
+  <main>
+    <section id='services'>
+      <h2>Services</h2>
+      <p>Explore a small project with our team.</p>
+      <a href='#enquiry'>See enquiry options</a>
+    </section>
+    <section id='enquiry'>
+      <h2>Enquiry</h2>
+      <label for='project-name'>Project name</label>
+      <input id='project-name' name='project-name'>
+      <details>
+        <summary>What happens next?</summary>
+        <p>We’ll discuss your project before agreeing on any work.</p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

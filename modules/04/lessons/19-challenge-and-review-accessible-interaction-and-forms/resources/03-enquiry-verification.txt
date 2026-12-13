@@ -1,0 +1,28 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 19: Challenge and review: Accessible interaction and forms
+Resource: enquiry-verification.txt
+Purpose: Short before-and-after observation record for the keyboard-only invalid enquiry and its repair.
+
+Keyboard route: Enquiry link → Name → Email → Message → Send enquiry
+Test values: Name = Avery Lee; Email = empty; Message = Please call me about a new website.
+
+Before
+Error text beside Email:
+Focused control after submission:
+What made the correction difficult:
+
+After
+Error text beside an empty Email field:
+Focused control after submission:
+Error text after entering avery:
+What changed after entering avery@example.com:
+Result after submitting all three validly filled fields:
+Email description references while invalid:
+Email description references after correction:
+
+Retest on the business site
+Page or route tested:
+Field and error identifiers used there:
+Keyboard journey result:
+Remaining issue, if any:
+
+Verified course plan date: 2026-11-03

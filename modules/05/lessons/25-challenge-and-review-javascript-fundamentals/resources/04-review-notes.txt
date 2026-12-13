@@ -1,0 +1,41 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 25: Challenge and review: JavaScript fundamentals
+Resource: review-notes.txt
+Purpose: Keep the rule, expected outcomes, observed test results, and reasons for the repair together.
+
+EXAMPLE RULE
+Fixed charge: 100.
+Service-unit charge: 40 per unit.
+Discount: 10% of the service-unit charge for 10 or more units.
+Accepted input: a number of whole units from 1 through 100.
+Other inputs: RangeError, 'units must be an integer from 1 to 100'.
+
+CASE                         EXPECTED                 OBSERVED ON FIRST RUN
+1                            140                      __________
+3                            220                      __________
+9                            460                      __________
+10                           460                      __________
+11                           496                      __________
+100                          3700                     __________
+0                            RangeError               __________
+-1                           RangeError               __________
+2.5                          RangeError               __________
+'10'                         RangeError               __________
+NaN                          RangeError               __________
+Infinity                     RangeError               __________
+101                          RangeError               __________
+
+REASONS FOR THE FIX
+Discount boundary: The rule includes 10; the original greater-than comparison excludes 10.
+Invalid inputs: The original function calculates before checking whether units is permitted.
+
+YOUR ESTIMATOR
+Rule and threshold: _________________________________________________
+Just below: input ______ expected ______ observed ______
+At threshold: input ______ expected ______ observed ______
+Just above: input ______ expected ______ observed ______
+Forbidden input: ______ expected ______ observed ______
+Smallest rule-based correction: _____________________________________
+Results after rerunning the neighboring cases: ______________________
+
+
+Verified course plan date: 2026-11-03

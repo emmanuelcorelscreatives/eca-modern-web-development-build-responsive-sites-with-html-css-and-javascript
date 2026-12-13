@@ -1,0 +1,31 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 43: Challenge and review: Quality and deployment
+Resource: Local link exercise
+Purpose: Reproducible local link failure for the demonstrated check; not evidence about a deployed release.
+
+Create a folder named release-check. Save these two files inside it.
+
+index.html
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Release check</title></head>
+<body>
+  <nav><a href="./service.html">Services</a></nav>
+  <main><h1>Home</h1></main>
+</body>
+</html>
+
+services.html
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Services</title></head>
+<body>
+  <nav><a href="./index.html">Home</a></nav>
+  <main><h1>Services</h1></main>
+</body>
+</html>
+
+Run from release-check: python -m http.server 8000 --bind 127.0.0.1
+Open: http://localhost:8000/
+Exercise repair: in index.html, replace href="./service.html" with href="./services.html". Stop the server with Ctrl+C when finished.
+
+Verified course plan date: 2026-11-03

@@ -1,0 +1,11 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 10: Flexbox and grid
+Resource: layout-reference-notes
+Purpose: Concise reference for the layout behavior and inspection steps used in the lesson.
+
+Flexbox arranges items in one dimension at a time, and wrapped flex lines distribute their space independently. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts?utm_source=openai))
+Grid defines rows and columns as tracks. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts?utm_source=openai))
+The minmax() function sets a grid track’s minimum and maximum sizes; fr tracks share flexible space. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/minmax?utm_source=openai))
+Chrome Developer Tools provides a flex badge and overlay for flex containers. ([developer.chrome.com](https://developer.chrome.com/docs/devtools/css/flexbox?hl=en&utm_source=openai))
+Its grid badge toggles an overlay showing grid tracks and gaps. ([developer.chrome.com](https://developer.chrome.com/docs/devtools/css/grid?utm_source=openai))
+
+Verified course plan date: 2026-11-03

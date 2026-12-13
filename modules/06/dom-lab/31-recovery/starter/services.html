@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Card spacing recovery practice</title>
+<style>
+body { font: 1rem/1.5 system-ui; max-width: 42rem; margin: 1rem auto; padding: 1rem; }
+[data-service-list] { display: grid; gap: 1rem; list-style: none; padding: 0; }
+[data-service-list] li { border: 1px solid #315745; padding: 1.5rem; }
+[data-service-list][data-density="compact"] { gap: .25rem; }
+[data-service-list][data-density="compact"] li { padding: .5rem; }
+</style>
+<main><h1>Service spacing recovery</h1>
+<label for="card-density">Service card spacing</label>
+<select id="card-density"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select>
+<ul data-service-list><li>Garden planning</li><li>Seasonal care</li></ul>
+</main>
+<script src="scripts/preferences.js" defer></script>
+</html>

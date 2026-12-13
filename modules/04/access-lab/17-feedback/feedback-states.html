@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enquiry feedback examples</title>
+  <style>
+    :root {
+      font-family: system-ui, sans-serif;
+      color: #172033;
+      background: #fff;
+    }
+    body { margin: 0; }
+    main { max-width: 44rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+    .example {
+      margin-block: 2.5rem;
+      padding-block: 1rem;
+      border-top: 1px solid #d0d5dd;
+    }
+    .notice { padding: 1rem; border-left: .35rem solid; }
+    .notice p { margin: .3rem 0; }
+    .notice--error {
+      background: #fef2f2;
+      color: #7f1d1d;
+      border-color: #b91c1c;
+    }
+    .notice--success {
+      background: #f0fdf4;
+      color: #14532d;
+      border-color: #15803d;
+    }
+    a { color: inherit; text-decoration: underline; }
+    .field { margin-top: 1.5rem; }
+    label { display: block; font-weight: 700; margin-bottom: .5rem; }
+    input {
+      display: block;
+      box-sizing: border-box;
+      max-width: 100%;
+      width: 22rem;
+      font: inherit;
+      padding: .6rem;
+      border: 2px solid #667085;
+      border-radius: .25rem;
+    }
+    input[aria-invalid="true"] { border-color: #b91c1c; }
+    .hint { margin: .5rem 0; }
+    .field-error { color: #7f1d1d; margin: .5rem 0; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Enquiry feedback examples</h1>
+    <p>Two sample outcomes shown for comparison. This page does not send a message.</p>
+
+    <section class="example" aria-labelledby="error-heading">
+      <h2 id="error-heading">Example: needs correction</h2>
+      <div class="notice notice--error">
+        <p><strong>Enquiry not sent.</strong> Correct the email address below, then try again.</p>
+        <p><a href="#email">Go to email address: Enter an address like name@example.com.</a></p>
+      </div>
+      <div class="field">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" value="alex.example.com" aria-invalid="true" aria-describedby="email-hint email-error">
+        <p id="email-hint" class="hint">We'll use this address to reply.</p>
+        <p id="email-error" class="field-error"><strong>Error:</strong> Enter an address like name@example.com.</p>
+      </div>
+    </section>
+
+    <section class="example" aria-labelledby="success-heading">
+      <h2 id="success-heading">Example: sent</h2>
+      <div class="notice notice--success">
+        <p><strong>Enquiry sent.</strong> Your message was received. You don't need to send it again.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "javascript-fundamentals-lab",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node preview.mjs", "test": "node --test lab.test.mjs" }
+}

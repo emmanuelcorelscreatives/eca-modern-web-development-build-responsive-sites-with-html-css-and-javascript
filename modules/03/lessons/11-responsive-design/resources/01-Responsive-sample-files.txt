@@ -1,0 +1,101 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 11: Responsive design
+Resource: Responsive sample files
+Purpose: Recreate the small starter page and follow the lesson’s CSS edits.
+
+Create a folder named responsive-sample. Save the first block as index.html and the second as styles.css in that folder. Open index.html in Chrome.
+
+index.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northstar Studio — responsive sample</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site">
+    <p class="brand">Northstar Studio</p>
+  </header>
+  <main class="site">
+    <section class="hero">
+      <div class="hero__copy">
+        <h1 class="hero__title">A clearer website for your next chapter</h1>
+        <p>Present your services clearly and give people a straightforward way to get in touch.</p>
+        <a class="action" href="mailto:hello@example.com">Ask about a project</a>
+      </div>
+      <aside class="panel">
+        <h2>Website refresh</h2>
+        <p>Clear service pages and a simpler enquiry path.</p>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
+
+styles.css — starter
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #172534;
+  background: #f7f9fc;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+.site {
+  width: 70rem;
+  margin-inline: auto;
+}
+.brand { font-weight: 700; }
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  padding-block: 3rem;
+}
+.hero__title {
+  margin-block: 0 1rem;
+  font-size: 3.5rem;
+  line-height: 1.1;
+}
+.action {
+  display: inline-block;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  background: #164e86;
+  border-radius: 0.4rem;
+}
+.panel {
+  padding: 1.5rem;
+  background: #e8eff8;
+  border-radius: 0.75rem;
+}
+.panel h2 { margin-top: 0; }
+
+After following the edits, the three changed or added parts of styles.css should read:
+.site {
+  width: min(70rem, calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding-block: 3rem;
+}
+.hero__title {
+  margin-block: 0 1rem;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+}
+
+Add this rule after the base .hero rule:
+@media (min-width: 46rem) {
+  .hero {
+    grid-template-columns: minmax(0, 1.4fr) minmax(16rem, 1fr);
+  }
+}
+
+Keep all other starter rules. Resize and read the page just below, at, and above the breakpoint.
+
+Verified course plan date: 2026-11-03

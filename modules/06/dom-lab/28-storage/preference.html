@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Display preference</title>
+</head>
+<body>
+  <main>
+    <h1>Display preference</h1>
+    <label for="density">Display density</label>
+    <select id="density">
+      <option value="comfortable">Comfortable</option>
+      <option value="compact">Compact</option>
+    </select>
+    <p id="status"></p>
+  </main>
+
+  <script>
+    "use strict";
+
+    const storageKey = "business-site:display";
+    const defaultPreference = { version: 1, density: "comfortable" };
+    const densitySelect = document.querySelector("#density");
+    const status = document.querySelector("#status");
+
+    function isPreference(value) {
+      return value !== null &&
+        typeof value === "object" &&
+        !Array.isArray(value) &&
+        value.version === 1 &&
+        (value.density === "comfortable" || value.density === "compact");
+    }
+
+    function readPreference() {
+      try {
+        const stored = localStorage.getItem(storageKey);
+        if (stored === null) return { ...defaultPreference };
+
+        const candidate = JSON.parse(stored);
+        return isPreference(candidate) ? candidate : { ...defaultPreference };
+      } catch {
+        return { ...defaultPreference };
+      }
+    }
+
+    let preference = readPreference();
+
+    function showPreference() {
+      densitySelect.value = preference.density;
+      status.textContent = `Display density: ${preference.density}.`;
+    }
+
+    showPreference();
+
+    densitySelect.addEventListener("change", () => {
+      preference = { version: 1, density: densitySelect.value };
+      showPreference();
+
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(preference));
+      } catch {
+        status.textContent += " Not saved in this browser.";
+      }
+    });
+  </script>
+</body>
+</html>

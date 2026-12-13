@@ -1,0 +1,7 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 37: Challenge and review: API-driven content
+Resource: technical-reference-notes
+Purpose: Ground the exercise’s request and response behavior in primary documentation.
+
+A fetch request does not reject solely because the server returns an HTTP error status; checking response.ok distinguishes that case. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch?utm_source=openai)) A response body that is not parseable JSON can cause response.json() to reject, which is handled by the same catch path in this example. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API/Response/json?utm_source=openai)) Chrome DevTools also supports simulated slow and offline network conditions for a separate live-request review; those conditions are distinct from this file’s in-memory fixtures. ([developer.chrome.com](https://developer.chrome.com/docs/devtools/network/reference?authuser=29&utm_source=openai))
+
+Verified course plan date: 2026-11-03

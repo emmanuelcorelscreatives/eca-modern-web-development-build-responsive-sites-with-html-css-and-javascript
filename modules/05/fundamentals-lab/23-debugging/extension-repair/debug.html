@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estimator debug case</title>
+</head>
+<body>
+  <main>
+    <h1>Estimator debug case</h1>
+    <ul>
+      <li>Base fee: $120</li>
+      <li>Hours 1 through 5: $80 each</li>
+      <li>Hours after 5: $65 each</li>
+    </ul>
+    <p>Sample job: 5 hours, standard service</p>
+    <p>Expected quote: $520</p>
+    <p>Actual quote: <output id="actual"></output></p>
+  </main>
+  <script type="module" src="./debug-case.js"></script>
+</body>
+</html>

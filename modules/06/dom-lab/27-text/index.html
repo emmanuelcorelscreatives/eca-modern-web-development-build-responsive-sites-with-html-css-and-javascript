@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Project estimate</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="estimate" aria-labelledby="estimate-heading">
+        <p class="eyebrow">Estimate preview</p>
+        <h1 id="estimate-heading">Instant project estimate</h1>
+
+        <article id="estimate-result" class="estimate-card" hidden>
+          <h2>Estimate for <span id="project-name"></span></h2>
+          <p class="estimate-card__price">
+            Starting total: <strong id="estimate-total"></strong>
+          </p>
+          <p id="estimate-note"></p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

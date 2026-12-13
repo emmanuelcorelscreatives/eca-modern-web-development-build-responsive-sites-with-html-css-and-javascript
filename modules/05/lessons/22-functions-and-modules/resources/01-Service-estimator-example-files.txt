@@ -1,0 +1,52 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 22: Functions and modules
+Resource: Service estimator example files
+Purpose: Complete small project for following the extraction and running the browser-independent import.
+
+Create these four files in one folder named estimator.
+
+index.html
+<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <title>Service estimate</title>
+</head>
+<body>
+  <main>
+    <h1>Service estimate</h1>
+    <label for='hours'>Hours</label>
+    <input id='hours' type='number' value='3'>
+    <label for='rate'>Hourly rate</label>
+    <input id='rate' type='number' value='75'>
+    <p>Estimated total: <output id='estimate'></output></p>
+  </main>
+  <script type='module' src='./app.mjs'></script>
+</body>
+</html>
+
+app.mjs
+import { calculateEstimate } from './estimate.mjs';
+
+const hours = Number(document.querySelector('#hours').value);
+const hourlyRate = Number(document.querySelector('#rate').value);
+const total = calculateEstimate({ hours, hourlyRate, setupFee: 40 });
+document.querySelector('#estimate').textContent = `$${total}`;
+
+estimate.mjs
+export function calculateEstimate({ hours, hourlyRate, setupFee }) {
+  const laborCost = hours * hourlyRate;
+  return setupFee + laborCost;
+}
+
+check.mjs
+import { calculateEstimate } from './estimate.mjs';
+
+const design = calculateEstimate({ hours: 3, hourlyRate: 75, setupFee: 40 });
+const maintenance = calculateEstimate({ hours: 2, hourlyRate: 50, setupFee: 40 });
+const noSetup = calculateEstimate({ hours: 2, hourlyRate: 50, setupFee: 0 });
+console.log({ design, maintenance, noSetup });
+
+From a terminal in the estimator folder, run: node check.mjs
+Expected calculated values: design 265; maintenance 140; noSetup 100.
+
+Verified course plan date: 2026-11-03

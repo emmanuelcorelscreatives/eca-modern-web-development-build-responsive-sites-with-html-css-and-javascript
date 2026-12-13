@@ -1,0 +1,60 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 49: Challenge and review: Portfolio capstone
+Resource: Final submission review record
+Purpose: Record reproducible expectations, observations, corrections, and release-specific evidence without treating a preview as a live recovery.
+
+PROJECT AND SETUP
+Published main address:
+Host and project:
+Handover file or location:
+Release identifier initially published:
+Candidate release identifier, if a correction is deployed:
+Earlier successful release identifier and unique preview address:
+Documented enquiry destination:
+Documented preference, storage method, key, accepted values, and fallback:
+Test date and time:
+Authorisation or maintenance window for a live release change:
+
+ENQUIRY
+Expected invalid-submit feedback:
+Observed feedback and keyboard route to correction:
+Expected valid-submit feedback:
+Observed feedback:
+Submission request destination and status, if applicable:
+Receiving-service or test-inbox evidence, if delivery is claimed:
+Source of any mismatch in handler or configuration:
+Correction and repeated result:
+Condition: complete / open. Reason:
+
+PREFERENCE
+Starting choice and observed stored value:
+Choice after change:
+Expected value after reload:
+Observed value after reload and, if promised, on another page:
+Expected behaviour for malformed saved value:
+Observed behaviour after replacing only the preference value with an opening brace and reloading:
+Source of any failure in the preference loader:
+Correction or evidence that the existing fallback passed:
+Retest with malformed value, then valid choice and reload:
+Condition: complete / open. Reason:
+
+EARLIER-RELEASE RECOVERY
+Initially published deploy identifier:
+Distinct earlier successful deploy identifier:
+Earlier deploy preview checked for essential journeys:
+Main address after authorised publication of earlier deploy:
+Published deploy identifier confirmed by host:
+Enquiry result on earlier live release and delivery evidence, if claimed:
+Preference change-and-reload result in a clean browser profile:
+Time checked:
+Intended release republished and identifier confirmed:
+Enquiry and preference recheck on intended live release:
+Auto-publishing risk or other unresolved limit:
+Condition: complete / open. Reason:
+
+FINAL INTEGRITY CHECK
+Do all screenshots and records belong to their stated address and release?
+Are claims of receipt backed by a receiving record rather than page feedback alone?
+Does recovery evidence show the earlier release at the main address, not only at a preview address?
+Are unsafe access, material defects, and unsupported claims marked open until corrected and retested?
+
+Verified course plan date: 2026-11-03

@@ -1,0 +1,12 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 28: State and storage
+Resource: Browser storage reference
+Purpose: Source grounding for the storage behavior used in the lesson.
+
+localStorage is scoped to an origin and can persist across browser sessions; behavior for pages opened with file URLs is not reliable for this demonstration. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage?utm_source=openai))
+getItem returns null when its key does not exist. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API/Storage/getItem?retiredLocale=he&utm_source=openai))
+Storage values are strings, and JSON.stringify can convert a plain object for storage. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API/Storage/setItem?utm_source=openai))
+JSON.parse throws on malformed JSON, so parsing needs an error path. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse?utm_source=openai))
+Browser storage writes can fail when storage limits are reached. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria?utm_source=openai))
+Sensitive information and secrets should not be placed in localStorage. ([cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html?utm_source=openai))
+
+Verified course plan date: 2026-11-03

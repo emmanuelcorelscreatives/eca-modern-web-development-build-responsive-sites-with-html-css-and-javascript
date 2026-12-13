@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Website design enquiry</title>
+</head>
+<body>
+  <main>
+    <h1>Enquire about website design</h1>
+    <noscript><p>JavaScript is required for this local enquiry check.</p></noscript>
+    <form id="enquiry-form" hidden>
+      <p><label for="name">Name</label> <input id="name" name="name" required></p>
+      <p><label for="email">Email</label> <input id="email" name="email" type="email" required></p>
+      <p><label for="message">Message</label> <textarea id="message" name="message" required></textarea></p>
+      <button type="submit">Send enquiry</button>
+    </form>
+    <p id="feedback" role="status"></p>
+  </main>
+  <script>
+    const enquiry = document.querySelector('#enquiry-form');
+    enquiry.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const feedback = document.querySelector('#feedback');
+      const fields = Object.fromEntries(new FormData(form));
+      try {
+        const response = await fetch('/enquiries', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(fields)
+        });
+        const result = await response.json();
+        feedback.textContent = result.message;
+      } catch {
+        feedback.textContent = 'Unable to send enquiry.';
+      }
+    });
+    enquiry.hidden = false;
+  </script>
+</body>
+</html>

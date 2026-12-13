@@ -1,0 +1,62 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 21: Arrays and objects
+Resource: Estimator data and Console practice
+Purpose: Provide the exact example data and transformations for repeating the Console demonstration.
+
+In Google Chrome, open the Console with Control+Shift+J on Windows or Linux, or Command+Option+J on macOS. Enter each numbered block in order in the same Console session.
+
+1. Source data
+const estimator = {
+  currency: 'USD',
+  selectedIds: ['landing', 'contact'],
+  options: [
+    { id: 'landing', label: 'Landing page', unitPriceCents: 30000, units: 1 },
+    { id: 'contact', label: 'Contact page', unitPriceCents: 12000, units: 2 },
+    { id: 'gallery', label: 'Image gallery', unitPriceCents: 8000, units: 1 }
+  ]
+};
+
+Shape: estimator has currency, selectedIds, and options. Each options entry has id, label, unitPriceCents, and units. Prices are integer cents.
+
+2. Inspect the shape and a selection
+estimator
+estimator.options[0]
+estimator.options[0].unitPriceCents
+estimator.selectedIds.includes('gallery')
+estimator.selectedIds.includes('contact')
+
+3. Keep the selected options
+const selectedOptions = estimator.options.filter(option => estimator.selectedIds.includes(option.id));
+console.table(selectedOptions);
+
+The selected options are landing and contact; estimator.options still has all three options.
+
+4. Turn selected options into calculation-ready lines
+const quoteLines = selectedOptions.map(option => ({
+  id: option.id,
+  label: option.label,
+  units: option.units,
+  unitPriceCents: option.unitPriceCents,
+  lineTotalCents: option.units * option.unitPriceCents
+}));
+console.table(quoteLines);
+quoteLines.map(line => line.lineTotalCents)
+({ original: estimator.options[0], transformed: quoteLines[0] })
+
+The line amounts are 30000 cents for landing and 24000 cents for contact. The transformed objects add lineTotalCents without editing the source option objects.
+
+5. Repeat with a different selection
+estimator.selectedIds = ['gallery'];
+const gallerySelection = estimator.options.filter(option => estimator.selectedIds.includes(option.id));
+gallerySelection
+const galleryLines = gallerySelection.map(option => ({
+  id: option.id,
+  label: option.label,
+  units: option.units,
+  unitPriceCents: option.unitPriceCents,
+  lineTotalCents: option.units * option.unitPriceCents
+}));
+galleryLines
+
+Check for one gallery line with lineTotalCents equal to 8000. Earlier arrays do not automatically recalculate when selectedIds changes.
+
+Verified course plan date: 2026-11-03

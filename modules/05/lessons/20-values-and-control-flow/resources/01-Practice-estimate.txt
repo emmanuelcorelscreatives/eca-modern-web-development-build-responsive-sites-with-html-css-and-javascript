@@ -1,0 +1,43 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 20: Values and control flow
+Resource: Practice estimate
+Purpose: Provide the complete runnable example and cases for checking each branch.
+
+Practice rule: Each visit costs $80. Apply a 10% discount to visit charges when there are at least 3 visits. Add a $25 booking fee after the discount. Accept only a positive whole-number visit count.
+
+Type this complete block in Chrome DevTools Console. Change only the value assigned to visits for each trial.
+
+{
+  const visits = 3;
+  const pricePerVisit = 80;
+  const bookingFee = 25;
+
+  if (!Number.isInteger(visits) || visits < 1) {
+    console.log("Enter a positive whole number of visits.");
+  } else {
+    let subtotal = 0;
+
+    for (let visit = 1; visit <= visits; visit += 1) {
+      subtotal += pricePerVisit;
+      console.log("Visit", visit, "subtotal", subtotal);
+    }
+
+    let discount = 0;
+    if (visits >= 3) {
+      discount = subtotal * 0.1;
+    }
+
+    const total = subtotal - discount + bookingFee;
+    console.log("Subtotal:", subtotal, "Discount:", discount, "Total:", total);
+  }
+}
+
+Checks:
+visits = 2: two visit lines; subtotal 160; discount 0; total 185.
+visits = 3: three visit lines; subtotal 240; discount 24; total 241.
+visits = 0: instruction only; no visit lines or total.
+visits = 2.5: instruction only; no visit lines or total.
+visits = "3": instruction only; quoted 3 is text, not a number.
+
+For another example, change the visit price or booking fee, work out the expected answer by hand, and compare it with the Console output.
+
+Verified course plan date: 2026-11-03

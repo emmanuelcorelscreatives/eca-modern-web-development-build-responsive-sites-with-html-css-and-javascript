@@ -1,0 +1,189 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 38: Unit and browser checks
+Resource: Runnable calculation and enquiry-check example
+Purpose: A small, self-contained example site and two repeatable checks. Save each section as the named file inside one project folder.
+
+Requirements: a Node.js version supported by your installed Playwright release and npm. Create the tests folder before saving its files. From the project folder, run npm install -D @playwright/test, then npx playwright install chromium. Run npm run test:unit for the calculation check. For a manual browser pass, run npm run start and visit http://127.0.0.1:4173/; stop the server with Control-C afterward. Run npx playwright test tests/enquiry.spec.js --project=chromium --headed for the browser check. The browser-test configuration starts its own server, so leave port 4173 free.
+
+--- package.json ---
+{
+  "name": "business-check-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test:unit": "node --test tests/estimator.test.js"
+  }
+}
+
+--- estimator.js ---
+export function estimatePages(pageCount) {
+  if (!Number.isInteger(pageCount) || pageCount < 1) {
+    throw new RangeError('pageCount must be a positive integer');
+  }
+  return 12000 + (pageCount - 1) * 3500;
+}
+
+--- tests/estimator.test.js ---
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { estimatePages } from '../estimator.js';
+
+test('three pages cost 19000 cents', () => {
+  // Independent expected amount: $120 + $35 + $35 = $190.
+  assert.equal(estimatePages(3), 19000);
+});
+
+test('one page costs the starting price', () => {
+  assert.equal(estimatePages(1), 12000);
+});
+
+--- index.html ---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Services</title>
+</head>
+<body>
+  <main>
+    <h1>Services</h1>
+    <h2>Website design</h2>
+    <p>Plan a website for your business.</p>
+    <a href="/enquiry.html?service=website-design">Enquire about website design</a>
+  </main>
+</body>
+</html>
+
+--- enquiry.html ---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Website design enquiry</title>
+</head>
+<body>
+  <main>
+    <h1>Enquire about website design</h1>
+    <form id="enquiry-form">
+      <p><label for="name">Name</label> <input id="name" name="name" required></p>
+      <p><label for="email">Email</label> <input id="email" name="email" type="email" required></p>
+      <p><label for="message">Message</label> <textarea id="message" name="message" required></textarea></p>
+      <button type="submit">Send enquiry</button>
+    </form>
+    <p id="feedback" role="status"></p>
+  </main>
+  <script>
+    document.querySelector('#enquiry-form').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const feedback = document.querySelector('#feedback');
+      const fields = Object.fromEntries(new FormData(form));
+      try {
+        const response = await fetch('/enquiries', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(fields)
+        });
+        const result = await response.json();
+        feedback.textContent = result.message;
+      } catch {
+        feedback.textContent = 'Unable to send enquiry.';
+      }
+    });
+  </script>
+</body>
+</html>
+
+--- server.js ---
+import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+
+const pages = new Map([
+  ['/', 'index.html'],
+  ['/enquiry.html', 'enquiry.html']
+]);
+
+createServer(async (request, response) => {
+  const url = new URL(request.url, 'http://127.0.0.1:4173');
+
+  if (request.method === 'POST' && url.pathname === '/enquiries') {
+    try {
+      let body = '';
+      for await (const chunk of request) body += chunk;
+      const { name, email, message } = JSON.parse(body);
+      const valid = [name, email, message].every(
+        (value) => typeof value === 'string' && value.trim().length > 0
+      );
+      response.writeHead(valid ? 200 : 400, {
+        'Content-Type': 'application/json; charset=utf-8'
+      });
+      response.end(JSON.stringify({
+        message: valid ? `Enquiry received, ${name.trim()}.` : 'Complete all fields.'
+      }));
+    } catch {
+      response.writeHead(400, { 'Content-Type': 'application/json; charset=utf-8' });
+      response.end(JSON.stringify({ message: 'Invalid enquiry.' }));
+    }
+    return;
+  }
+
+  const file = request.method === 'GET' ? pages.get(url.pathname) : undefined;
+  if (!file) {
+    response.writeHead(404);
+    response.end();
+    return;
+  }
+  try {
+    const html = await readFile(new URL(file, import.meta.url));
+    response.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
+    response.end(html);
+  } catch {
+    response.writeHead(500);
+    response.end();
+  }
+}).listen(4173, '127.0.0.1');
+
+--- playwright.config.js ---
+import { defineConfig } from '@playwright/test';
+
+export default defineConfig({
+  testDir: './tests',
+  testMatch: '**/*.spec.js',
+  use: { baseURL: 'http://127.0.0.1:4173' },
+  projects: [{ name: 'chromium', use: { browserName: 'chromium' } }],
+  webServer: {
+    command: 'npm run start',
+    url: 'http://127.0.0.1:4173/',
+    reuseExistingServer: false
+  }
+});
+
+--- tests/enquiry.spec.js ---
+import { test, expect } from '@playwright/test';
+
+test('visitor can enquire about website design', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('link', { name: 'Enquire about website design' }).click();
+  await expect(page).toHaveURL(/\/enquiry\.html\?service=website-design$/);
+  await expect(page.getByRole('heading', {
+    name: 'Enquire about website design'
+  })).toBeVisible();
+
+  await page.getByLabel('Name').fill('Maya');
+  await page.getByLabel('Email').fill('maya@example.com');
+  await page.getByLabel('Message').fill("I'd like a three-page site.");
+
+  const responsePromise = page.waitForResponse((response) =>
+    response.url().endsWith('/enquiries') &&
+    response.request().method() === 'POST'
+  );
+  await page.getByRole('button', { name: 'Send enquiry' }).click();
+  const response = await responsePromise;
+
+  expect(response.status()).toBe(200);
+  await expect(page.getByRole('status')).toHaveText('Enquiry received, Maya.');
+});
+
+The example server acknowledges valid requests but does not save them or deliver email. For your own site, replace the routes, labels, business amounts, and final expectation with the behavior you actually need to check.
+
+Verified course plan date: 2026-11-03

@@ -1,0 +1,60 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 32: Fetch and asynchronous flow
+Resource: Local service request demonstration
+Purpose: Provide the exact three files and run instructions for the browser request trace.
+
+Create this structure:
+service-request-demo/
+  index.html
+  app.js
+  api/
+    services.json
+
+index.html
+----------
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Service request trace</title>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Service request trace</h1>
+    <p>Open the browser developer tools to follow the request.</p>
+  </main>
+</body>
+</html>
+
+api/services.json
+-----------------
+[
+  { "id": 1, "name": "Site audit" },
+  { "id": 2, "name": "Landing page" },
+  { "id": 3, "name": "Content refresh" }
+]
+
+app.js
+------
+async function loadServices() {
+  console.log("A: starting request");
+  const pendingResponse = fetch("./api/services.json");
+  console.log("B: fetch returned a promise");
+  const response = await pendingResponse;
+  console.log("D: response available", response.status);
+  const services = await response.json();
+  console.log("E: body parsed", services);
+}
+
+loadServices();
+console.log("C: other code kept running");
+
+Run from the service-request-demo directory:
+python3 -m http.server 5500 --bind 127.0.0.1
+
+On Windows, if Python is available through the py launcher, use:
+py -m http.server 5500 --bind 127.0.0.1
+
+Leave the server running. Open http://127.0.0.1:5500/ in Chrome. Open developer tools, select Console, and reload. For a successful request, the messages appear in A, B, C, D, E order. In Network, reload and select services.json to inspect Headers and Response.
+
+Verified course plan date: 2026-11-03

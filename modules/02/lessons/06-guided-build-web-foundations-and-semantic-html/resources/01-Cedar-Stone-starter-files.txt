@@ -1,0 +1,190 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 6: Guided build: Web foundations and semantic HTML
+Resource: Cedar & Stone starter files
+Purpose: Complete files for the four-page semantic build and its local illustration. Save each named block as a separate file at the path shown.
+
+FILE: index.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Cedar & Stone Garden Care</title>
+</head>
+<body>
+  <header>
+    <p>Cedar & Stone Garden Care</p>
+    <nav>
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Garden care for everyday spaces</h1>
+    <p>Cedar & Stone helps people plan, plant, and look after outdoor spaces.</p>
+    <section>
+      <h2>How we can help</h2>
+      <ul>
+        <li><a href="services.html#planning">Explore garden planning</a></li>
+        <li><a href="services.html#maintenance">Explore seasonal maintenance</a></li>
+        <li><a href="services.html#planting">Explore planting support</a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>A practical starting point</h2>
+      <p>Start with the space you have and the work you want to do.</p>
+      <p><a href="about.html">Learn how we work</a></p>
+    </section>
+    <img src="assets/garden-scene.svg" width="280" height="140" alt="A garden path between two planted beds beside a small tree.">
+  </main>
+  <footer>
+    <p>Cedar & Stone is a sample project.</p>
+  </footer>
+</body>
+</html>
+
+FILE: services.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | Cedar & Stone Garden Care</title>
+</head>
+<body>
+  <header>
+    <p>Cedar & Stone Garden Care</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" aria-current="page">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Garden services</h1>
+    <p>Choose a starting point for the outdoor space you want to care for.</p>
+    <section id="planning">
+      <h2>Garden planning</h2>
+      <p>Talk through how you use your space and what you would like to grow.</p>
+    </section>
+    <section id="maintenance">
+      <h2>Seasonal maintenance</h2>
+      <p>Plan regular tasks around the changing needs of a garden.</p>
+    </section>
+    <section id="planting">
+      <h2>Planting support</h2>
+      <p>Choose planting work that fits your space and care routine.</p>
+    </section>
+    <p><a href="contact.html">Find contact details</a></p>
+  </main>
+  <footer>
+    <p>Cedar & Stone is a sample project.</p>
+  </footer>
+</body>
+</html>
+
+FILE: about.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Cedar & Stone Garden Care</title>
+</head>
+<body>
+  <header>
+    <p>Cedar & Stone Garden Care</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>About Cedar & Stone</h1>
+    <section>
+      <h2>How we work</h2>
+      <p>We begin with the needs of a space, then discuss practical ways to plan and care for it.</p>
+    </section>
+    <section>
+      <h2>What to expect</h2>
+      <ol>
+        <li>Describe your outdoor space.</li>
+        <li>Discuss suitable work.</li>
+        <li>Agree on a plan.</li>
+      </ol>
+    </section>
+    <p><a href="services.html">Explore our services</a></p>
+  </main>
+  <footer>
+    <p>Cedar & Stone is a sample project.</p>
+  </footer>
+</body>
+</html>
+
+FILE: contact.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Cedar & Stone Garden Care</title>
+</head>
+<body>
+  <header>
+    <p>Cedar & Stone Garden Care</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact Cedar & Stone</h1>
+    <p>Tell us about your outdoor space and the service you are considering.</p>
+    <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+    <p>This is a practice address. Replace it before publishing a real business site.</p>
+    <section>
+      <h2>Before you write</h2>
+      <ul>
+        <li>Describe the kind of space.</li>
+        <li>Say what work you have in mind.</li>
+        <li>Include a useful way to reach you.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>Cedar & Stone is a sample project.</p>
+  </footer>
+</body>
+</html>
+
+FILE: assets/garden-scene.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+  <rect width="960" height="480" fill="#e9f2e4"/>
+  <rect y="300" width="960" height="180" fill="#b7d19c"/>
+  <path d="M420 480 L470 300 L560 300 L690 480 Z" fill="#dfceb0"/>
+  <rect x="55" y="330" width="290" height="105" rx="18" fill="#795f49"/>
+  <rect x="690" y="330" width="215" height="105" rx="18" fill="#795f49"/>
+  <circle cx="110" cy="350" r="24" fill="#568a58"/>
+  <circle cx="190" cy="350" r="28" fill="#448053"/>
+  <circle cx="285" cy="350" r="24" fill="#679a62"/>
+  <circle cx="745" cy="350" r="26" fill="#568a58"/>
+  <circle cx="835" cy="350" r="28" fill="#448053"/>
+  <rect x="578" y="185" width="26" height="130" fill="#785b42"/>
+  <circle cx="590" cy="165" r="85" fill="#568a58"/>
+</svg>
+
+Verified course plan date: 2026-11-03

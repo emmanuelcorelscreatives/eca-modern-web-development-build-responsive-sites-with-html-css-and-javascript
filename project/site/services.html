@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | Cedar &amp; Stone Garden Care</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="module" src="./js/site.mjs"></script>
+  <script type="module" src="./js/services.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap">
+    <span class="brand">Cedar &amp; Stone Garden Care</span>
+    <button id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+    <nav id="site-nav" aria-label="Main"><ul><li><a href="./index.html">Home</a></li><li><a href="./services.html" aria-current="page">Services</a></li><li><a href="./about.html">About</a></li><li><a href="./contact.html">Enquire</a></li></ul></nav>
+  </div></header>
+  <main class="wrap" id="main" tabindex="-1">
+<h1>Garden services</h1>
+<p>Choose a service or compare a practice estimate below. These estimates are not bookings.</p>
+<section aria-labelledby="overview"><h2 id="overview">Service overview</h2>
+<ul>
+  <li id="planning">Garden planning — set priorities before you start.</li>
+  <li id="maintenance">Seasonal maintenance — keep beds ready for the next season.</li>
+  <li id="planting">Planting support — work with your garden's light and space.</li>
+</ul></section>
+<section aria-labelledby="list-heading" data-listing hidden>
+  <h2 id="list-heading">Browse the catalogue</h2>
+  <p>Source: synthetic catalogue fetched from this site's JSON file, not live availability.</p>
+  <div class="controls">
+    <div><label for="category">Category</label><select id="category"><option value="all">All services</option><option value="care">Care</option><option value="planning">Planning</option></select></div>
+    <div><label for="sort">Sort by</label><select id="sort"><option value="source">Catalogue order</option><option value="name">Name</option></select></div>
+    <div><label for="spacing">Card spacing</label><select id="spacing"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select></div>
+  </div>
+  <p id="listing-status" role="status">Preparing catalogue…</p>
+  <ul class="cards" id="service-list"></ul>
+  <div class="controls"><button type="button" id="refresh">Refresh catalogue</button><button type="button" id="cancel" aria-disabled="true">Cancel request</button></div>
+</section>
+<section class="panel" aria-labelledby="estimate-heading" data-quote hidden>
+  <h2 id="estimate-heading">Practice quote (USD)</h2>
+  <form id="quote-form">
+    <div><label for="hours">Hours (1–8, whole numbers)</label><input id="hours" type="number" min="1" max="8" step="1" value="1" required></div>
+    <div><label for="turnaround">Turnaround</label><select id="turnaround"><option value="standard">Standard</option><option value="rush">Rush</option></select></div>
+    <button type="submit">Calculate estimate</button>
+    <output id="quote-result" for="hours turnaround" role="status"></output>
+  </form>
+</section>
+<noscript><p>The interactive catalogue and quote need JavaScript. The service overview remains available.</p></noscript>
+<p><a href="./contact.html">Practise an enquiry</a></p>
+  </main>
+  <footer><div class="wrap">Cedar &amp; Stone · Fictional course project</div></footer>
+</body>
+</html>

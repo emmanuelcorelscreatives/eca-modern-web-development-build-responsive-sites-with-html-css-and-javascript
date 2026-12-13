@@ -1,0 +1,21 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 7: Challenge and review: Web foundations and semantic HTML
+Resource: style.css
+Purpose: Existing sample styling, included only so the no-styles review can be performed.
+
+body {
+  box-sizing: border-box;
+  max-width: 52rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: sans-serif;
+  line-height: 1.6;
+}
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+}
+a { color: #174165; }
+
+Verified course plan date: 2026-11-03

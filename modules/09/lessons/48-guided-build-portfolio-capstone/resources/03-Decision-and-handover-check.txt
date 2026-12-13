@@ -1,0 +1,23 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 48: Guided build: Portfolio capstone
+Resource: Decision and handover check
+Purpose: Keep project reasoning and recovery references consistent with the submitted release.
+
+For each consequential decision, record:
+Decision: [what was chosen]
+Reason: [problem it addresses]
+Trade-off: [what it does not establish or improve]
+Check: [where someone can inspect its effect]
+
+Potential project-specific entries: labeled fixture for repeatable listing tests; form success behavior versus actual delivery; keyboard-operable navigation; responsive breakpoint chosen from content. Include only decisions actually made.
+
+Before submission, check the existing handover against the README:
+[ ] Content-editing locations exist.
+[ ] Configuration names and safe setup instructions are accurate; secret values are absent.
+[ ] Publishing instructions describe the project's established workflow.
+[ ] Current submitted commit and deployment run agree with the evidence.
+[ ] Earlier release is identified by an actual recorded version.
+[ ] Recovery instructions say how that earlier release would be restored and how its result would be checked.
+[ ] Links to the handover, checks, decisions, and deployed site work.
+[ ] Unresolved failures and checks not run remain explicitly identified.
+
+Verified course plan date: 2026-11-03

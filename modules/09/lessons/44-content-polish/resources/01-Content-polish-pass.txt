@@ -1,0 +1,7 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 44: Content polish
+Resource: Content polish pass
+Purpose: Apply the same focused review to the student’s existing business site.
+
+For each page, read the browser title, main heading, opening sentence, and most prominent action together. Can you tell what the page offers and what its action does? Check that each action label describes its actual destination. Give the business’s main visitor action clear priority; retain a useful secondary route without making it compete visually. Replace vague wording with specific, accurate wording, and confirm any business claim before publishing it. Read the pages in visitor order, then reread them at a narrow width. Review project-search matches individually, save the edits, and inspect the rendered pages. Keep working form controls, destinations, and other tested behavior intact unless a specific edit requires a change.
+
+Verified course plan date: 2026-11-03

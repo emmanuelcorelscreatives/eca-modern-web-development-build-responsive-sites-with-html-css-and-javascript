@@ -1,0 +1,62 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 41: Hosting and rollback
+Resource: release-runbook.txt
+Purpose: Fill-in publication and rollback procedure for a versioned Cloudflare Pages Direct Upload release.
+
+RELEASE PROCEDURE — fill in account-specific fields before use
+
+Host: Cloudflare Pages
+Project type: Direct Upload
+Cloudflare account: [fill in]
+Project name: [fill in]
+Production address: [fill in]
+Production branch configured for this project: [fill in]
+Operator with permission to create deployments and roll back: [fill in role or contact; no credentials]
+Permission and rollback-action check completed by / date: [fill in]
+Account plan and applicable upload-limit check: [fill in]
+Upload method: dashboard drag and drop of prebuilt files
+
+RELEASE IDENTITY
+Candidate version: 1.1.0 [example; replace]
+Previous known-good version: 1.0.0 [example; replace]
+Source revision, if used: [fill in]
+Build command: [none or exact command]
+Output folder: dist/ [example; replace with actual folder]
+Candidate artifact: site-1.1.0.zip [example; replace]
+Candidate artifact storage location: [fill in]
+Previous artifact and storage location: [fill in]
+Prepared by / date: [fill in]
+Artifact contents check: index.html, linked pages, styles, scripts, and needed assets present: [record observation]
+Archive layout check: site files at archive top level, not inside an extra dist folder: [record observation]
+
+ENVIRONMENT AND DEPENDENCIES
+Target environment: Production
+Public service endpoint or setting, if used: [fill in]
+Where that setting is configured: [fill in]
+Service owner and availability check: [fill in]
+Other settings or services changed independently of the static files: [fill in or none]
+Never put passwords, access tokens, or private credentials in this file.
+
+BEFORE PUBLICATION
+1. In Workers & Pages, select the recorded account and Pages project. Confirm Direct Upload, permission to create a deployment, and a rollback action for an eligible earlier production deployment.
+2. In Deployments, record the active successful production deployment ID: [fill in]. Record its artifact version: [fill in]. If there is no previous successful production deployment, record that fact and arrange another recovery plan; do not assume rollback is available.
+3. At the production address, record baseline observations: home [fill in]; primary navigation route [fill in]; enquiry page [fill in].
+4. Check the candidate artifact name, version, contents, and intended production environment once more.
+
+PUBLISH
+5. In the Pages project, select Create a new deployment. Select production, provide the prebuilt folder or archive, recheck the project and environment, and select Save and Deploy.
+6. Wait for a successful production deployment entry. Record the new deployment ID: [fill in]. Record publication time: [fill in]. Do not record success before observing it.
+7. Open the production address and record observed outcomes: home [fill in]; navigation [fill in]; enquiry page [fill in]; release-specific change [fill in]. If applicable, record the separately observed listing-service result: [fill in].
+
+RECOVERY DECISION
+Trigger: a critical page or the enquiry journey is broken after publication, and the recorded previous successful production release passed its baseline checks.
+Rollback target version: [fill in]
+Rollback target production deployment ID: [copy the recorded outgoing production ID]
+
+RESTORE
+8. In the same Pages project, open Deployments > All deployments. Match the target deployment ID to an earlier successful production deployment. Do not select a preview deployment.
+9. Open that deployment's three-dot actions menu, choose Rollback to this deployment, read the confirmation, and confirm.
+10. At the production address, record what is now serving production: [fill in]. Record restoration time: [fill in]. Repeat checks: home [fill in]; navigation [fill in]; enquiry [fill in]; failed behavior [fill in].
+11. If the symptom remains, record it and investigate external services or independently changed settings. Keep both release artifacts and deployment records for a corrected future release.
+
+
+Verified course plan date: 2026-11-03

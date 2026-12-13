@@ -1,0 +1,26 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 43: Challenge and review: Quality and deployment
+Resource: Release review record
+Purpose: Capture public-release evidence without mixing it with local exercise results.
+
+Check date and time:
+Environment: local exercise / public release
+Deployed starting URL, if public:
+Intended release version or commit:
+Relevant configuration, including base path and data source where applicable:
+Visitor journey and action:
+Expected result:
+Observed page content or feedback:
+Requested URL, if a request occurred:
+Observed response status or network failure:
+Positive check — action and observed result:
+Negative check — action and observed result:
+Observed:
+Diagnosis and supporting comparison:
+Action taken, source change, and new release version:
+Public retest — URL, action, and observed result:
+Recovery action or restored version, if needed:
+Open limitation or follow-up; owner and next check:
+
+Keep local-exercise entries separate. Leave an observation blank until performed. Do not record private form values, credentials, or sensitive request contents.
+
+Verified course plan date: 2026-11-03

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Northline Studio | Layout lab</title>
+  <style>
+    :root { font-family: Arial, sans-serif; color: #182a27; background: #f3f5f4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .site-header, .page, .site-footer { max-width: 72rem; margin-inline: auto; padding: 1.25rem; }
+    .site-header a { color: inherit; }
+    .brand { font-size: 1.25rem; font-weight: 700; }
+    .nav-links { list-style: none; margin: 0; padding: 0; }
+    .nav-links a { color: inherit; }
+    .intro { max-width: 55ch; }
+    .cards { max-width: 46rem; }
+    .card, .contact-panel { padding: 1rem; border-radius: .5rem; background: white; border: 1px solid #d5dedd; }
+    .card h3, .contact-panel h2 { margin-top: 0; }
+    .contact-panel { background: #e5eeea; }
+    .site-header { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+    .nav-links { display: flex; gap: 1.5rem; }
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .page { display: grid; grid-template-columns: minmax(0, 2fr) minmax(14rem, 1fr); gap: 2rem; align-items: start; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./layout-lab.html">Northline Studio</a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#services-title">Services</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="page">
+    <main>
+      <h1>Clear websites for growing businesses</h1>
+      <p class="intro" id="approach">We plan useful content, build straightforward pages, and help teams keep them up to date.</p>
+      <section aria-labelledby="services-title">
+        <h2 id="services-title">Services</h2>
+        <div class="cards">
+          <article class="card"><h3>Website planning</h3><p>Organize the pages and actions people need.</p></article>
+          <article class="card"><h3>Content updates</h3><p>Make everyday information easy to find.</p></article>
+          <article class="card"><h3>Search basics</h3><p>Give each page a clear purpose and description.</p></article>
+          <article class="card"><h3>Care plan</h3><p>Keep important details accurate after launch.</p></article>
+        </div>
+      </section>
+    </main>
+    <aside class="contact-panel" id="contact">
+      <h2>Start a conversation</h2>
+      <p>Tell us what your business needs.</p>
+      <a href="mailto:hello@example.com">Email the team</a>
+    </aside>
+  </div>
+  <footer class="site-footer">Northline Studio · Example page.</footer>
+</body>
+</html>

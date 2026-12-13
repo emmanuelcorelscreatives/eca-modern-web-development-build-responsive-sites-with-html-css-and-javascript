@@ -1,0 +1,16 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 2: Request and response
+Resource: Request-to-page trace
+Purpose: Practice explaining the journey using the address demonstrated in the lesson.
+
+Address: https://example.com/
+
+1. Which part names the site? ____________________
+2. Which part is the requested path? ____________________
+3. Who starts the request: the browser or the server? ____________________
+4. In an ordinary navigation to this address, what resource does the browser ask to get? ____________________
+5. What can the server return in the response body? ____________________
+6. Who turns the returned document into the page on screen? ____________________
+
+Check your trace: The site name is example.com. The path is /. The browser starts the request and asks to get the resource at that path. A successful page response can carry an HTML document. The browser interprets that document and renders the page.
+
+Verified course plan date: 2026-11-03

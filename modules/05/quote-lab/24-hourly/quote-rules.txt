@@ -1,0 +1,11 @@
+Quote estimator practice rules
+Currency: USD. Store and return money amounts in cents.
+Booking fee: 2500 cents per quote.
+Labor rate: 4000 cents per hour.
+Accepted hours: whole numbers from 1 through 8, inclusive.
+Discount: for 4 or more hours, subtract 10% of the labor charge only.
+Turnaround: standard adds 0 cents; rush adds a flat 3000 cents after the discount.
+Total: booking fee + labor charge - discount + rush fee.
+Input: an object with numeric hours and turnaround equal to "standard" or "rush".
+Invalid input: return ok: false with INVALID_REQUEST, INVALID_HOURS, or INVALID_TURNAROUND, as applicable. Do not return a price.
+Valid input: return ok: true, USD currency, the named price components, and the total.

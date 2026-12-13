@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Harbor Studio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-interactions.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="services.html">Harbor Studio</a>
+    <nav aria-label="Main navigation">
+      <a href="services.html">Services</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Enquire about a service</h1>
+    <p>This form checks your entries locally. It does not send a message.</p>
+    <form id="enquiry-form" method="post">
+      <div>
+        <label for="enquiry-name">Name</label>
+        <input id="enquiry-name" name="name" required data-error-id="name-error" aria-describedby="name-error">
+        <p id="name-error"></p>
+      </div>
+      <div>
+        <label for="enquiry-email">Email</label>
+        <input id="enquiry-email" name="email" type="email" required data-error-id="email-error" aria-describedby="email-error">
+        <p id="email-error"></p>
+      </div>
+      <div>
+        <label for="enquiry-message">Message</label>
+        <textarea id="enquiry-message" name="message" required data-error-id="message-error" aria-describedby="message-error"></textarea>
+        <p id="message-error"></p>
+      </div>
+      <button type="submit">Check enquiry</button>
+      <p id="enquiry-status" role="status"></p>
+    </form>
+  </main>
+  <footer><p>Harbor Studio</p></footer>
+</body>
+</html>

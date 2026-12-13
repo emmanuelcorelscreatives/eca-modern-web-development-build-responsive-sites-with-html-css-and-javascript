@@ -1,0 +1,7 @@
+body { max-width: 58rem; margin: 2rem auto; padding-inline: 1rem; font: 1rem/1.5 system-ui; color: #12253d; }
+a { color: #164784; }
+.button { display: inline-block; background: #164784; color: white; padding: .6rem .9rem; border-radius: .3rem; }
+.hero h1 { max-width: 20ch; font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.12; }
+.hero p { max-width: 60ch; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+.hero__actions a:not(.button) { text-underline-offset: .2em; }

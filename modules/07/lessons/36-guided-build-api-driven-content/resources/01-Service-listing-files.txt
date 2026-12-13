@@ -1,0 +1,155 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 36: Guided build: API-driven content
+Resource: Service listing files
+Purpose: Complete copyable listing markup and JavaScript for the existing services page; the fixture is explicitly selected for the local demonstration.
+
+In the existing services.html, place this section inside main, under the existing services heading. If that heading already reads ‘Our services,’ omit the h2 below. Add the module script before the closing body tag.
+
+<section aria-labelledby="service-list-heading">
+  <h2 id="service-list-heading">Our services</h2>
+  <p id="fixture-label" hidden>Simulated service data — test fixture</p>
+  <p id="service-status" role="status">Services have not loaded yet.</p>
+  <ul id="service-list" class="service-grid"></ul>
+  <button id="retry-services" type="button" hidden>Try again</button>
+</section>
+<script type="module" src="./services.js"></script>
+
+service-config.js
+export const serviceConfig = {
+  mode: "fixture", // Use "api" with the documented browser-accessible endpoint.
+  endpoint: ""
+};
+
+service-fixture.js
+export const serviceFixture = {
+  services: [
+    {
+      id: "garden-care",
+      name: "Garden care",
+      summary: "Seasonal upkeep for outdoor spaces."
+    },
+    {
+      id: "home-cleaning",
+      name: "Home cleaning",
+      summary: "Regular cleaning for busy households."
+    }
+  ]
+};
+
+services-data.js
+export function validateServices(data) {
+  if (!data || typeof data !== "object" || !Array.isArray(data.services)) {
+    throw new Error("Invalid service collection");
+  }
+
+  const seenIds = new Set();
+  return data.services.map((service) => {
+    if (!service || typeof service !== "object") {
+      throw new Error("Invalid service item");
+    }
+
+    for (const field of ["id", "name", "summary"]) {
+      if (typeof service[field] !== "string" || !service[field].trim()) {
+        throw new Error(`Invalid service ${field}`);
+      }
+    }
+
+    const id = service.id.trim();
+    if (seenIds.has(id)) {
+      throw new Error("Duplicate service id");
+    }
+    seenIds.add(id);
+
+    return {
+      id,
+      name: service.name.trim(),
+      summary: service.summary.trim()
+    };
+  });
+}
+
+services.js
+import { serviceConfig } from "./service-config.js";
+import { serviceFixture } from "./service-fixture.js";
+import { validateServices } from "./services-data.js";
+
+const list = document.querySelector("#service-list");
+const status = document.querySelector("#service-status");
+const fixtureLabel = document.querySelector("#fixture-label");
+const retryButton = document.querySelector("#retry-services");
+
+async function getServiceData() {
+  if (serviceConfig.mode === "fixture") {
+    return serviceFixture;
+  }
+
+  if (serviceConfig.mode !== "api" || !serviceConfig.endpoint.trim()) {
+    throw new Error("Service source is not configured");
+  }
+
+  const response = await fetch(serviceConfig.endpoint);
+  if (!response.ok) {
+    throw new Error(`Service request failed: ${response.status}`);
+  }
+  return response.json();
+}
+
+function renderServices(services) {
+  const fragment = document.createDocumentFragment();
+
+  for (const service of services) {
+    const item = document.createElement("li");
+    item.className = "service-card";
+    const heading = document.createElement("h3");
+    heading.textContent = service.name;
+    const summary = document.createElement("p");
+    summary.textContent = service.summary;
+    item.append(heading, summary);
+    fragment.append(item);
+  }
+
+  list.replaceChildren(fragment);
+}
+
+async function loadServices() {
+  fixtureLabel.hidden = serviceConfig.mode !== "fixture";
+  status.textContent = "Loading services…";
+  retryButton.hidden = true;
+  list.replaceChildren();
+
+  try {
+    const data = await getServiceData();
+    const services = validateServices(data);
+    renderServices(services);
+
+    if (services.length === 0) {
+      status.textContent = "No services are available right now.";
+    } else if (serviceConfig.mode === "fixture") {
+      status.textContent = `Showing ${services.length} simulated services for testing.`;
+    } else {
+      status.textContent = `${services.length} services available.`;
+    }
+  } catch {
+    status.textContent = "Services couldn’t be loaded. Please try again.";
+    retryButton.hidden = false;
+  }
+}
+
+retryButton.addEventListener("click", loadServices);
+loadServices();
+
+Add to the existing site stylesheet if its card layout does not already handle the list:
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+.service-card {
+  border: 1px solid currentColor;
+  padding: 1rem;
+}
+
+If the supplied API uses another response shape, adapt its documented fields inside getServiceData before calling validateServices; do not change the fixture into a claimed live response.
+
+Verified course plan date: 2026-11-03

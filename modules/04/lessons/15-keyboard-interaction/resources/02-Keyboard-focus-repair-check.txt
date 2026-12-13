@@ -1,0 +1,11 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 15: Keyboard interaction
+Resource: Keyboard focus repair check
+Purpose: A compact set of edits and keyboard checks to repeat with the starter page.
+
+1. In keyboard-demo.html, move the Services anchor before the Enquiry anchor. Remove `.services-link { order: -1; }`. Keep both links’ destinations unchanged. For ordinary sequential navigation without tabindex, document order determines the sequence; visual CSS ordering does not repair it. ([w3.org](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html?utm_source=openai))
+2. Delete `a:focus, input:focus, summary:focus { outline: none; }`. Removing a visible focus indicator without a replacement makes keyboard position hard to identify. ([w3.org](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible?utm_source=openai))
+3. Add `a:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #174ea6; outline-offset: 4px; }`. Check that the indicator remains visible against each control’s background; an outline does not change the element’s layout dimensions. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/outline?utm_source=openai))
+4. Save and reload. Tab through Services → Enquiry → See enquiry options → Project name → What happens next? Use Shift+Tab to check the reverse sequence. In Chrome, Tab and Shift+Tab browse clickable items forward and backward. ([support.google.com](https://support.google.com/chrome/answer/157179?hl=en&utm_source=openai))
+5. With What happens next? focused, press Space to open and close the disclosure. Avoid positive tabindex values as a shortcut for ordering ordinary controls. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details?utm_source=openai))
+
+Verified course plan date: 2026-11-03

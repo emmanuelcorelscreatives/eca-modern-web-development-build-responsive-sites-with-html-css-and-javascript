@@ -1,0 +1,74 @@
+:root {
+  color: #172033;
+  background: #eef3f8;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+
+.page-shell {
+  width: min(100% - 2rem, 52rem);
+  margin-inline: auto;
+  padding-block: 5rem;
+}
+
+.estimate {
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  border-radius: 1.25rem;
+  background: #ffffff;
+  box-shadow: 0 1rem 3rem rgb(23 32 51 / 12%);
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: #52647f;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.05;
+}
+
+.estimate-card {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border: 1px solid #cbd6e2;
+  border-radius: 1rem;
+  background: #f8fafc;
+}
+
+.estimate-card h2 {
+  margin-top: 0;
+}
+
+.estimate-card__price {
+  font-size: 1.25rem;
+}
+
+.estimate-card__status {
+  display: inline-block;
+  margin-bottom: 0;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  color: #17483a;
+  background: #d9f5e9;
+  font-weight: 700;
+}

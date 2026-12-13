@@ -1,0 +1,7 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 45: Cross-browser validation
+Resource: Browser evidence note
+Purpose: Keep supporting evidence tied to observed behavior rather than an assumed cause; browser validation and developer-tool observations follow MDN, Chrome, and Firefox documentation. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation?utm_source=openai))
+
+For each unexpected difference, capture the browser and version, the deployed address, the step and exact test input, the visible page state, and whether the step was repeated. If you open developer tools, note only a relevant Console message or Network request and its observed status. An invalid form may be stopped before any request; a request is not proof that a person saw useful feedback. Remove submitted field values and personal information before sharing screenshots or request details. Record what happened before proposing why.
+
+Verified course plan date: 2026-11-03

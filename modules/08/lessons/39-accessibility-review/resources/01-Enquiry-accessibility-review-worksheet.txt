@@ -1,0 +1,46 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 39: Accessibility review
+Resource: Enquiry accessibility review worksheet
+Purpose: Record the automated audit and the corresponding keyboard and content observations without treating an untested item as a pass.
+
+Page address:
+Review date:
+Browser:
+Lighthouse mode: Navigation
+Lighthouse device: Desktop
+Lighthouse category: Accessibility
+Page state during audit: Initial, untouched enquiry page
+
+AUTOMATED FINDINGS
+For each finding: audit name | affected element, if identified | what the report actually says | needs closer inspection?
+If none are reported, write: No failed automated checks reported for this run.
+
+KEYBOARD PATH
+Starting point:
+Navigation and skip-link behavior observed:
+Focus visibility and order observed:
+Form controls reached and operated:
+Empty-submit action and resulting focus:
+Actual error or browser message:
+Narrow-navigation behavior observed:
+
+CONTENT INSPECTION
+Page title distinguishes this page? Observation:
+Headings describe the page in a useful order? Observation:
+Link wording identifies destinations? Observation:
+Labels and instructions make sense together? Observation:
+Meaningful image and its text alternative, if inspected? Observation:
+
+COMPARE
+Issue identified by both methods:
+Automated finding not yet inspected by hand:
+Manual observation not identified by the audit:
+Not inspected or not established:
+
+REPRODUCIBLE OBSERVATION
+Control or content location:
+Action taken:
+What actually happened:
+What was expected:
+State and viewport in which it happened:
+
+Verified course plan date: 2026-11-03

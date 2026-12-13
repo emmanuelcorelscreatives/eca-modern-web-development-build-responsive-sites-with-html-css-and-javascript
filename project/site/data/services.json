@@ -1,0 +1,7 @@
+{
+  "services": [
+    { "id": "planning", "name": "Garden planning", "category": "planning", "summary": "Choose priorities for beds, paths and planting before work begins." },
+    { "id": "maintenance", "name": "Seasonal maintenance", "category": "care", "summary": "Plan a seasonal visit for tidying beds and preparing for new growth." },
+    { "id": "planting", "name": "Planting support", "category": "care", "summary": "Get help choosing and planting for the light and space you have." }
+  ]
+}

@@ -1,0 +1,13 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 12: Guided build: CSS and responsive layout
+Resource: Viewport comparison checklist
+Purpose: A practical save, resize, and browser-zoom pass to use while comparing the styled pages with your brief. ([developer.chrome.com](https://developer.chrome.com/docs/devtools/device-mode?authuser=1004904077&utm_source=openai))
+
+□ Save the HTML files and styles.css; reload the pages in the browser.
+□ At a Responsive width of 390, check Home, Services, and Contact: shared type and spacing; all navigation links visible; cards in one column; content in its document order.
+□ At a Responsive width of 820, check all three pages: header has room; service cards use two columns; the remaining card follows in the next row.
+□ At a Responsive width of 1280, check all three pages: the Home opening section uses two columns; service cards use three; Contact text remains at a readable measure.
+□ Drag between those widths, looking especially where the business name and navigation compete for space. Adjust the breakpoint to fit your actual content.
+□ In a normal Chrome window, use browser page Zoom at 200% on Contact, inspect the reflow, then restore 100%.
+□ Compare typography, spacing, navigation, and page layouts with your stage brief; keep the HTML reading order unchanged.
+
+Verified course plan date: 2026-11-03

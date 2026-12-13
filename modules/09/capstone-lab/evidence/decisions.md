@@ -1,0 +1,6 @@
+# Decisions in this practice route
+
+1. **Reuse unchanged source site.** It keeps valid earlier behavior and actual keys; the standalone editorial samples do not replace working application code. Trade-off: example businesses and page names stay distinct rather than falsely describing a single original app.
+2. **Read-only snapshots with a local main selector.** They make preview-versus-main identity inspectable without any host access or mutation of learner files. Trade-off: this demonstrates local address selection, not real deploy history, authorization, safety or receiving-service recovery. Check `preview.mjs` and the printed content hashes.
+3. **No-send enquiry.** The reference's existing handler prevents navigation and says what the browser checked. Trade-off: even valid feedback cannot prove receipt; the live-delivery worksheet remains open. Check the actual handler and Network.
+4. **Do not patch a passing preference loader.** The reference already handles malformed input with normalized defaults. The exercise verifies its actual spacing schema rather than adding the recording's illustrative theme. Check the actual key and reload; storage unavailable behavior still needs its own scope.

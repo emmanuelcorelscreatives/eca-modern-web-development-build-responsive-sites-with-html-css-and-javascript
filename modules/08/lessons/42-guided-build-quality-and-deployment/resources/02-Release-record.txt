@@ -1,0 +1,24 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 42: Guided build: Quality and deployment
+Resource: Release record
+Purpose: Tie the reviewed commit, hosting configuration, deployment outcome, and public verification together.
+
+Save as release-record.txt with your release records; do not put secrets or personal test data in a public repository.
+Release label:
+Review checklist location:
+Review decision and date:
+Full reviewed commit identifier:
+Remote and publishing branch:
+Publishing folder:
+Hosting service: GitHub Pages, or the service documented for this site
+Publishing source and configuration:
+Push date and result:
+Deployment run and actual status:
+Public address, copied from the hosting service:
+Public verification date and browser:
+Public checks: home / navigation / enquiry feedback / listings / assets / Network / Console
+Actual findings and remaining limitations:
+Release status: VERIFIED PUBLICATION / BLOCKED / simulation—publication not verified
+
+GitHub Pages can publish a selected branch and its root or docs folder. Its Pages settings provide Visit site after publication, while the deployment workflow shows whether the deployment completed. A project site’s default public address includes the repository name. Record results from your own repository and browser rather than filling these fields from an example. ([docs.github.com](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site?source=post_page-----b18ac9da7d19----------------------&utm_source=openai))
+
+Verified course plan date: 2026-11-03

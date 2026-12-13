@@ -1,0 +1,53 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 47: Handover
+Resource: handover-review-checklist.txt
+Purpose: A short final review a maintainer can complete before accepting responsibility for the site.
+
+HANDOVER ACCEPTANCE CHECK
+
+Ownership
+[ ] I can identify who approves content changes.
+[ ] I can identify who maintains the repository and releases.
+[ ] I can identify who controls the domain and hosting account.
+[ ] I can identify who authorizes a production recovery.
+[ ] Every responsibility has a stable contact route.
+
+Routine updates
+[ ] I can locate page copy without searching the entire repository.
+[ ] I can locate structured service content.
+[ ] I can locate images and public browser configuration.
+[ ] I know the production branch and review route.
+[ ] The setup, test, and build commands match `package.json`.
+[ ] The required runtime version is recorded in a project file.
+
+Configuration and confidential values
+[ ] Each important setting has a purpose and source location.
+[ ] Public browser settings are identified as public.
+[ ] Confidential values are referenced by name only.
+[ ] No token, password, private key, or recovery code appears in the handover.
+[ ] The administration location and owner of each confidential value are recorded.
+
+Limits and issues
+[ ] Every known limitation states its user impact.
+[ ] Every active issue has an owner and status.
+[ ] A workaround or approved response is recorded where one exists.
+[ ] The section states either the active release-blocking issues or `none known` with a review date.
+
+Recovery
+[ ] I can find the release history.
+[ ] I know who confirms the previous known-good release.
+[ ] The recovery procedure starts from a clean working tree.
+[ ] The procedure creates a recovery branch rather than rewriting `main`.
+[ ] The exact deployed paths to restore are listed.
+[ ] Required checks run before a recovery pull request is merged.
+[ ] The procedure does not move or delete an old release tag.
+[ ] Post-restore checks cover navigation, listings, fallback behavior, and the enquiry journey.
+[ ] The procedure explains how the repository and live site remain aligned.
+
+Document quality
+[ ] Every file path and command uses exact spelling.
+[ ] Relative links open the intended project files.
+[ ] No `TODO`, `TBD`, `replace`, or placeholder remains.
+[ ] The last-reviewed date represents a complete review.
+[ ] I can follow the document without relying on the previous maintainer's memory.
+
+Verified course plan date: 2026-11-03

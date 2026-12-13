@@ -1,0 +1,68 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 19: Challenge and review: Accessible interaction and forms
+Resource: enquiry-repair.js
+Purpose: Replacement for the content inside the starter file’s script element. It gives specific corrections, associates active errors with fields, clears stale errors, and focuses the first invalid field.
+
+const form = document.getElementById('enquiry');
+const fields = ['name', 'email', 'message'].map(id => document.getElementById(id));
+const status = document.getElementById('form-status');
+
+function showError(field) {
+  const error = document.getElementById(`${field.id}-error`);
+  let message = '';
+
+  if (field.validity.valueMissing) {
+    if (field.id === 'name') message = 'Enter your name.';
+    if (field.id === 'email') message = 'Enter your email address.';
+    if (field.id === 'message') message = 'Enter a message.';
+  } else if (field.id === 'email' && field.validity.typeMismatch) {
+    message = 'Enter an email address in the form name@example.com.';
+  } else if (!field.validity.valid) {
+    message = 'Check this field.';
+  }
+
+  error.textContent = message;
+  field.classList.toggle('invalid', Boolean(message));
+
+  if (message) {
+    field.setAttribute('aria-invalid', 'true');
+    field.setAttribute(
+      'aria-describedby',
+      field.id === 'email' ? 'email-help email-error' : `${field.id}-error`
+    );
+  } else {
+    field.removeAttribute('aria-invalid');
+    if (field.id === 'email') {
+      field.setAttribute('aria-describedby', 'email-help');
+    } else {
+      field.removeAttribute('aria-describedby');
+    }
+  }
+
+  return !message;
+}
+
+for (const field of fields) {
+  field.addEventListener('input', () => {
+    status.textContent = '';
+    if (field.getAttribute('aria-invalid') === 'true') showError(field);
+  });
+}
+
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  status.textContent = '';
+  let firstInvalid = null;
+
+  for (const field of fields) {
+    if (!showError(field) && !firstInvalid) firstInvalid = field;
+  }
+
+  if (firstInvalid) {
+    firstInvalid.focus();
+    return;
+  }
+
+  status.textContent = "Demo only: fields passed this page's checks; nothing was sent.";
+});
+
+Verified course plan date: 2026-11-03

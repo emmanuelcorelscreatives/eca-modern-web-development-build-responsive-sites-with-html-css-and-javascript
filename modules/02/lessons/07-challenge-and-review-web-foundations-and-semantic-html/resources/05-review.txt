@@ -1,0 +1,12 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 7: Challenge and review: Web foundations and semantic HTML
+Resource: review.txt
+Purpose: Plain-text record to complete after performing the no-styles review and recheck.
+
+Input: index.html viewed in Firefox with Page Style set to No Style.
+Expected: The main navigation names the repair services page before I follow its link.
+Initial observation: The link said More; it opened services.html, headed Repair services.
+Change: Replaced More with Services in the main navigation of index.html, services.html, and contact.html. Kept each href pointing to services.html.
+Recheck: After saving and reloading, the navigation read Home, Services, Contact. Services opened the page headed Repair services, and the label remained Services on the other pages.
+Reason: The visible navigation name now describes its destination without relying on nearby content or styling.
+
+Verified course plan date: 2026-11-03

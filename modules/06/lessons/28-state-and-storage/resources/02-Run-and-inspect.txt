@@ -1,0 +1,27 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 28: State and storage
+Resource: Run and inspect
+Purpose: Commands for serving the file and checking the demonstrated storage cases.
+
+From the folder containing preference.html, run:
+python3 -m http.server --bind 127.0.0.1 8000
+
+On Windows, if Python is available as py, run:
+py -m http.server --bind 127.0.0.1 8000
+
+Open http://127.0.0.1:8000/preference.html in Chrome. In DevTools, inspect Application > Local Storage > http://127.0.0.1:8000. Run each of the following separately in the page's Console, reloading after each command:
+
+Malformed JSON:
+localStorage.setItem("business-site:display", "{broken")
+
+Unrecognized version:
+localStorage.setItem("business-site:display", JSON.stringify({ version: 2, density: "compact" }))
+
+Unrecognized density:
+localStorage.setItem("business-site:display", JSON.stringify({ version: 1, density: "huge" }))
+
+Missing entry:
+localStorage.removeItem("business-site:display")
+
+Each of these four cases should display the Comfortable fallback when the supplied file runs. To save a valid choice again, choose Compact on the page and reload.
+
+Verified course plan date: 2026-11-03

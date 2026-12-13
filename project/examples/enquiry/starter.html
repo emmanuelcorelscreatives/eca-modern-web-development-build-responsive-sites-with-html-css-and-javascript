@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enquiry review</title>
+  <style>
+    body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem; font: 1.1rem/1.5 system-ui, sans-serif; color: #172333; }
+    nav { margin-bottom: 2rem; }
+    .field { margin: 1.25rem 0; }
+    label { display: block; font-weight: 650; }
+    input, textarea { display: block; box-sizing: border-box; width: 100%; padding: .6rem; font: inherit; border: 2px solid #5d6775; border-radius: .25rem; }
+    textarea { min-height: 7rem; }
+    .help { margin: .3rem 0; }
+    .error { color: #942424; font-weight: 650; margin: .3rem 0; }
+    .error:empty { display: none; }
+    .invalid { border-color: #942424; }
+    button { padding: .6rem 1rem; font: inherit; cursor: pointer; }
+    a:focus-visible, input:focus-visible, textarea:focus-visible, button:focus-visible { outline: 3px solid #174fbd; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Page"><a href="#enquiry">Enquiry</a></nav>
+  <main>
+    <h1>Contact the team</h1>
+    <p>Tell us what you need. All three fields are required.</p>
+    <form id="enquiry" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <p id="name-error" class="error"></p>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <p id="email-help" class="help">We'll use this only to reply.</p>
+        <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-help" required>
+        <p id="email-error" class="error"></p>
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+        <p id="message-error" class="error"></p>
+      </div>
+      <button type="submit">Send enquiry</button>
+      <p id="form-status" role="status"></p>
+    </form>
+  </main>
+  <script>
+    const form = document.getElementById('enquiry');
+    const fields = ['name', 'email', 'message'].map(id => document.getElementById(id));
+    const status = document.getElementById('form-status');
+
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      for (const field of fields) {
+        const error = document.getElementById(`${field.id}-error`);
+        error.textContent = field.validity.valid ? '' : 'Check this field.';
+        field.classList.toggle('invalid', !field.validity.valid);
+      }
+      if (fields.every(field => field.validity.valid)) {
+        status.textContent = "Demo only: fields passed this page's checks; nothing was sent.";
+      }
+    });
+  </script>
+</body>
+</html>

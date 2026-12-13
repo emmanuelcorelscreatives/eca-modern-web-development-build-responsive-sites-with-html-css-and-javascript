@@ -1,0 +1,3 @@
+body { max-width: 58rem; margin: 2rem auto; padding-inline: 1rem; font: 1rem/1.5 system-ui; color: #12253d; }
+a { color: #164784; }
+.button { display: inline-block; background: #164784; color: white; padding: .6rem .9rem; border-radius: .3rem; }

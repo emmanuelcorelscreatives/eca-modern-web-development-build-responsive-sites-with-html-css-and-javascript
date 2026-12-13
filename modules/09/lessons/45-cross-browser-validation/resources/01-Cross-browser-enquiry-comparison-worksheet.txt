@@ -1,0 +1,61 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 45: Cross-browser validation
+Resource: Cross-browser enquiry comparison worksheet
+Purpose: Record equivalent actions and observed outcomes in Chrome and Firefox. The engine pairing and comparison method follow Chromium, Mozilla, and MDN documentation. ([chromium.org](https://www.chromium.org/blink/?utm_source=openai))
+
+CROSS-BROWSER ENQUIRY COMPARISON
+
+Site address: ______________________________
+Release identifier, if available: ______________________________
+Run date and time: ______________________________
+Chrome version: __________  Firefox version: __________
+Approximate page width: __________  Zoom in both browsers: __________
+Differences in extensions, sign-in, autofill, or other test conditions: ______________________________
+Approved test destination and permission for two submissions confirmed? Yes / No
+If no, stop before sending and mark the final outcome not exercised.
+
+Shared starting route from home page to enquiry form:
+1. ______________________________
+2. ______________________________
+3. ______________________________
+
+Shared representative inputs:
+Name, if requested: Avery Lee
+Invalid email attempt: not-an-email
+Valid email attempt: avery@example.com
+Message: Cross-browser test. Please disregard.
+Other required fields and identical test values: ______________________________
+
+STEP 1 — REACH THE FORM FROM THE HOME PAGE
+Chrome: navigation, destination, keyboard focus observed: ______________________________
+Firefox: navigation, destination, keyboard focus observed: ______________________________
+Comparison: same / acceptable difference / needs investigation / not exercised
+
+STEP 2 — ATTEMPT SUBMISSION WITH REQUIRED FIELDS EMPTY
+Chrome: focused field and visible or spoken feedback: ______________________________
+Firefox: focused field and visible or spoken feedback: ______________________________
+Comparison: same / acceptable difference / needs investigation / not exercised
+
+STEP 3 — ENTER THE INVALID EMAIL AND ATTEMPT SUBMISSION
+Chrome: feedback, field identified, existing values retained: ______________________________
+Firefox: feedback, field identified, existing values retained: ______________________________
+Comparison: same / acceptable difference / needs investigation / not exercised
+
+STEP 4 — CORRECT THE EMAIL, COMPLETE THE FORM, AND SUBMIT ONCE
+Chrome: observable page state: ______________________________
+Firefox: observable page state: ______________________________
+Comparison: same / acceptable difference / needs investigation / not exercised
+If submission was not permitted, record 'not exercised' for both outcomes.
+
+DIFFERENCE TO INVESTIGATE, IF ANY
+Exact starting state and action: ______________________________
+Chrome observation: ______________________________
+Firefox observation: ______________________________
+Does the difference repeat under the same conditions? ______________________________
+Relevant Console or Network observation, if checked: ______________________________
+Screenshot location, with submitted values masked: ______________________________
+Effect on completing or recovering from the enquiry: ______________________________
+
+Overall evidence-based conclusion: ______________________________
+Unexercised steps or conditions that limit this conclusion: ______________________________
+
+Verified course plan date: 2026-11-03

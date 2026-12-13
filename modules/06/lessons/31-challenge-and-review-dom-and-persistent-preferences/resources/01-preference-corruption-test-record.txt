@@ -1,0 +1,93 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 31: Challenge and review: DOM and persistent preferences
+Resource: preference-corruption-test-record.txt
+Purpose: Record the exact stored values, reload behavior, repaired value, and Console result used to verify the preference-loading repair.
+
+PREFERENCE CORRUPTION TEST RECORD
+
+Project page: http://localhost:8000/services.html
+Storage origin: http://localhost:8000
+Storage key: business-site.preferences
+Default preference: {"version":1,"cardDensity":"comfortable"}
+
+Stage condition
+- A valid saved choice returns after reload.
+- Malformed or unsupported stored data falls back to Comfortable.
+- A rejected value is replaced with the valid default object.
+- Page initialization continues without an uncaught error.
+
+TEST 1 — VALID SAVED CHOICE
+Stored value before reload:
+{"version":1,"cardDensity":"compact"}
+
+Observed control after reload:
+Compact
+
+Observed layout after reload:
+Compact card spacing
+
+Stored value after reload:
+{"version":1,"cardDensity":"compact"}
+
+Console observation:
+No uncaught error
+
+Result:
+PASS
+
+TEST 2 — MALFORMED JSON
+Stored value before reload:
+{"version":1,"cardDensity":"compact"
+
+Important defect in the test value:
+The final closing brace is missing.
+
+Observed behavior before repair:
+JSON.parse throws an uncaught SyntaxError and module initialization stops at loadPreferences.
+
+Observed control after repair and reload:
+Comfortable
+
+Observed layout after repair and reload:
+Comfortable card spacing
+
+Stored value after repair:
+{"version":1,"cardDensity":"comfortable"}
+
+Console observation after repair:
+No uncaught error
+
+Result:
+PASS
+
+TEST 3 — VALID JSON WITH AN UNSUPPORTED VALUE
+Stored value before reload:
+{"version":1,"cardDensity":"dense"}
+
+Observed control after reload:
+Comfortable
+
+Observed layout after reload:
+Comfortable card spacing
+
+Stored value after repair:
+{"version":1,"cardDensity":"comfortable"}
+
+Console observation:
+No uncaught error
+
+Result:
+PASS
+
+FINAL REGRESSION CHECK
+1. Select Compact.
+2. Reload the page.
+3. Confirm the control returns to Compact.
+4. Confirm compact card spacing is applied.
+5. Confirm business-site.preferences contains {"version":1,"cardDensity":"compact"}.
+6. Confirm the Console contains no uncaught error.
+
+Final result: ____________________
+Tested by: ______________________
+Date: ___________________________
+
+Verified course plan date: 2026-11-03

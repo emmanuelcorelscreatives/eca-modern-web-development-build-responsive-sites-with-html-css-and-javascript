@@ -1,0 +1,23 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 13: Challenge and review: CSS and responsive layout
+Resource: review-log.txt
+Purpose: Reusable record of the viewport, zoom, measurements, content inspection, correction, and retest.
+
+Page or file:
+Browser:
+Viewport width reported by window.innerWidth:
+Document clientWidth before / after:
+Document scrollWidth before / after:
+Browser page zoom: 200%
+Expected: Cards, navigation, headings, and paragraphs remain available in a readable vertical flow without page-level horizontal scrolling.
+Observed before (include any clipped or hard-to-read text):
+Responsible element and CSS declaration:
+Change made:
+Observed after at the same viewport and zoom:
+Wide-view regression check:
+
+Console expression:
+({ viewport: window.innerWidth, available: document.documentElement.clientWidth, content: document.documentElement.scrollWidth })
+
+Reference notes: Reflow guidance uses a viewport equivalent to 320 CSS pixels for vertically scrolling content; zoom and the available viewport width both matter. ([w3.org](https://www.w3.org/TR/WCAG22/?missing=undefined&utm_source=openai)) Chrome’s device-preview Zoom control scales the preview, so the lesson uses browser page zoom for the zoomed check. ([developer.chrome.com](https://developer.chrome.com/docs/devtools/device-mode?authuser=1004904077&utm_source=openai)) An element’s minimum width can prevent it from shrinking with its available space. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/min-width?utm_source=openai)) The value anywhere permits an otherwise unbreakable string to wrap when needed. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow-wrap?utm_source=openai)) Unitless line height scales with font size. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-height?utm_source=openai)) Comparing scrollWidth and clientWidth helps detect content wider than its visible box. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollWidth?source=post_page---------------------------&utm_source=openai))
+
+Verified course plan date: 2026-11-03

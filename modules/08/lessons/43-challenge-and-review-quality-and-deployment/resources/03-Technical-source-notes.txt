@@ -1,0 +1,7 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 43: Challenge and review: Quality and deployment
+Resource: Technical source notes
+Purpose: Factual grounding for the local server, browser inspection, link paths, and response interpretation.
+
+Python's command-line HTTP server serves the current directory by default and accepts a port and bind address. ([docs.python.org](https://docs.python.org/3.14/library/http.server.html?utm_source=openai)) Chrome Developer Tools records requests in Network; Preserve log retains them across navigation, and Disable cache applies while Developer Tools is open. ([developer.chrome.com](https://developer.chrome.com/docs/devtools/network/reference/?hl=en&utm_source=openai)) Network request details expose the requested URL and response status. ([developer.chrome.com](https://developer.chrome.com/docs/devtools/network/reference?authuser=0&hl=en&utm_source=openai)) Relative links resolve from the current document's address, so the starting page matters. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links?utm_source=openai)) A 404 indicates that the requested resource was not found; a successful response status should still be checked against the content reached. ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404?utm_source=openai))
+
+Verified course plan date: 2026-11-03

@@ -1,0 +1,25 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 42: Guided build: Quality and deployment
+Resource: Quality review checklist
+Purpose: Record evidence and release blockers for the exact site version under review.
+
+Save as quality-review.txt outside the public publishing folder if it contains private test details.
+Review date:
+Release label:
+Browser and version:
+Local preview address:
+Reviewed commit identifier:
+
+For each check, enter PASS, FAIL, or UNVERIFIED; the page or test case; the observed result; and any evidence location. Do not enter PASS before performing the check.
+[ ] Links: home → services → enquiry; primary actions; footer links; image and asset loading. Result / observation / evidence:
+[ ] Enquiry: required field; invalid value; correction; actual completion feedback; reload. Result / observation / evidence:
+[ ] Estimator: normal, boundary, and invalid cases; expected and displayed values for each. Result / observation / evidence:
+[ ] Listings: populated, loading, empty, failed, and malformed states; fixture clearly identified where used. Result / observation / evidence:
+[ ] Accessibility: keyboard order, visible focus, menu interaction, labels and feedback, zoom and narrow viewport, automated finding review. Result / observation / evidence:
+[ ] Performance: tested page and conditions, measured report, relevant image or request findings. Result / observation / evidence:
+Decision: READY / BLOCKED
+Open failures or unverified required states:
+Checks repeated after changes, with date:
+
+Keep passwords, credentials, and personal enquiry details out of this file. Chrome’s Network panel supports a Disable cache check for a first-visit-style load, and Lighthouse provides performance and accessibility audits; neither replaces the manual journey checks. ([developer.chrome.com](https://developer.chrome.com/docs/devtools/network/reference/?hl=en&utm_source=openai))
+
+Verified course plan date: 2026-11-03

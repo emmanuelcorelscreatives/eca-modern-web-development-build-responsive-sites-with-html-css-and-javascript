@@ -1,0 +1,89 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 4: Links and media
+Resource: Links and media practice files
+Purpose: Create the four named files in one folder. Start with the starter page, make the demonstrated edits, and use the completed page to compare your work.
+
+FILE: links-media.html — STARTER
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Harbor Home Services</title>
+</head>
+<body>
+  <header id="top">
+    <h1>Harbor Home Services</h1>
+    <p>Practical help with home maintenance.</p>
+    <nav aria-label="Service links">
+      <a href="#inspections">Read more</a>
+      <a href="#repairs">Read more</a>
+    </nav>
+  </header>
+  <main>
+    <section id="inspections">
+      <h2>Inspections</h2>
+      <p>See how a visit moves from an initial check to an agreed plan and the work itself.</p>
+    </section>
+    <section id="repairs">
+      <h2>Repairs</h2>
+      <p>Find out about our home repair services.</p>
+    </section>
+  </main>
+</body>
+</html>
+
+FILE: service-steps.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="120" viewBox="0 0 540 120">
+  <rect x="8" y="25" width="145" height="70" rx="8" fill="#e7f1f4" stroke="#264653"/>
+  <rect x="197" y="25" width="145" height="70" rx="8" fill="#e7f1f4" stroke="#264653"/>
+  <rect x="386" y="25" width="145" height="70" rx="8" fill="#e7f1f4" stroke="#264653"/>
+  <path d="M158 60h31m-8-8 8 8-8 8M347 60h31m-8-8 8 8-8 8" fill="none" stroke="#264653" stroke-width="3"/>
+  <g fill="#18323a" font-family="sans-serif" font-size="20" text-anchor="middle">
+    <text x="80" y="67">Inspect</text>
+    <text x="269" y="67">Plan</text>
+    <text x="458" y="67">Repair</text>
+  </g>
+</svg>
+
+FILE: sparkle.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <path d="M14 1 17 11 27 14 17 17 14 27 11 17 1 14 11 11Z" fill="#c47728"/>
+</svg>
+
+FILE: brand.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="56" viewBox="0 0 310 56">
+  <path d="m8 31 20-18 20 18M15 28v20h26V28" fill="none" stroke="#264653" stroke-width="4" stroke-linejoin="round"/>
+  <text x="59" y="36" fill="#18323a" font-family="sans-serif" font-size="21">Harbor Home Services</text>
+</svg>
+
+FILE: links-media.html — COMPLETED REFERENCE
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Harbor Home Services</title>
+</head>
+<body>
+  <header id="top">
+    <a href="#top"><img src="brand.svg" alt="Harbor Home Services home"></a>
+    <h1>Harbor Home Services</h1>
+    <p>Practical help with home maintenance.</p>
+    <nav aria-label="Service links">
+      <a href="#inspections">Explore home inspections</a>
+      <a href="#repairs">See our repair services</a>
+    </nav>
+  </header>
+  <main>
+    <section id="inspections">
+      <h2>Inspections <img src="sparkle.svg" alt=""></h2>
+      <p>See how a visit moves from an initial check to an agreed plan and the work itself.</p>
+      <img src="service-steps.svg" alt="Three service stages: inspect, plan, repair">
+    </section>
+    <section id="repairs">
+      <h2>Repairs</h2>
+      <p>Find out about our home repair services.</p>
+    </section>
+  </main>
+</body>
+</html>
+
+Verified course plan date: 2026-11-03

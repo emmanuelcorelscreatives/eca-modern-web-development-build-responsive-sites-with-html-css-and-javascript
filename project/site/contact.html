@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enquire | Cedar &amp; Stone Garden Care</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="module" src="./js/site.mjs"></script>
+  <script type="module" src="./js/enquiry.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap">
+    <span class="brand">Cedar &amp; Stone Garden Care</span>
+    <button id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+    <nav id="site-nav" aria-label="Main"><ul><li><a href="./index.html">Home</a></li><li><a href="./services.html">Services</a></li><li><a href="./about.html">About</a></li><li><a href="./contact.html" aria-current="page">Enquire</a></li></ul></nav>
+  </div></header>
+  <main class="wrap" id="main" tabindex="-1">
+<h1>Enquire about garden care</h1>
+<p>Use made-up details. This form checks your entry in the browser. It does not send, store or book anything.</p>
+<noscript><p>JavaScript is required for the local form check. Nothing will be sent.</p></noscript>
+<form id="enquiry" class="panel" method="post" hidden>
+  <div><label for="name">Name (required)</label><input id="name" name="name" autocomplete="name" maxlength="80" required><p class="error" id="name-error" hidden></p></div>
+  <div><label for="email">Email (required)</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="email-help" required>
+    <small class="help" id="email-help">Use a practice address, such as learner@example.test.</small><p class="error" id="email-error" hidden></p></div>
+  <div><label for="service">Service (required)</label><select id="service" name="service" required><option value="">Choose a service</option><option value="planning">Garden planning</option><option value="maintenance">Seasonal maintenance</option><option value="planting">Planting support</option></select><p class="error" id="service-error" hidden></p></div>
+  <div><label for="details">Project summary (required)</label><textarea id="details" name="details" rows="4" maxlength="400" aria-describedby="details-help" required></textarea>
+    <small class="help" id="details-help">Describe the work in 10–400 characters. Do not enter real personal details.</small><p class="error" id="details-error" hidden></p></div>
+  <button type="submit">Check enquiry</button>
+  <p id="enquiry-status" role="status"></p>
+</form>
+  </main>
+  <footer><div class="wrap">Cedar &amp; Stone · Fictional course project</div></footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enquiry review | Cedar &amp; Stone practice</title>
+<style>
+body { max-width: 42rem; padding: 1rem; margin: auto; font: 1rem/1.55 system-ui; }
+summary:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #214e9b; outline-offset: 3px; }
+form { display: grid; gap: .75rem; max-width: 28rem; }
+nav { margin-block: 1rem; }
+</style>
+<a href="#main">Skip to enquiry</a>
+<header><details open><summary>Menu</summary><nav aria-label="Practice navigation"><a href="/">Lab index</a> · <a href="#enquiry">Enquiry form</a></nav></details></header>
+<main id="main" tabindex="-1">
+  <h1>Practise a garden enquiry</h1>
+  <p>Use made-up details and inspect an empty submission. No information is sent.</p>
+  <section aria-labelledby="enquiry">
+    <h2 id="enquiry">Enquiry form</h2>
+    <form id="practice" method="post">
+      <label>Email (required)</label>
+      <input id="email" name="email" type="email" required>
+      <label for="summary">Details (required)</label>
+      <textarea id="summary" name="summary" required></textarea>
+      <button type="submit">Check enquiry</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+</main>
+<script>
+document.querySelector('#practice').addEventListener('submit', event => {
+  event.preventDefault();
+  document.querySelector('#status').textContent = 'Practice details checked locally. Nothing was sent.';
+});
+</script>
+</html>

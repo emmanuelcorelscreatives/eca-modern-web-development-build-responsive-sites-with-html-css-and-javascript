@@ -1,0 +1,105 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 29: Validation behavior
+Resource: validation-demo.html
+Purpose: A complete local enquiry-check example for reproducing the lesson’s empty, malformed, corrected, and edited-again states.
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enquiry check</title>
+  <style>
+    body {
+      font: 1.1rem/1.5 system-ui, sans-serif;
+      max-width: 42rem;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    label { display: block; margin-top: 1rem; }
+    input, textarea, button { font: inherit; }
+    input, textarea {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    textarea { min-height: 7rem; }
+    .error { color: #8b0000; margin: 0.25rem 0; }
+    [aria-invalid="true"] { border: 2px solid #8b0000; }
+    :focus-visible { outline: 3px solid #005fcc; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <h1>Enquiry check</h1>
+  <p>Check your enquiry before sending. This example does not send anything.</p>
+
+  <form id="enquiry" novalidate>
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" required aria-describedby="email-error">
+    <p id="email-error" class="error"></p>
+
+    <label for="message">What do you need?</label>
+    <textarea id="message" name="message" required aria-describedby="message-error"></textarea>
+    <p id="message-error" class="error"></p>
+
+    <button type="submit">Check enquiry</button>
+    <p id="status" role="status"></p>
+  </form>
+
+  <script>
+    const form = document.getElementById("enquiry");
+    const email = document.getElementById("email");
+    const message = document.getElementById("message");
+    const status = document.getElementById("status");
+    const fields = [email, message];
+
+    function messageFor(field) {
+      if (field.validity.valueMissing) {
+        return field === email
+          ? "Enter an email address."
+          : "Describe what you need.";
+      }
+      if (field === email && field.validity.typeMismatch) {
+        return "Enter an email address in the format name@example.com.";
+      }
+      return "";
+    }
+
+    function showError(field, text) {
+      document.getElementById(`${field.id}-error`).textContent = text;
+      if (text) {
+        field.setAttribute("aria-invalid", "true");
+      } else {
+        field.removeAttribute("aria-invalid");
+      }
+    }
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const passes = form.checkValidity();
+      let firstInvalid = null;
+
+      for (const field of fields) {
+        const error = messageFor(field);
+        showError(field, error);
+        if (error && !firstInvalid) firstInvalid = field;
+      }
+
+      if (!passes) {
+        status.textContent = "Please correct the fields marked with a message.";
+        firstInvalid.focus();
+        return;
+      }
+
+      status.textContent = "Your enquiry passes this browser check. Nothing has been sent.";
+    });
+
+    form.addEventListener("input", (event) => {
+      if (!fields.includes(event.target)) return;
+      showError(event.target, "");
+      status.textContent = "Changes made. Check the enquiry again.";
+    });
+  </script>
+</body>
+</html>
+
+Verified course plan date: 2026-11-03

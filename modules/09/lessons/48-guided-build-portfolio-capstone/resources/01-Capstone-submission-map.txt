@@ -1,0 +1,44 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 48: Guided build: Portfolio capstone
+Resource: Capstone submission map
+Purpose: Adaptable start-here and stage-index templates; replace brackets with verified project details.
+
+README.md — submission entry
+
+Project: [business site name and one-sentence purpose]
+Submitted repository: [repository location]
+Submitted commit: [full commit identifier]
+Published site: [address copied from the associated deployment]
+Deployment run: [run identifier or location]
+
+Start here
+Required software and versions: [read from actual project requirements]
+Install: [actual command, or state that none is required]
+Run locally: [actual command]
+Open locally: [actual address]
+Run tests: [actual command]
+Build: [actual command, if applicable]
+Configuration: [names and purpose of required settings; never include secret values]
+
+Evidence: evidence/index.md
+Checks: evidence/checks.md
+Decisions: evidence/decisions.md
+Handover and recovery: [actual relative path]
+
+Known limits: [state fixture use, form delivery scope, unresolved issues, and checks not run]
+
+---
+
+evidence/index.md — eight-stage route
+
+01 Web foundations — [finished pages or code]; [evidence]; status [passed/failed/not run]
+02 Responsive styling — [layout locations]; [narrow and wide checks]; status [...] 
+03 Accessible interaction — [form and menu]; [keyboard and form checks]; status [...]
+04 JavaScript rules — [estimator code]; [ordinary and boundary checks]; status [...]
+05 Dynamic page behavior — [filter and preference code]; [refresh check]; status [...]
+06 Service data — [listing code and fixture label]; [live or simulated checks identified separately]; status [...]
+07 Quality and deployment — [test records and deployment run]; status [...]
+08 Portfolio capstone — [submission entry, integrated journey, decisions, handover]; status [...]
+
+For every bracketed location, link to a real file, page, run, or evidence record. Do not turn an unrun check into a pass.
+
+Verified course plan date: 2026-11-03

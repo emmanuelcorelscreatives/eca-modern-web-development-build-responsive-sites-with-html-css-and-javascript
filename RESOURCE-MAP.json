@@ -1,0 +1,1655 @@
+{
+  "format": 1,
+  "pathRoot": "repository root",
+  "meaning": "Hashes pin bytes, not runtime or whole-course readiness. Originals remain historical downloads; companions are additive. Empty unreconciled list means source/material crosswalk completed across lessons, not all manual/runtime/hosted acceptance.",
+  "originalResources": [
+    {
+      "path": "modules/01/lessons/01-course-introduction-and-landing-page-video/resources/01-Eight-stage-project-map.txt",
+      "lesson": 1,
+      "sha256": "9a7a4665cd450af75f34779d7fc8c36d622efdc41d0369ce8d28caf86c56f2ff",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/02/lessons/02-request-and-response/resources/01-Request-to-page-trace.txt",
+      "lesson": 2,
+      "sha256": "c2e22dca01f768623484d347ad239ef05f72a57395219c9533697f0b7b286d04",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/02/lessons/03-semantic-structure/resources/01-index.html.txt",
+      "lesson": 3,
+      "sha256": "cbf342c43d13fa8f8e3888d45384dcf2153679a3b45915229fa83bbaacbba170",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/02/lessons/04-links-and-media/resources/01-Links-and-media-practice-files.txt",
+      "lesson": 4,
+      "sha256": "8b00acaeb384714b81f5de178c42a904184c188fff087751a8e2228f6c0b84aa",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/02/lessons/05-developer-tools/resources/01-devtools-practice.html.txt",
+      "lesson": 5,
+      "sha256": "edfdb397a77296f0b3aeceef6a02f8c6cfbb7fde6aa80840f649fbd058695182",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/02/lessons/06-guided-build-web-foundations-and-semantic-html/resources/01-Cedar-Stone-starter-files.txt",
+      "lesson": 6,
+      "sha256": "de35738780cfdf58aa52aab01e29d5cc4f47f4ec3400222f7162ee9885ca00bd",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/02/lessons/07-challenge-and-review-web-foundations-and-semantic-html/resources/01-index.html.txt",
+      "lesson": 7,
+      "sha256": "50e796ef00d5aeb2ac7b9aaec814c3ba38cc323682ba6583b406f20d3afcefa4",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/02/lessons/07-challenge-and-review-web-foundations-and-semantic-html/resources/02-services.html.txt",
+      "lesson": 7,
+      "sha256": "620a8dbbd4f3d3e5692eff908c732edeb461a7069caaec743d42db13a430a0df",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/02/lessons/07-challenge-and-review-web-foundations-and-semantic-html/resources/03-contact.html.txt",
+      "lesson": 7,
+      "sha256": "fa81c9ae179e2f6687ae9da48cdf55f5cc6e0cff8bc11892585a7d67a3eebc51",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/02/lessons/07-challenge-and-review-web-foundations-and-semantic-html/resources/04-style.css.txt",
+      "lesson": 7,
+      "sha256": "8b786fde408ebb5cd7276667c929f8b2b042f29627190f428a12c36b38d835cf",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/02/lessons/07-challenge-and-review-web-foundations-and-semantic-html/resources/05-review.txt",
+      "lesson": 7,
+      "sha256": "c2568476850d00434f1fde8b26b078b9c6a03c7c168a3d1f7cdb605cf2b69724",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/03/lessons/08-cascade-and-selectors/resources/01-cascade-demo.html.txt",
+      "lesson": 8,
+      "sha256": "d14eb4fecd3ec86bea2308c5a335f75c79148f4990eca99403f7bd9d71c2d5e5",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/03/lessons/09-box-model/resources/01-Box-model-starter-file.txt",
+      "lesson": 9,
+      "sha256": "cb7a020972b4e01e357d1aa9b5a818d120893bb4200aa6c2395cf5af14b1b5ec",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/03/lessons/09-box-model/resources/02-Box-sizing-practice-check.txt",
+      "lesson": 9,
+      "sha256": "7bba73679ac4e9fb0a22e2315cda29a73e0d692efaa8acaa7c7c55d34f34ec6b",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/03/lessons/10-flexbox-and-grid/resources/01-layout-lab.html.txt",
+      "lesson": 10,
+      "sha256": "d1fa845fe6e975f5609900552b3e5867a9dc8f3387fe7e235a4fa97b25ec1b64",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/03/lessons/10-flexbox-and-grid/resources/02-layout-reference-notes.txt",
+      "lesson": 10,
+      "sha256": "8cd0ddf4ad866bb0aa00fb067d4c7959a08f9769540eb499ff9012c1dc2fa2c7",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/03/lessons/11-responsive-design/resources/01-Responsive-sample-files.txt",
+      "lesson": 11,
+      "sha256": "89a9de1a7d87f09cd5dd52929d12d3fb3f42b67aefcb650d1ff921ba976f4f85",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/03/lessons/12-guided-build-css-and-responsive-layout/resources/01-Responsive-stylesheet.txt",
+      "lesson": 12,
+      "sha256": "6494e35ee5a6186e812f4cddccc96f1ae5b3420b3309e598a1f1e3738741925d",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/03/lessons/12-guided-build-css-and-responsive-layout/resources/02-Example-page-markup.txt",
+      "lesson": 12,
+      "sha256": "fdee47e9537225ce280ee4720d218988b32063b5d95643b46b086ce43c531bdd",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/03/lessons/12-guided-build-css-and-responsive-layout/resources/03-Viewport-comparison-checklist.txt",
+      "lesson": 12,
+      "sha256": "1cd4067efffe08fe2b5556f39584ceee76a976b6343ecd5c62cd00f2fbccdbd7",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/03/lessons/13-challenge-and-review-css-and-responsive-layout/resources/01-overflow-challenge.html.txt",
+      "lesson": 13,
+      "sha256": "18d31d7a53e72b02c424ad8d9ca3d84c713dbcb0962df97f7aedd1812c6c4e56",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/03/lessons/13-challenge-and-review-css-and-responsive-layout/resources/02-review-log.txt",
+      "lesson": 13,
+      "sha256": "4eab3cc267d9b701d62d5fa19d0362b82ee5d5a533ae017c59d163a70a035f24",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/04/lessons/14-labels-and-instructions/resources/01-Project-summary-field-markup.txt",
+      "lesson": 14,
+      "sha256": "1cd33b084882f94a4c9e75894caf1e5efdb2771bf2bf0fb2ff6aa5c8eaffbb95",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/04/lessons/15-keyboard-interaction/resources/01-keyboard-demo.html.txt",
+      "lesson": 15,
+      "sha256": "e5489e06bfff0bc9a6e007c98466a99dbccc56f71e2fe82303b26a35cd3e4f13",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/04/lessons/15-keyboard-interaction/resources/02-Keyboard-focus-repair-check.txt",
+      "lesson": 15,
+      "sha256": "196d2201304d463a4b636c11238a0b5eda33c9741f2c0b9ad69234268dca409d",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/04/lessons/16-form-semantics/resources/01-enquiry-fields.html.txt",
+      "lesson": 16,
+      "sha256": "b8d1c589a311ce46717a45de703f8c981650b79b00290e8ef2fc2ef9973b7134",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/04/lessons/17-inclusive-feedback/resources/01-feedback-states.html.txt",
+      "lesson": 17,
+      "sha256": "e13808eda6310c70db18596bcab747c497f244a6b203f5fae1d07a3de9d709ee",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/04/lessons/18-guided-build-accessible-interaction-and-forms/resources/01-Enquiry-form-and-menu-code.txt",
+      "lesson": 18,
+      "sha256": "5e13ad34b1ac2dc0dbf5ba1426c0a98b8db5a8a37955a9eaa37e51d1e5b7711d",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/04/lessons/19-challenge-and-review-accessible-interaction-and-forms/resources/01-enquiry-review.html.txt",
+      "lesson": 19,
+      "sha256": "beaf5c725d9f813aaa86eb9f049f692c46b9f02804ad9640a2035f1492a76ec0",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/04/lessons/19-challenge-and-review-accessible-interaction-and-forms/resources/02-enquiry-repair.js.txt",
+      "lesson": 19,
+      "sha256": "41430147ef67fa1b5d877d27a868c1e0ed32fb40104693f1e802e0ab6baa30b7",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/04/lessons/19-challenge-and-review-accessible-interaction-and-forms/resources/03-enquiry-verification.txt",
+      "lesson": 19,
+      "sha256": "df06d0519e2e4bd1a750238bfb5db2b837c856f955471aacc476d02447e41c40",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/05/lessons/20-values-and-control-flow/resources/01-Practice-estimate.txt",
+      "lesson": 20,
+      "sha256": "c0c4c39b5b87511981b42cf4334a5edc7903d24656f503fc9c0157a4849541a2",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/05/lessons/21-arrays-and-objects/resources/01-Estimator-data-and-Console-practice.txt",
+      "lesson": 21,
+      "sha256": "459e7a936ad24089b9c69aa7efa95d53ecc09664ce002c6bba13bba20977056f",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/05/lessons/22-functions-and-modules/resources/01-Service-estimator-example-files.txt",
+      "lesson": 22,
+      "sha256": "1ac8a44d594a797fd6da783b80c467680fa3d202ec5ef7e04c4cb3954ce533d9",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/05/lessons/24-guided-build-javascript-fundamentals/resources/01-quote-rules.txt",
+      "lesson": 24,
+      "sha256": "861755f012f80984a29fc3a7824faa30380d0d151fdde25d6cee41c4141863fa",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/05/lessons/24-guided-build-javascript-fundamentals/resources/02-quote.mjs.txt",
+      "lesson": 24,
+      "sha256": "2164f6cacca9929bbd12ba88f55ff729f6f0aed390e494ca9262bd7512fd7c86",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/05/lessons/24-guided-build-javascript-fundamentals/resources/03-try-quote.mjs.txt",
+      "lesson": 24,
+      "sha256": "69b35539391ea4d27ae71fb00fdd127847f0fa9143cb8a71c7beebb138af3c4f",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/05/lessons/25-challenge-and-review-javascript-fundamentals/resources/01-estimator.mjs.txt",
+      "lesson": 25,
+      "sha256": "e00dd2b164160bcda951bdfeec51917d5dd06b72b106459a08949b721e53c475",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/05/lessons/25-challenge-and-review-javascript-fundamentals/resources/02-estimator.test.mjs.txt",
+      "lesson": 25,
+      "sha256": "71e76668969511460c3a02e0dc1e8bc022ab6d38ec18e1e2c363477a9faedfc8",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/05/lessons/25-challenge-and-review-javascript-fundamentals/resources/03-corrected-estimator.mjs.txt",
+      "lesson": 25,
+      "sha256": "924034fbd22214fc90032fd9fb00b3974ffd3b603bf059224071edae7f9659b9",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/05/lessons/25-challenge-and-review-javascript-fundamentals/resources/04-review-notes.txt",
+      "lesson": 25,
+      "sha256": "52a22b17480927e14262dddae44c2d819141e3fc4d498a74b36146f2bc908be8",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/26-events/resources/01-events-demo.txt",
+      "lesson": 26,
+      "sha256": "e23311ef6a3ea572d75063e599cfaaccc5848dc9ed71e2a112ba2f07dc60a5e2",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/26-events/resources/02-single-listener-checklist.txt",
+      "lesson": 26,
+      "sha256": "0928a673418fa8948f337310731486958bf17105ce2627437b176d64efb4b287",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/27-dom-updates/resources/01-dom-update-demo-files.txt",
+      "lesson": 27,
+      "sha256": "a98472ec3778b27dbe1b30d926fa27dab10300e27ff1893fb2c44fa18b98cbf9",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/27-dom-updates/resources/02-local-server-commands.txt",
+      "lesson": 27,
+      "sha256": "2c9589578ccdc4c94684ec9caed6bb4ff7f838e02509438f21b0e27e7efc4ce7",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/27-dom-updates/resources/03-safe-dom-update-checklist.txt",
+      "lesson": 27,
+      "sha256": "a69af76dc6b89063ce870829c8b6461b8a2514ce911994f3012fd65a346f2547",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/28-state-and-storage/resources/01-preference.html.txt",
+      "lesson": 28,
+      "sha256": "1f8af5148b5f939d1c7ceedf1942fc512ed52bff5effcb20e89b628310cc92e7",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/28-state-and-storage/resources/02-Run-and-inspect.txt",
+      "lesson": 28,
+      "sha256": "50e5554fa5d0ba82bdfc0a83008710b28eab4945d881201efb25d100584cb9a5",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/28-state-and-storage/resources/03-Browser-storage-reference.txt",
+      "lesson": 28,
+      "sha256": "f7243dfc1c7113c9e00f3cb01515988e6689b3ff2a5fa7e02da441c74c640a83",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/29-validation-behavior/resources/01-validation-demo.html.txt",
+      "lesson": 29,
+      "sha256": "ecfe8df798c46b0e9ec14aa78a903f6e4fe29edb1897d48724aab973cc7b492d",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/30-guided-build-dom-and-persistent-preferences/resources/01-services.html.txt",
+      "lesson": 30,
+      "sha256": "a9477fd7f8d38291fd1517cfe0a0028e89acff3bd25262a8bbee1a505cdd7995",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/30-guided-build-dom-and-persistent-preferences/resources/02-contact.html.txt",
+      "lesson": 30,
+      "sha256": "fc9be78112fe0ec9c079f939d2149636f3453428bbde4bb632a7b5dbf954304f",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/30-guided-build-dom-and-persistent-preferences/resources/03-site-interactions.js.txt",
+      "lesson": 30,
+      "sha256": "14ba1e5e14691a670ffb87270729093b13bf75baf7d93ff9b096b847daa08823",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/30-guided-build-dom-and-persistent-preferences/resources/04-styles.css.txt",
+      "lesson": 30,
+      "sha256": "bffcf41ff41a847bc85ea79ec8fa90c32f81a906d34c3a0f38fdbf6ce387abb7",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/31-challenge-and-review-dom-and-persistent-preferences/resources/01-preference-corruption-test-record.txt",
+      "lesson": 31,
+      "sha256": "c0eb9fb86f96641d1c8aecba47a7f1530cee073fe197ab18fbd6b9154e40c042",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/31-challenge-and-review-dom-and-persistent-preferences/resources/02-preference-loading-repair.txt",
+      "lesson": 31,
+      "sha256": "be3ad2a7d4959382bb28517c1f7f49c3c36271f9063f8c0e20a5cb51d911e6cc",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/06/lessons/31-challenge-and-review-dom-and-persistent-preferences/resources/03-preference-corruption-commands.txt",
+      "lesson": 31,
+      "sha256": "e8be98cf2fac3718c043ddc2d3c9923a5b3ffde5df7dfd47a773d1614776ff33",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/07/lessons/32-fetch-and-asynchronous-flow/resources/01-Local-service-request-demonstration.txt",
+      "lesson": 32,
+      "sha256": "e862f06abce916ef8b1c9a835c276ddbc25e8dd067e5781a4910c4337c4bcfd7",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/07/lessons/33-loading-and-empty-states/resources/01-Service-listing-practice-files.txt",
+      "lesson": 33,
+      "sha256": "ebfb76fdf2626814b27844597f9ff0be8ece0a0fe4c6a441ce77e4a79c1f51db",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/07/lessons/34-failure-and-cancellation/resources/01-Failure-and-cancellation-local-example.txt",
+      "lesson": 34,
+      "sha256": "882dcb495b17515f32459842dc44b43451ec5281af11ea856e29217c9063c236",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/07/lessons/35-data-validation/resources/01-service-data-lab.html.txt",
+      "lesson": 35,
+      "sha256": "725a46fcb3b69d3699dc30190995563e9fe95d4c86ec9703e4635232a700db99",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/07/lessons/36-guided-build-api-driven-content/resources/01-Service-listing-files.txt",
+      "lesson": 36,
+      "sha256": "c7899be964b5f4b9a425d84d39f59236375c142b3b3cd052d653e05e05be9464",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/07/lessons/36-guided-build-api-driven-content/resources/02-Local-listing-checks.txt",
+      "lesson": 36,
+      "sha256": "129aceae48c96109f7391ff8bbe12f438d633f02f2c86f9967eee8207e68b17c",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/07/lessons/37-challenge-and-review-api-driven-content/resources/01-services-review.html.txt",
+      "lesson": 37,
+      "sha256": "8867e00a46d88eee307a26066da2dc7b0944ce0976d7ccfbcff83984e52bbc00",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/07/lessons/37-challenge-and-review-api-driven-content/resources/02-listing-review.txt",
+      "lesson": 37,
+      "sha256": "0cfbf7cff1e419c1bd1f2de55d30ca43dc7622cc88d59b75db1547a2595fb02a",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/07/lessons/37-challenge-and-review-api-driven-content/resources/03-local-run-commands.txt",
+      "lesson": 37,
+      "sha256": "8b178d5cf45ba50e4cec9871cdc9e340bfc12fac3e20be4f7f992ea678434a58",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/07/lessons/37-challenge-and-review-api-driven-content/resources/04-technical-reference-notes.txt",
+      "lesson": 37,
+      "sha256": "85026640bb7e88b68a76f3d6020ccad8137808faa9cce3a3c9d0029c890ceff7",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/08/lessons/38-unit-and-browser-checks/resources/01-Runnable-calculation-and-enquiry-check-example.txt",
+      "lesson": 38,
+      "sha256": "d40fbebbe4fb7feeac930ccbe3432a920782c327706a1bbfe07676648effbf97",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/08/lessons/39-accessibility-review/resources/01-Enquiry-accessibility-review-worksheet.txt",
+      "lesson": 39,
+      "sha256": "ef556ba5eb8d1fa40a0302478b2e3c2a4f599ef5aaeac76d3ccef4c006248d32",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/08/lessons/40-performance/resources/01-Measured-Page-Load-Worksheet.txt",
+      "lesson": 40,
+      "sha256": "d1f7f5da12cefe97e3705a23be80bd4f62fa343af994c550a1cfc0066bde0487",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/08/lessons/41-hosting-and-rollback/resources/01-release-runbook.txt",
+      "lesson": 41,
+      "sha256": "76cf9a90ea176a4aa6c95e8d308c23cff97c2219f7fedadf35e93c25b75ae953",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/08/lessons/42-guided-build-quality-and-deployment/resources/01-Quality-review-checklist.txt",
+      "lesson": 42,
+      "sha256": "b106ae2909009a05fc10bc90a721548861a348acde7e6107a3d7b91fcd2a1b0a",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/08/lessons/42-guided-build-quality-and-deployment/resources/02-Release-record.txt",
+      "lesson": 42,
+      "sha256": "6eb2933340a5c748572fdc2e9629384030b4331ad2df359c749ae1cda7933c87",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/08/lessons/43-challenge-and-review-quality-and-deployment/resources/01-Local-link-exercise.txt",
+      "lesson": 43,
+      "sha256": "fcff4de4ef4c309099d927499dcc5f72c6d793168bc02b5a943278f82ffb2488",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/08/lessons/43-challenge-and-review-quality-and-deployment/resources/02-Release-review-record.txt",
+      "lesson": 43,
+      "sha256": "b6b448ec29d9626c048b42d66d9ff034f8ed985bef244a9899add07238f640f9",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/08/lessons/43-challenge-and-review-quality-and-deployment/resources/03-Technical-source-notes.txt",
+      "lesson": 43,
+      "sha256": "a5f28c4b3e12bd70d9a5983d01247bc39f4797192537e76826bcc0d2e433479a",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/09/lessons/44-content-polish/resources/01-Content-polish-pass.txt",
+      "lesson": 44,
+      "sha256": "355b7367a0b1815b7d25afb9c2f64b4b388407455e12587e78aad4f66f1a5a20",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/09/lessons/45-cross-browser-validation/resources/01-Cross-browser-enquiry-comparison-worksheet.txt",
+      "lesson": 45,
+      "sha256": "cce2d848416528ff3c51dc19b51d7570f8ffc834f32b825a2275dbbdcdc01aa5",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/09/lessons/45-cross-browser-validation/resources/02-Browser-evidence-note.txt",
+      "lesson": 45,
+      "sha256": "52cdd78ca7763dad8bfe5908d602ec6240bc10567e3bbb7598d71254960dd1a1",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/09/lessons/46-regression-repair/resources/01-regression-lab-files.txt",
+      "lesson": 46,
+      "sha256": "f661c3cc59c226b9ef775a16eeb9af3b6b2928ff42972ffb92eda4fe91d693b2",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/09/lessons/47-handover/resources/01-HANDOVER.md",
+      "lesson": 47,
+      "sha256": "39094a4d878d41320ac4fd937af6820e9dd92af94a6209d29b79da4a209a32f4",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/09/lessons/47-handover/resources/02-handover-review-checklist.txt",
+      "lesson": 47,
+      "sha256": "c7c722d181405af842b8e832c5643239de66551d9df5e4da4c9531b6b5514447",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/09/lessons/48-guided-build-portfolio-capstone/resources/01-Capstone-submission-map.txt",
+      "lesson": 48,
+      "sha256": "179104921778392237b4f0379ffae20864051dc623235e773e865afe3c51c9ff",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/09/lessons/48-guided-build-portfolio-capstone/resources/02-Evidence-and-repair-log.txt",
+      "lesson": 48,
+      "sha256": "0196f76491ea15d866d0634a4ab7f4477886be41bccca2aa478d512460502dff",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/09/lessons/48-guided-build-portfolio-capstone/resources/03-Decision-and-handover-check.txt",
+      "lesson": 48,
+      "sha256": "5c0459605d2539b3f562efdc67c53c4750335ba0c8b4a2f7cea4a17ec60c80ba",
+      "kind": "unchanged original handout"
+    },
+    {
+      "path": "modules/09/lessons/49-challenge-and-review-portfolio-capstone/resources/01-Final-submission-review-record.txt",
+      "lesson": 49,
+      "sha256": "310d537190aff6667e606d516506bf6a7f90ebcf35b4f3c2c7ea94cf6e6c3223",
+      "kind": "unchanged original handout"
+    }
+  ],
+  "independentCompanions": [
+    {
+      "lessons": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "setup": "modules/05/fundamentals-lab/README.md",
+      "files": [
+        {
+          "path": "modules/05/fundamentals-lab/20-visits/console.js",
+          "sha256": "c85f711de900c1b77fa7b8d717e4aa8c6729d6f8b8c84957ef5649c5a7a56dbb"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/21-data/console.js",
+          "sha256": "a35228eb7628040edb7d07e34f46f2c392047375a56955603e55c1bcf2b57f17"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/22-modules/solution/app.mjs",
+          "sha256": "adae988b9e90b766a0f7a529292e12336f5fc253bb1660eaae853f6d2ccdf87f"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/22-modules/solution/check.mjs",
+          "sha256": "74f163317574aecca8a8b6f48a631c60937e240ac0ffc09d9ef2e16847c909e5"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/22-modules/solution/estimate.mjs",
+          "sha256": "bb5da7c33565a76b2b0d3465afc06a8b8d0b535632741b7b0796a6b779dbb5fc"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/22-modules/solution/index.html",
+          "sha256": "b091fec739fbcaa31b99e8297ad8cfb9fe8c6c62f52fe7d0cff8ea10d71cca8f"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/22-modules/starter/app.mjs",
+          "sha256": "c828dbce1d26f897463ac55be51cb007dbd51ce8aa8d4db804daaa207eedcc3a"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/22-modules/starter/index.html",
+          "sha256": "b091fec739fbcaa31b99e8297ad8cfb9fe8c6c62f52fe7d0cff8ea10d71cca8f"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/23-debugging/extension-repair/debug-case.js",
+          "sha256": "dc11a55733b52aeafc7a9df144379e53c5b9a42b33c285370f9d660a3fc78272"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/23-debugging/extension-repair/debug.html",
+          "sha256": "8f2ef6d8f0a052dfaeb5403161ed093114110f77caa9ebd9602677ebfd166c4d"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/23-debugging/extension-repair/estimator.js",
+          "sha256": "353b9f4200e4de6f0acf095794290ca72c3c1564bf147586d19a781e1e802962"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/23-debugging/starter/debug-case.js",
+          "sha256": "dc11a55733b52aeafc7a9df144379e53c5b9a42b33c285370f9d660a3fc78272"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/23-debugging/starter/debug.html",
+          "sha256": "8f2ef6d8f0a052dfaeb5403161ed093114110f77caa9ebd9602677ebfd166c4d"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/23-debugging/starter/estimator.js",
+          "sha256": "25692be7b8559a9d306146d17b3dafede5655b84c0467766bfe01402898fbda8"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/README.md",
+          "sha256": "b83a56e62a99bec37c259a7082fbbdcc3930740a70a034e0f2946c608884d7c9"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/lab.test.mjs",
+          "sha256": "65c26665edaa97d3b45ec69456eedbe5dfffdf4bd463077e0974d3142a3c6ec4"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/package.json",
+          "sha256": "a10cb1f9ed6ca0431e5f0a71c276761aaf087e71fa0718f3fc7d0fa209d15e86"
+        },
+        {
+          "path": "modules/05/fundamentals-lab/preview.mjs",
+          "sha256": "0eb560d46db5b04d223ef98c1e931e585441000f68ad2be93e525f3d982861e6"
+        }
+      ],
+      "provenance": "extracted/new local companion; see setup for exact differences; not recovered originals"
+    },
+    {
+      "lessons": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "setup": "modules/06/dom-lab/README.md",
+      "files": [
+        {
+          "path": "modules/06/dom-lab/26-events/duplicate/events.js",
+          "sha256": "b40f50fc8f015fbc9797b7d6ec4bd2b00d60f824447511d13729bdb685a58c80"
+        },
+        {
+          "path": "modules/06/dom-lab/26-events/duplicate/index.html",
+          "sha256": "3dfbc4d34995f08677dca9099fba6abab5eb8d7a984b241ea400080b779930c6"
+        },
+        {
+          "path": "modules/06/dom-lab/26-events/solution/events.js",
+          "sha256": "fd557069d16a79ddf9bda3e5c0c12e3be134a3e5dcbb95425fcd0aeb6e55fbd6"
+        },
+        {
+          "path": "modules/06/dom-lab/26-events/solution/index.html",
+          "sha256": "3dfbc4d34995f08677dca9099fba6abab5eb8d7a984b241ea400080b779930c6"
+        },
+        {
+          "path": "modules/06/dom-lab/27-text/app.js",
+          "sha256": "93a055b5a64171f284087f1371c992f1acca733364bd98f759623fc931b226de"
+        },
+        {
+          "path": "modules/06/dom-lab/27-text/index.html",
+          "sha256": "03c7e2e322670ab6a08dcba35f48bd56f3ac6e034d12ee446766af443cae6b40"
+        },
+        {
+          "path": "modules/06/dom-lab/27-text/styles.css",
+          "sha256": "57523c32eb0e1f2dc7a84cfb8b7a67baae2f465379e46dd2369180f7ba0d8051"
+        },
+        {
+          "path": "modules/06/dom-lab/28-storage/preference.html",
+          "sha256": "6386d7eb0295f392457412a51d6f4ff949fd1775a7b69d8220a6561df604fe22"
+        },
+        {
+          "path": "modules/06/dom-lab/29-feedback/validation-demo.html",
+          "sha256": "7e2dfefb5d74f3f25854b86af58983403bee0c2b79d8c331374229ce886b7e54"
+        },
+        {
+          "path": "modules/06/dom-lab/30-guided/contact.html",
+          "sha256": "0c87ac8296815fae9e8602bee0d30757dbcaea966732740156ea64a1c1137e59"
+        },
+        {
+          "path": "modules/06/dom-lab/30-guided/services.html",
+          "sha256": "a24a24b32965a37f0e3a745a75618b05510c8d02400804cd0cd29992c503e882"
+        },
+        {
+          "path": "modules/06/dom-lab/30-guided/site-interactions.js",
+          "sha256": "20e038f8fc352cba07bce3d5df707930a4efc04e8bf99a2ca0758224e00133d7"
+        },
+        {
+          "path": "modules/06/dom-lab/30-guided/styles.css",
+          "sha256": "eaf5914add3f0570c182f6249e1d16dff216eb25287633d7ed5eb6acd5d45194"
+        },
+        {
+          "path": "modules/06/dom-lab/31-recovery/solution/scripts/preferences.js",
+          "sha256": "73dc600238cb511caf6ee09e208198b7056a607c3a32e0696aa932b82e273ddf"
+        },
+        {
+          "path": "modules/06/dom-lab/31-recovery/solution/services.html",
+          "sha256": "f14f72f0afeb2304091405e23eab557ffad5ea9173ce9ea8fb21445a5334aba0"
+        },
+        {
+          "path": "modules/06/dom-lab/31-recovery/starter/scripts/preferences.js",
+          "sha256": "33832c09871fc4f388a25fe2d1acb9ea5f3b620eec541dfcb525fe0911a5c3e4"
+        },
+        {
+          "path": "modules/06/dom-lab/31-recovery/starter/services.html",
+          "sha256": "f14f72f0afeb2304091405e23eab557ffad5ea9173ce9ea8fb21445a5334aba0"
+        },
+        {
+          "path": "modules/06/dom-lab/README.md",
+          "sha256": "f2d89df8112a1bba73787f31c4e3e5237104a869fdb07b6813cc9a3967331a6c"
+        },
+        {
+          "path": "modules/06/dom-lab/check.test.mjs",
+          "sha256": "79fabf98472dd33ac719f629e351650e8714e57a220f8137c407305ddc16e429"
+        },
+        {
+          "path": "modules/06/dom-lab/preview.mjs",
+          "sha256": "0e8fd9f0157f64f78cba063ba74e5a2dabbb5bf99d8ea1b6a551955133cd42ec"
+        }
+      ],
+      "provenance": "extracted/new local companion; see setup for exact differences; not recovered originals"
+    },
+    {
+      "lessons": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "setup": "modules/07/response-lab/README.md",
+      "files": [
+        {
+          "path": "modules/07/response-lab/32-trace/api/services.json",
+          "sha256": "1795a9b01ed5ab8869c83350f79857343947c84e850af6ccaec842d6108ce9e2"
+        },
+        {
+          "path": "modules/07/response-lab/32-trace/app.js",
+          "sha256": "10a540deabb1df61e872e24e4a94405568a95241295204c409e3f784ce0b7674"
+        },
+        {
+          "path": "modules/07/response-lab/32-trace/index.html",
+          "sha256": "0d3f7e018d5ed0352a31ccd63d8afdb6a840e9d7086fc8a8134dcb9cd1b06e0f"
+        },
+        {
+          "path": "modules/07/response-lab/33-states/index.html",
+          "sha256": "84ec59ba69b054efdc0748d7ed7b17b83df8de67e37a19bfa10aae16d43a713a"
+        },
+        {
+          "path": "modules/07/response-lab/33-states/services.js",
+          "sha256": "56c8dfea0db6c1b2e1d98dea83d0a88a8b791e60dba2dfbd223cff5a872c1586"
+        },
+        {
+          "path": "modules/07/response-lab/33-states/services.json",
+          "sha256": "8ff03a671718a96d1b43fdbc07066d1091c7bdf135abe1d0b1861193a2cccc7e"
+        },
+        {
+          "path": "modules/07/response-lab/34-refresh/index.html",
+          "sha256": "6f83a12f3c6cb81e3ee788032030f49528e35712a7432588e0eddebc987442c0"
+        },
+        {
+          "path": "modules/07/response-lab/35-validation/index.html",
+          "sha256": "84c173bd9158c8c1a93f362b3326894b03675f48116c525df08f7b20d2390b94"
+        },
+        {
+          "path": "modules/07/response-lab/35-validation/services.js",
+          "sha256": "81c1103b55c586a5998506e1c395c249fc152f4a991647f7cbd50440f15730b6"
+        },
+        {
+          "path": "modules/07/response-lab/README.md",
+          "sha256": "9204c448d7f191be44e4b5fdefe69790d3b2114b729bcb425ffeb6d4559c9b2f"
+        },
+        {
+          "path": "modules/07/response-lab/check.test.mjs",
+          "sha256": "839b9c14e1a3ec3803510e64841bcd723dff0595d4636e7b66ab101b7c22784a"
+        },
+        {
+          "path": "modules/07/response-lab/preview.mjs",
+          "sha256": "47df22b1ce4f67843b66015814fb2dcd3c3c982c7e8515e467be8b700e119b25"
+        }
+      ],
+      "provenance": "extracted/new local companion; see setup for exact differences; not recovered originals"
+    },
+    {
+      "lessons": [
+        39,
+        40
+      ],
+      "setup": "modules/08/quality-lab/README.md",
+      "files": [
+        {
+          "path": "modules/08/quality-lab/39-review/solution.html",
+          "sha256": "dedb9054c5de56f95aee3544610deff800504e5e505e8576aee5e5136623a550"
+        },
+        {
+          "path": "modules/08/quality-lab/39-review/starter.html",
+          "sha256": "875ab3e3897a269721d693af6b64300e8e1a00a7e0b6e98fd74bfbeffa7f4bd8"
+        },
+        {
+          "path": "modules/08/quality-lab/40-layout/baseline.html",
+          "sha256": "52f4f51901bf0893f19bf4905db0cc883ad7ed94ac88d064a651fc8a7177c423"
+        },
+        {
+          "path": "modules/08/quality-lab/40-layout/solution.html",
+          "sha256": "04add32fcb683f4365c7028a47a0e81f68af1fa361f3517f9268ec5fd1404abc"
+        },
+        {
+          "path": "modules/08/quality-lab/README.md",
+          "sha256": "ab5d11e0b1659e966b620baa87d3c5cb46d431aeba728ca93d82f51f929c84f0"
+        },
+        {
+          "path": "modules/08/quality-lab/preview.mjs",
+          "sha256": "a37625ff2c1ef5d6a8f50afc6e5a03454e7f89ddf0cf5d953b7c4a6f05528de3"
+        }
+      ],
+      "provenance": "extracted/new local companion; see setup for exact differences; not recovered originals"
+    },
+    {
+      "lessons": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "setup": "modules/09/capstone-lab/README.md",
+      "files": [
+        {
+          "path": "modules/09/capstone-lab/HANDOVER.md",
+          "sha256": "0202eb864590788fe332d910718e67690103dfbf0fe83b9c4d4b1617903afec4"
+        },
+        {
+          "path": "modules/09/capstone-lab/README.md",
+          "sha256": "8ac27561a4fbdb61ced64f18cb910df01fb913e89f5aea36acdc8069eec85304"
+        },
+        {
+          "path": "modules/09/capstone-lab/check.test.mjs",
+          "sha256": "04aeddc41c6fa958d6ed30728a658ef436192eda1a08b260afe0b1f16d197819"
+        },
+        {
+          "path": "modules/09/capstone-lab/evidence/checks.md",
+          "sha256": "9dafbee99c1c35cc2e399bbbafe86cf71ff8bb851cf095e8000412508d5b0255"
+        },
+        {
+          "path": "modules/09/capstone-lab/evidence/decisions.md",
+          "sha256": "3b3e64c90eba10435ca7b84e4bed99fa07a844bfedfefadf43823c458438b063"
+        },
+        {
+          "path": "modules/09/capstone-lab/evidence/index.md",
+          "sha256": "f3b9b1b3953c91d9bf25187d16b5ad5e9000272fd0885e0dc09fa23d9252ed57"
+        },
+        {
+          "path": "modules/09/capstone-lab/preview.mjs",
+          "sha256": "65a45a2c020bc98faceaa2ad74e9eb00bd2926bc86afad903505dc8a3d9490f4"
+        },
+        {
+          "path": "modules/09/capstone-lab/riverside/solution/contact.html",
+          "sha256": "46165bb9090962070b73c4ef8ba40a8dfbb09ac8c81450f050890950bceac838"
+        },
+        {
+          "path": "modules/09/capstone-lab/riverside/solution/index.html",
+          "sha256": "30328a8c7f3bbd948ebf2a440c8a0e133f421ed737c5530e12ecf4b1871e6f7b"
+        },
+        {
+          "path": "modules/09/capstone-lab/riverside/solution/services.html",
+          "sha256": "57db872d24e935a9509e7d6c9ba051e1b38758aa4826cd2b2aade23c585c4097"
+        },
+        {
+          "path": "modules/09/capstone-lab/riverside/solution/styles.css",
+          "sha256": "a852dc5dc29f2f1198e6ff08fa39fdef0e21a319ae7ba035891307440ddc8ff9"
+        },
+        {
+          "path": "modules/09/capstone-lab/riverside/starter/contact.html",
+          "sha256": "f8caeda6b505bbcdf9cc6caee30508839c13c4bf9b40719b9cca8b4b4c3047fc"
+        },
+        {
+          "path": "modules/09/capstone-lab/riverside/starter/index.html",
+          "sha256": "5014ce48b6ad762550c71380f0263bcbd96d5a75e2c5cc4fa7ef8daeb9f5c98b"
+        },
+        {
+          "path": "modules/09/capstone-lab/riverside/starter/services.html",
+          "sha256": "52f65e0547d5405048c766eda02876629da2e095c79bb366203b595be46df370"
+        },
+        {
+          "path": "modules/09/capstone-lab/riverside/starter/styles.css",
+          "sha256": "aeb8e73d84f5f434a5f5b26f133937e2352d4fe8816525084eeb679f439b7a69"
+        }
+      ],
+      "provenance": "new local portfolio comparison and evidence companion; reuses exact integrated site and L46 sample, no recovered original deployment"
+    },
+    {
+      "lessons": [
+        36,
+        37
+      ],
+      "setup": "modules/07/listing-lab/README.md",
+      "provenance": "new additive saved-lesson companion; exact extraction/adaptations and local-only hosting boundaries labelled in README",
+      "files": [
+        {
+          "path": "modules/07/listing-lab/README.md",
+          "sha256": "6e83292befe10088147572c8b5ee5451aa01a589d1474012e5441f03ba3e2a26"
+        },
+        {
+          "path": "modules/07/listing-lab/check.test.mjs",
+          "sha256": "958ded8c1a961a9c378d1ac8f39442b7cedb70523f2fb0428d028063afabbb38"
+        },
+        {
+          "path": "modules/07/listing-lab/listing.css",
+          "sha256": "a642437cf653c2e14f4c4af8072ed156ea29fb54d9489b823d4fe4ec2b1c5a33"
+        },
+        {
+          "path": "modules/07/listing-lab/practice-services.json",
+          "sha256": "3c173529198b720fbfb970bc24e5fdc9f7f2b91b0cd09bce44be54318b0b6562"
+        },
+        {
+          "path": "modules/07/listing-lab/preview.mjs",
+          "sha256": "59556ebb29a6cc96fec791e598b9f1cb2b3d40f0872eae27240d41d967be5fd0"
+        },
+        {
+          "path": "modules/07/listing-lab/service-config.js",
+          "sha256": "858f18779258b8e9aadcc3151966f6b1d59e3b377d75e19afcfd87a29e508bea"
+        },
+        {
+          "path": "modules/07/listing-lab/service-fixture.js",
+          "sha256": "b81fb07a17cb239780b29ab2e0aceb6fedca83594ad829a0ec4dfa8ff7799bc3"
+        },
+        {
+          "path": "modules/07/listing-lab/services-data.js",
+          "sha256": "04ad24125c244f4a5ad9e55a1ee651f8b7e7d2da2398a78ccf60808df88c592f"
+        },
+        {
+          "path": "modules/07/listing-lab/services.html",
+          "sha256": "b3bdf561b401c5dae238fa2a75810c4e19bfa5b0664ce9f17bb681a470a5e9d6"
+        },
+        {
+          "path": "modules/07/listing-lab/services.js",
+          "sha256": "8f6fe08a39f5310bc96e7030b1d3383dedae7877560080835ce1bc3c23809a3b"
+        }
+      ]
+    },
+    {
+      "lessons": [
+        38
+      ],
+      "setup": "modules/08/check-lab/README.md",
+      "provenance": "new additive saved-lesson companion; exact extraction/adaptations and local-only hosting boundaries labelled in README",
+      "files": [
+        {
+          "path": "modules/08/check-lab/README.md",
+          "sha256": "1b74dd18f417fe792144067d369ebffebdaf4bf755390cf6303d8150da461331"
+        },
+        {
+          "path": "modules/08/check-lab/enquiry.html",
+          "sha256": "b862c4fe39c15f85685c962658c7ea4ae900b14cdf0271e3f106260029915662"
+        },
+        {
+          "path": "modules/08/check-lab/estimator.js",
+          "sha256": "e96e675b8b07ac83cc4b7ea5cfa4db3c98d2ce4c7779123a0bf8704de7f4faa1"
+        },
+        {
+          "path": "modules/08/check-lab/index.html",
+          "sha256": "9fd936bc98ce62ede49f19937b27476a8087da946b53e36ee529fef2eae7a79f"
+        },
+        {
+          "path": "modules/08/check-lab/package.json",
+          "sha256": "dcb3f8605782c8ec5a41502d75698f40065a4e13d4fa18c202b16837cd3f86ec"
+        },
+        {
+          "path": "modules/08/check-lab/server.js",
+          "sha256": "bed26b29e06d4778bc5a0426422e7c1d38616ad3217065da5f9ce9091b1be8c4"
+        },
+        {
+          "path": "modules/08/check-lab/tests/enquiry-browser.mjs",
+          "sha256": "ef0c3964c047ff25022a27212b614ea96b7cbffdc232ad9191a2a1b6b5f05f73"
+        },
+        {
+          "path": "modules/08/check-lab/tests/estimator.test.js",
+          "sha256": "9435c8449cc00cd616bdcf42cbbc0006c05d437ecdeed911868f3b4514fef044"
+        },
+        {
+          "path": "modules/08/check-lab/tests/server.test.js",
+          "sha256": "1484c9fbe06193f96d5451a15f92d43cbe9c656b36515ad85a90acdd357a4db0"
+        }
+      ]
+    },
+    {
+      "lessons": [
+        41,
+        42,
+        43
+      ],
+      "setup": "modules/08/release-lab/README.md",
+      "provenance": "new additive saved-lesson companion; exact extraction/adaptations and local-only hosting boundaries labelled in README",
+      "files": [
+        {
+          "path": "modules/08/release-lab/README.md",
+          "sha256": "03bd8748a229f6ec238b79a10e75f6f0c2d0662531d3822821ef304e914d2adc"
+        },
+        {
+          "path": "modules/08/release-lab/check.test.mjs",
+          "sha256": "162c80d82686d82a8a9f8437d1e0d8759eb0017491d6a9758e334133997a3801"
+        },
+        {
+          "path": "modules/08/release-lab/prepare.py",
+          "sha256": "13567f93a2fe7ca8220a8c720717019ca6adeffbf382a76a6a4f11cf6a726ecc"
+        },
+        {
+          "path": "modules/08/release-lab/preview.mjs",
+          "sha256": "2515a75433af257f087f301edb439b9feb8f07483f4ffbac4a2b5e4815762693"
+        },
+        {
+          "path": "modules/08/release-lab/quality-inputs.md",
+          "sha256": "67f2d2c8d7b40961716a05e1fb0bf865572d444e0181f4ce9f8d3e5d693e4e1b"
+        }
+      ]
+    },
+    {
+      "lessons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "setup": "modules/02/early-lab/README.md",
+      "provenance": "exact original code extractions plus explicitly reconstructed exercise/solution stages; public L02, manual DevTools/Firefox and zoom not run",
+      "files": [
+        {
+          "path": "modules/02/early-lab/03-semantic/index.html",
+          "sha256": "9d9300d4fc6bebd26708ad1add6fc969a3b935faf6405df74f96562cf0e59b0e"
+        },
+        {
+          "path": "modules/02/early-lab/03-semantic/starter.html",
+          "sha256": "3d88c182d9475c6a74c9eb7be591bcef3f9d5c50627ee1070085695f0478cc03"
+        },
+        {
+          "path": "modules/02/early-lab/04-media/brand.svg",
+          "sha256": "2863228d482621a361ac5de295bb8e45fde65f0fb5b2c1815598e100a8effe97"
+        },
+        {
+          "path": "modules/02/early-lab/04-media/links-media.html",
+          "sha256": "927c51a2f21cf538a4076aab5c6ee816e4873ef3e65239b277f0b2703586c07d"
+        },
+        {
+          "path": "modules/02/early-lab/04-media/service-steps.svg",
+          "sha256": "da37416a5673a1b600dec8a6ee8ca3e11f000cbe24a8dd2d92802e9d436777ab"
+        },
+        {
+          "path": "modules/02/early-lab/04-media/solution.html",
+          "sha256": "fe671ba05baeeaaee3b4eb5b6e3ecc85ca87c1dadd8240d151dae500a42066e1"
+        },
+        {
+          "path": "modules/02/early-lab/04-media/sparkle.svg",
+          "sha256": "f2f7f7eef61f541e76ef22f0b9bc6ef0a6fff3e5f72b1e92bbd6cee9b535bfa3"
+        },
+        {
+          "path": "modules/02/early-lab/05-inspect/devtools-practice.html",
+          "sha256": "7200bc469f9db94f2a89e5e0c26b731f8b3e14e51740601ba67a78b4efeb6288"
+        },
+        {
+          "path": "modules/02/early-lab/06-cedar-stone/about.html",
+          "sha256": "3f00b8d30c7176a7d9e6a4b8b59d0ecf133abaac0725d84f302fc5e82cb111f7"
+        },
+        {
+          "path": "modules/02/early-lab/06-cedar-stone/assets/garden-scene.svg",
+          "sha256": "59734fef83aab8036ef700aa138d0c259ff2e2d1295038926fd0dbe7d627655d"
+        },
+        {
+          "path": "modules/02/early-lab/06-cedar-stone/contact.html",
+          "sha256": "572133e7724e713ca98c91d1f1364155612fd84a944da6b699300392894fdda2"
+        },
+        {
+          "path": "modules/02/early-lab/06-cedar-stone/index.html",
+          "sha256": "301ff9a09eb4e2dadf5691abbe9cf2bbda49378c46941e9aa07624e0e782f4c2"
+        },
+        {
+          "path": "modules/02/early-lab/06-cedar-stone/services.html",
+          "sha256": "839927994653a927180c741e1f723761dd9083edd4245dbf1910d1d2b116a9ff"
+        },
+        {
+          "path": "modules/02/early-lab/07-coastline/contact.html",
+          "sha256": "1e0af3f09286357a9499c77493caf3fa3e6b1722812174861d79afda818611ee"
+        },
+        {
+          "path": "modules/02/early-lab/07-coastline/index.html",
+          "sha256": "ca28944184a6d5e58e13c0822cf9ebc75e75c29442a3c1ff42553738e5021087"
+        },
+        {
+          "path": "modules/02/early-lab/07-coastline/services.html",
+          "sha256": "0ca2a80a0d61102ade829e3915bcb0cea2b9b664e53d1b4c63ba2b214ae66c54"
+        },
+        {
+          "path": "modules/02/early-lab/07-coastline/style.css",
+          "sha256": "ae70617d20f56c1380e29ed6072c9c954f2c91ecd50e1a7c0dd231f57b3ed4b3"
+        },
+        {
+          "path": "modules/02/early-lab/08-cascade/cascade-demo.html",
+          "sha256": "82a806b1a42c73e47030210d687146202e4001a2d0787f854c4c4c03e6b103fe"
+        },
+        {
+          "path": "modules/02/early-lab/08-cascade/solution.html",
+          "sha256": "22490834dcd0e0cc461192c79e2e0f5a0fa50b40e1c59988aca150bf0f9b792c"
+        },
+        {
+          "path": "modules/02/early-lab/08-cascade/tie.html",
+          "sha256": "39cc87a5252bb0501a4d2ec49cc1f3692807bba906fb487fc49db09733c98a7d"
+        },
+        {
+          "path": "modules/02/early-lab/09-box/box-model.html",
+          "sha256": "16d36008676d72081bc01ba469331886ab962ce4feb21967bf93e19b4aec497a"
+        },
+        {
+          "path": "modules/02/early-lab/09-box/solution.html",
+          "sha256": "32ad2a59eca1dc2b9697c20e29d575a02d85092104e6415e6b60f4990ec3565d"
+        },
+        {
+          "path": "modules/02/early-lab/10-layout/flex/layout-lab.html",
+          "sha256": "cd1850476faf0ff86abb7e85d0626eeb4b0a638417936ccf7917e96afbe62f48"
+        },
+        {
+          "path": "modules/02/early-lab/10-layout/solution/layout-lab.html",
+          "sha256": "91fcf1654f52c1c16311f31d90a0a31f3ad8b21d5d61669a7e08f9c3a701e1f8"
+        },
+        {
+          "path": "modules/02/early-lab/10-layout/starter/layout-lab.html",
+          "sha256": "295fdc86d85f94b8f762ab31f319fccee4997eb21bfc8d04458666167348d928"
+        },
+        {
+          "path": "modules/02/early-lab/11-responsive/solution/index.html",
+          "sha256": "de5ff344d814218dd39d68fef97f5ab04a6c2a8e468c9c2075953d6ff344f251"
+        },
+        {
+          "path": "modules/02/early-lab/11-responsive/solution/styles.css",
+          "sha256": "cbdcba23f4a078a2a9066bb7e4217b381fbf23656b940d9cde7bd9aec2be54bb"
+        },
+        {
+          "path": "modules/02/early-lab/11-responsive/starter/index.html",
+          "sha256": "de5ff344d814218dd39d68fef97f5ab04a6c2a8e468c9c2075953d6ff344f251"
+        },
+        {
+          "path": "modules/02/early-lab/11-responsive/starter/styles.css",
+          "sha256": "0cb8e72881e3ccfbe93624ff30dbb967574639b4eaba4a5f47e5b791ae9ac0e1"
+        },
+        {
+          "path": "modules/02/early-lab/12-cedar-lane/contact.html",
+          "sha256": "7dcbf5ad9ed39b2522a9e47c9a1714e320aa290c9606f2900b0d56d85cd8f48f"
+        },
+        {
+          "path": "modules/02/early-lab/12-cedar-lane/index.html",
+          "sha256": "bdbe12967eae88808b0ee3ea136c9498614e52fbce8266cab49d974dd13a3c19"
+        },
+        {
+          "path": "modules/02/early-lab/12-cedar-lane/services.html",
+          "sha256": "484704d1d0b062fe2873b6e13baf234250094574dfb27dbd595012598e7c0e5e"
+        },
+        {
+          "path": "modules/02/early-lab/12-cedar-lane/styles.css",
+          "sha256": "59a5c91a12d746c69e9a15593db8c1cf52b4d975afe438a9c59be0f85e004dbb"
+        },
+        {
+          "path": "modules/02/early-lab/README.md",
+          "sha256": "018f8949dbc4f27fc928b193673efb63690ec6fedfef661914bd1ea168430c86"
+        },
+        {
+          "path": "modules/02/early-lab/check.test.mjs",
+          "sha256": "ccc04545f0a5b9e911541505b13ec1d278d96480a370e5c567265fc53e1dbdfa"
+        },
+        {
+          "path": "modules/02/early-lab/preview.mjs",
+          "sha256": "f153b1890af3439a49f1349b1ed2339de67c9e1b97e240e314a7ff6402f53b1e"
+        }
+      ]
+    },
+    {
+      "lessons": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "setup": "modules/04/access-lab/README.md",
+      "provenance": "new exact original extractions and explicitly assembled/scene-derived stages; reuses prior valid examples and distinguishes static/native/custom states",
+      "files": [
+        {
+          "path": "modules/04/access-lab/14-labels/error.html",
+          "sha256": "eaa198a085c44a137beff6122e5c4e2eab1c092a372b947d2c9852206565714b"
+        },
+        {
+          "path": "modules/04/access-lab/14-labels/normal.html",
+          "sha256": "ae8bb2b2a0699c04ad384b075901b2706ec502b4edbf8f10a15fce8a5aab1186"
+        },
+        {
+          "path": "modules/04/access-lab/14-labels/starter.html",
+          "sha256": "064c29e654dfc37c816fe9e7b2adc0014c46b5699829ec0dc2ef752ca749938d"
+        },
+        {
+          "path": "modules/04/access-lab/15-keyboard/keyboard-demo.html",
+          "sha256": "9b2f68c7921d02e1533d30070391cbe20e0ecd5ed9b6f27fea2d8f2bef6f61a8"
+        },
+        {
+          "path": "modules/04/access-lab/15-keyboard/solution.html",
+          "sha256": "ca148bcc882361df05cecd33c445a3363035a0e3a7e7db83cc4757263002ed47"
+        },
+        {
+          "path": "modules/04/access-lab/16-fields/enquiry-fields.html",
+          "sha256": "49ad2ba701aaf3859d0cfd4b2ebe16c3e7f576f6fda5c64a73dde032c156567a"
+        },
+        {
+          "path": "modules/04/access-lab/17-feedback/feedback-states.html",
+          "sha256": "327e20793f216258047e3eefa9bbc5ac884bcc952217205fe470c1450ebd3f42"
+        },
+        {
+          "path": "modules/04/access-lab/18-enquiry/contact.html",
+          "sha256": "a885f62424939c84de6f1f5c03dd85ee84b22e971ddacc1c0e1ad2b2d1ac5f54"
+        },
+        {
+          "path": "modules/04/access-lab/18-enquiry/index.html",
+          "sha256": "d44da23dca6fd9bd9c5df691f5177e1449432c3626c4ef6663c42430ef8f35af"
+        },
+        {
+          "path": "modules/04/access-lab/18-enquiry/services.html",
+          "sha256": "450db36fd71f6bdaa62023ec843ea42d3edcd4ca6a3b413990ec0c02f5e5ad7d"
+        },
+        {
+          "path": "modules/04/access-lab/18-enquiry/styles.css",
+          "sha256": "cf8d7ea0438a234600611a4bcc1209190f101b0491856d980c71bbf38dbd1bbc"
+        },
+        {
+          "path": "modules/04/access-lab/README.md",
+          "sha256": "08b12e3936964c6df4797abf4dfa05f631a727d595238bc0f8c509edac4552c7"
+        },
+        {
+          "path": "modules/04/access-lab/check.test.mjs",
+          "sha256": "c0aa05e3f9991fdcac2a5eb6877e14252114684720394187c7400a9c887d39f3"
+        },
+        {
+          "path": "modules/04/access-lab/preview.mjs",
+          "sha256": "a067694fd5faef0a77ab57b5081b49ad26899465192dae7216a7873d2c721bb7"
+        }
+      ]
+    },
+    {
+      "lessons": [
+        24,
+        25
+      ],
+      "setup": "modules/05/quote-lab/README.md",
+      "provenance": "new exact original extractions and explicitly assembled/scene-derived stages; reuses prior valid examples and distinguishes static/native/custom states",
+      "files": [
+        {
+          "path": "modules/05/quote-lab/24-hourly/check.test.mjs",
+          "sha256": "673066cd6916e0d5b056ca60c771c4410d37f7fa65b35341312764f4cf204db5"
+        },
+        {
+          "path": "modules/05/quote-lab/24-hourly/quote-rules.txt",
+          "sha256": "e1eafd91651992afd20aa685344b958b47bc06e6166e0254d39176e4f641361d"
+        },
+        {
+          "path": "modules/05/quote-lab/24-hourly/quote.mjs",
+          "sha256": "a904820e1657ffe48aeb0f3b6369c61c962b0680cf31f67da4ada5886f2ad60d"
+        },
+        {
+          "path": "modules/05/quote-lab/24-hourly/try-quote.mjs",
+          "sha256": "c0c8e2d6a0b669f6baf5bbd628b3fb8cec59a8dc2a2f74cc8c8bab02aaa5c7f6"
+        },
+        {
+          "path": "modules/05/quote-lab/25-threshold-only/estimator.mjs",
+          "sha256": "e6126ee9b59d5a58911a82d9c8bbbea8c0b8f6e0c6d8dd6fbe52508ecdb9b66c"
+        },
+        {
+          "path": "modules/05/quote-lab/25-threshold-only/estimator.test.mjs",
+          "sha256": "57eeb83e38acb691e53d47d4e4f329f79fb715bfea26c683e8d759b90184b44d"
+        },
+        {
+          "path": "modules/05/quote-lab/README.md",
+          "sha256": "09e550b2251e2d19d3179815f5b00c58f0a623965d0acc55657b5ad5be35c4c7"
+        }
+      ]
+    }
+  ],
+  "supplementalIntegratedRoute": {
+    "setup": "project/README.md",
+    "files": [
+      {
+        "path": "project/.gitignore",
+        "sha256": "b45a1b555f0d7afa52fe0b313c94d454f083bc93dc3b95e7dd0a5e124e15f8d5"
+      },
+      {
+        "path": "project/HANDOVER.md",
+        "sha256": "36889d87970eae818461fdabd533264b01f6d91bac4ccb75af6691f1049e73db"
+      },
+      {
+        "path": "project/README.md",
+        "sha256": "7413031f86bfcf73350fb69a67cb6f2d17d1279f4bf5d1eab4cc4841b80fbeb4"
+      },
+      {
+        "path": "project/examples/README.md",
+        "sha256": "199889851ab6f1b6d4945a2fca68fd5ffb4fc88f16459f4eebf6e23d46ade5d0"
+      },
+      {
+        "path": "project/examples/api-retention/services.json",
+        "sha256": "ff63d20a1993d4e9578cdc9159106f7080976684f5d39ff6b3dadd2d9599e38d"
+      },
+      {
+        "path": "project/examples/api-retention/solution.html",
+        "sha256": "d0c122a616cbbd4466148381f9eac23e4c59aab35d69b6bd77486008b66590c1"
+      },
+      {
+        "path": "project/examples/api-retention/starter.html",
+        "sha256": "56ef6fdc7fb1892afa6a4754fc0af6792eb0f6268b6fe865db6dc70616e0072e"
+      },
+      {
+        "path": "project/examples/enquiry/solution.html",
+        "sha256": "cea621d91e2f0f67f5828f3efedc02309bd4db4e0914bbd54549eef9ff265b04"
+      },
+      {
+        "path": "project/examples/enquiry/starter.html",
+        "sha256": "dd5e3b9e197b1e72d61f42d04fce290c623451a454e7fa288c409683ddb8b70b"
+      },
+      {
+        "path": "project/examples/focus-regression/solution.html",
+        "sha256": "ba2908fea2583584d81372660f7b8b6cfcd74f692389870f181459ca466734db"
+      },
+      {
+        "path": "project/examples/focus-regression/starter.html",
+        "sha256": "59cf0b80bb02e1c69faa4330795cb225baec1908ffb3f1c7c31678c3c4098844"
+      },
+      {
+        "path": "project/examples/index.html",
+        "sha256": "5d4f4a68cd1e8740329286c0659d46d07d80a1f53954da7726ebb2ed9085aff3"
+      },
+      {
+        "path": "project/examples/navigation/contact.html",
+        "sha256": "c9b39aced10cf4c21fc4cfc25dab0d19911f2897624f55c8d30c4ce3659e9e38"
+      },
+      {
+        "path": "project/examples/navigation/services.html",
+        "sha256": "610a8e885ebd7951f86f53800b73f593a0085fb967dda63e1d0aa8fbcb3bc67f"
+      },
+      {
+        "path": "project/examples/navigation/solution.html",
+        "sha256": "a7f9fd762e75912f619b01ccdf40cbf1a895dead0b3b50ff34613ed086fe7869"
+      },
+      {
+        "path": "project/examples/navigation/starter.html",
+        "sha256": "b1dcf3e6138b7115be0cb821e69388e70a2ad564c48950445eb8a746467c6aef"
+      },
+      {
+        "path": "project/examples/navigation/style.css",
+        "sha256": "ae70617d20f56c1380e29ed6072c9c954f2c91ecd50e1a7c0dd231f57b3ed4b3"
+      },
+      {
+        "path": "project/examples/overflow/solution.html",
+        "sha256": "2b3b7f5af72eb3468cd7bac0e011b2e2ae6457b5b21eba77dc057a48ad901a7e"
+      },
+      {
+        "path": "project/examples/overflow/starter.html",
+        "sha256": "2de9c00367f370f4a072ece94acdbafa2c691a1b7d454f9267448c0d1878102a"
+      },
+      {
+        "path": "project/examples/quote-boundary/estimator.test.mjs",
+        "sha256": "787f5c1a70f99c33b16cbde06a4b2ef908fcbc563c31d7e92a0df784bfa8b940"
+      },
+      {
+        "path": "project/examples/quote-boundary/solution.mjs",
+        "sha256": "ecf5412ca3952cb598f734c0fb31b21c9a5cf2b84e37def8b9231b96610141d0"
+      },
+      {
+        "path": "project/examples/quote-boundary/starter.mjs",
+        "sha256": "847b238c4b1a222416a6174853e7f3a7ff028b74826d5b893bd35e07ac3d88c6"
+      },
+      {
+        "path": "project/examples/release-links/index.html",
+        "sha256": "c5536e8f25e1751f80eef7c3b5918816e17b950c0d8c800d832f7abe020b091b"
+      },
+      {
+        "path": "project/examples/release-links/services.html",
+        "sha256": "cfba4a42f2e06eb736ce2360ed85f10e7cd3e4a3e413556da98435e18c669184"
+      },
+      {
+        "path": "project/examples/release-links/starter.html",
+        "sha256": "30cd9b8bfb846abab1799cc757a51b8c1e09a10bf99bd2e8c41d18d833d73391"
+      },
+      {
+        "path": "project/examples/try-quote.mjs",
+        "sha256": "c8a9ff3701c61a5b20022ff23e6eb757fdfa20090391c5eb192687561e2d6bfa"
+      },
+      {
+        "path": "project/package-lock.json",
+        "sha256": "b60f393ad77e90c83f808fadcf4c7f6f4776246f5ad83154280ae80852893917"
+      },
+      {
+        "path": "project/package.json",
+        "sha256": "0e7192b87d61ab816d72720bd1eff49c3ac2cf0bc4a3195f2f5e502263bdd9c3"
+      },
+      {
+        "path": "project/server.mjs",
+        "sha256": "eb6a5c56825f326669d206b05c6487441bdb1d7d0fba418c3f9900ff9b9234bd"
+      },
+      {
+        "path": "project/site/about.html",
+        "sha256": "82cedd80880ca77ed15b15c9aeeaf24258e7a1cc45fde3d9a519b27549d22969"
+      },
+      {
+        "path": "project/site/assets/garden.svg",
+        "sha256": "59734fef83aab8036ef700aa138d0c259ff2e2d1295038926fd0dbe7d627655d"
+      },
+      {
+        "path": "project/site/assets/styles.css",
+        "sha256": "5fb94112f771e186c777ae6223a493c739315f12bf004c4919fc12018e1ab53f"
+      },
+      {
+        "path": "project/site/contact.html",
+        "sha256": "920a242053bc3a7131e2c97704b1d215f98183f6184c20485c212f7e05872f6f"
+      },
+      {
+        "path": "project/site/data/services.json",
+        "sha256": "ffcaeee0c7cf506eb141b448a4642c086f572eaffa61a561abb71a40a28086a5"
+      },
+      {
+        "path": "project/site/index.html",
+        "sha256": "5e4cb0cf53325e1904af3dfd7eb20594ba6717eee27c2db3c773a8d4b9579e5e"
+      },
+      {
+        "path": "project/site/js/catalogue.mjs",
+        "sha256": "54220066c186a9e619e81dc9e812af06c8c8f2654cf582e8b6f4c793c6d064c6"
+      },
+      {
+        "path": "project/site/js/enquiry.mjs",
+        "sha256": "e2cc91662a97ee1199d9937b7ee20b9525f4ca2718de63cc552577b79c472f51"
+      },
+      {
+        "path": "project/site/js/quote.mjs",
+        "sha256": "a904820e1657ffe48aeb0f3b6369c61c962b0680cf31f67da4ada5886f2ad60d"
+      },
+      {
+        "path": "project/site/js/services.mjs",
+        "sha256": "d2a544a768b1be739318b382163bb321d640995ddb9e055230effb9a822da4ed"
+      },
+      {
+        "path": "project/site/js/site.mjs",
+        "sha256": "2ebd7db6ebeddb4ac9d2f90e4f3c5f6a5b8cbd118cec75d7d417d85c191f1886"
+      },
+      {
+        "path": "project/site/services.html",
+        "sha256": "8fef05d0e6125e8f97b7d508b9128f216353040f7eb60b3e571eb59c39d99fbd"
+      },
+      {
+        "path": "project/tests/browser.mjs",
+        "sha256": "a38fde5a151a2690e24471cad039d7d810dd49880e52edf68ab6da0c9dfef2bf"
+      },
+      {
+        "path": "project/tests/core.test.mjs",
+        "sha256": "c754128d4a685eb513d6ea28571530c1b8bb39a6ea1f1d89d43eff9ceaacdf67"
+      },
+      {
+        "path": "project/tests/materials.test.mjs",
+        "sha256": "9c24e889d3ced9838dbf76ded2c2ccef1076da30d8ac274010a98020fd8a33ec"
+      }
+    ]
+  },
+  "unreconciledIndependentLessons": [],
+  "independentLessonLinks": [
+    {
+      "path": "modules/05/lessons/20-values-and-control-flow/README.md",
+      "sha256": "e609dcc155134960086a33c57e4e13460652f9cf4b54a7f51af2b846e4e4026b"
+    },
+    {
+      "path": "modules/05/lessons/21-arrays-and-objects/README.md",
+      "sha256": "cebd2fd161a284ad3f049473630436c05d3127cab7fc8e0eeb6ec491d107d1bc"
+    },
+    {
+      "path": "modules/05/lessons/22-functions-and-modules/README.md",
+      "sha256": "d3093acd23949018ff56d587f81a9835e2e78e85050c3c86aa7ce45624a52e79"
+    },
+    {
+      "path": "modules/05/lessons/23-debugging/README.md",
+      "sha256": "afd4abcc226cca3aa7ab8f811eea649cdf667ff21f2b582ef7ac17aadcb5640c"
+    },
+    {
+      "path": "modules/06/lessons/26-events/README.md",
+      "sha256": "1dfc1d2928dc1f3d9a90e4fc131b5835cad79553ef1a17e19657427bdfcc0fae"
+    },
+    {
+      "path": "modules/06/lessons/27-dom-updates/README.md",
+      "sha256": "0bde41d315e3c6d6617b12b563b655508146189efe8953c17dcacf83069a2f6e"
+    },
+    {
+      "path": "modules/06/lessons/28-state-and-storage/README.md",
+      "sha256": "993ca0a6e91b11f3705f09a8dbc8a4ec6481eb9d3d28c9efa1788af93c7c657f"
+    },
+    {
+      "path": "modules/06/lessons/29-validation-behavior/README.md",
+      "sha256": "d2fd5e2a44f44346dfe2357470722c01ec46271e78ed2e7951230bc38077ae3e"
+    },
+    {
+      "path": "modules/06/lessons/30-guided-build-dom-and-persistent-preferences/README.md",
+      "sha256": "d0bfaaddb029175206962c3d90153bd58ee741e63542e7545076fcadcec06ea0"
+    },
+    {
+      "path": "modules/06/lessons/31-challenge-and-review-dom-and-persistent-preferences/README.md",
+      "sha256": "68925b23f2f4690765437401f743a0423cb70026a7f4385924f3d31b803c0e7e"
+    },
+    {
+      "path": "modules/07/lessons/32-fetch-and-asynchronous-flow/README.md",
+      "sha256": "9e8a1d4c4b61f06dd1adb2ebb8addf295b90961cdee534f14270a489aca8a705"
+    },
+    {
+      "path": "modules/07/lessons/33-loading-and-empty-states/README.md",
+      "sha256": "87732d371379796a514b8bb75bc2a2b57c6d5f103f41a2f65e23f48a86439ac2"
+    },
+    {
+      "path": "modules/07/lessons/34-failure-and-cancellation/README.md",
+      "sha256": "0c63da370720076a554f11d76f3340843133190c29edfa24484108385a28ecac"
+    },
+    {
+      "path": "modules/07/lessons/35-data-validation/README.md",
+      "sha256": "bf26f95dc950cbd2529b98d2e2b70b040cd0c31958e8ca8eba2fb5c15c013a81"
+    },
+    {
+      "path": "modules/08/lessons/39-accessibility-review/README.md",
+      "sha256": "e66d79d2d0505e732795521c8a224b86a1552763e73e59bf9a89320a27dd24cf"
+    },
+    {
+      "path": "modules/08/lessons/40-performance/README.md",
+      "sha256": "3bef1375957487166b95b6ff4dbf7333ba2d9e8affd503bcf78efb43e583eb7d"
+    },
+    {
+      "path": "modules/09/lessons/44-content-polish/README.md",
+      "sha256": "a04fd41a6c4c61bd6d7386f1fdaf9ff60a0f6014480169b84947dd83715cffcd"
+    },
+    {
+      "path": "modules/09/lessons/45-cross-browser-validation/README.md",
+      "sha256": "c47e97e2213691cb1cb277dc299c88f9d89d25155232b3e20c073109c154bfb9"
+    },
+    {
+      "path": "modules/09/lessons/46-regression-repair/README.md",
+      "sha256": "eb6a92d6da5224bd422379fb81b30afcadda8b601eb75e440b8f77bfc4dc76ae"
+    },
+    {
+      "path": "modules/09/lessons/47-handover/README.md",
+      "sha256": "9c947e0711f4a47d2ea764e72ba4f98edd87dcf4ae339fedf381535456af8d1f"
+    },
+    {
+      "path": "modules/09/lessons/48-guided-build-portfolio-capstone/README.md",
+      "sha256": "b295ff83bc91eef9997a9148d682d0eda43c2756aebc0c9bde4153ca5d48d9dd"
+    },
+    {
+      "path": "modules/09/lessons/49-challenge-and-review-portfolio-capstone/README.md",
+      "sha256": "f1b6656ae83163e7dd9d1eb479cfc490f3129a46f621bb28035c978446543af2"
+    },
+    {
+      "path": "modules/07/lessons/36-guided-build-api-driven-content/README.md",
+      "sha256": "e155856bf54aa77cbfe9471ad414ffc2fb7a808cd101f5af07da4820cce1b318"
+    },
+    {
+      "path": "modules/07/lessons/37-challenge-and-review-api-driven-content/README.md",
+      "sha256": "1a55933bc2e940247771a7ac7c1205e056e8decd990d82e6f1cda4a5d7d81ff1"
+    },
+    {
+      "path": "modules/08/lessons/38-unit-and-browser-checks/README.md",
+      "sha256": "6928e890d5d44a7db60129f67715822096092a714652fbafb29da0e0f1b59374"
+    },
+    {
+      "path": "modules/08/lessons/41-hosting-and-rollback/README.md",
+      "sha256": "e0d1a1f57093ae8443c6f4a1c6ba7bcbc6740179f811a3fca4135ad8fbfb00dc"
+    },
+    {
+      "path": "modules/08/lessons/42-guided-build-quality-and-deployment/README.md",
+      "sha256": "9c66472fa1dd7adb27de11ea4500a0d47b7103a136845411b16b36ac05874cf6"
+    },
+    {
+      "path": "modules/08/lessons/43-challenge-and-review-quality-and-deployment/README.md",
+      "sha256": "42c564dfb564d8b37f6ec8a4eac07df1244d0247633665e702f5e8cd8e081b50"
+    },
+    {
+      "path": "modules/01/lessons/01-course-introduction-and-landing-page-video/README.md",
+      "sha256": "dad8ac9cdce62a270600ed57cd155c624a1d6223f5660f49e9d196c1416d5ae6"
+    },
+    {
+      "path": "modules/02/lessons/02-request-and-response/README.md",
+      "sha256": "fd25c7ec33b3faab2a6e958551d07f22d1595769b353c8d4fec605657eb685ba"
+    },
+    {
+      "path": "modules/02/lessons/03-semantic-structure/README.md",
+      "sha256": "53e73a3bcb3dcdab4f45e3cb336cbfc06b566e4572b2c69da22dedefa841715e"
+    },
+    {
+      "path": "modules/02/lessons/04-links-and-media/README.md",
+      "sha256": "3f8fccbff61d17b01d25be7c1a2ea38fe43015ee832b628998ea2affc3d72b95"
+    },
+    {
+      "path": "modules/02/lessons/05-developer-tools/README.md",
+      "sha256": "32f38cb20631d3913ee9b49b833103db2ca2260075765a6446bcdaeac2143dd5"
+    },
+    {
+      "path": "modules/02/lessons/06-guided-build-web-foundations-and-semantic-html/README.md",
+      "sha256": "999a07e024cd41df4937c1b939dd7cd9233a0009b4768590fc5d0b89190ff7f8"
+    },
+    {
+      "path": "modules/02/lessons/07-challenge-and-review-web-foundations-and-semantic-html/README.md",
+      "sha256": "a2db08e5cc28ec2a3b45bec8e88af587b4eb433fb50d8aa3d4303edd4e26c96f"
+    },
+    {
+      "path": "modules/03/lessons/08-cascade-and-selectors/README.md",
+      "sha256": "699c7152559e3f24750ada4f7d99980b70f6a4f251fdd9694df90602025bacc5"
+    },
+    {
+      "path": "modules/03/lessons/09-box-model/README.md",
+      "sha256": "064a2e5daae95dc08bbeb9d4dd58963fbe4557ab6b31cf83dac2ed68c0ec2275"
+    },
+    {
+      "path": "modules/03/lessons/10-flexbox-and-grid/README.md",
+      "sha256": "d406c8f52672941a2d7b041ccd89d197363fded1f92efa8709081b5a9b8a28c9"
+    },
+    {
+      "path": "modules/03/lessons/11-responsive-design/README.md",
+      "sha256": "6cc9906504f08755803cdec27c930ea3d7bff592e681e0a6525181b9fe54598a"
+    },
+    {
+      "path": "modules/03/lessons/12-guided-build-css-and-responsive-layout/README.md",
+      "sha256": "7966b84ae76c6ef9e823b104c6100a5fcc899a2b64f9a28845d2f73275b47e0f"
+    },
+    {
+      "path": "modules/03/lessons/13-challenge-and-review-css-and-responsive-layout/README.md",
+      "sha256": "3e981a5bb8daa1d0f07189cd09c59bb8ea463faf33eb9311e772299387f69e4a"
+    },
+    {
+      "path": "modules/04/lessons/14-labels-and-instructions/README.md",
+      "sha256": "e27592e7b00fb1219bd464d359054f355d6d2d7162bb5993e2b655a824676563"
+    },
+    {
+      "path": "modules/04/lessons/15-keyboard-interaction/README.md",
+      "sha256": "edcda31f1adcab68b5b08efe1169cba0b5c0ac6ba008f0ca01b437a3ab173a42"
+    },
+    {
+      "path": "modules/04/lessons/16-form-semantics/README.md",
+      "sha256": "e25c2bc9488d59ce076b09af1a7f8ed6fab7695bcb2dd530c7e7b991853c58d4"
+    },
+    {
+      "path": "modules/04/lessons/17-inclusive-feedback/README.md",
+      "sha256": "f3cc95aa75c64bf45e7ba99952e406a945fc7da094bc94d6e7c10cb4c1d3c239"
+    },
+    {
+      "path": "modules/04/lessons/18-guided-build-accessible-interaction-and-forms/README.md",
+      "sha256": "71743aa0a24911c9cd9198dfc23ea79a8396c42bf2da71c1dca28220e371c1be"
+    },
+    {
+      "path": "modules/04/lessons/19-challenge-and-review-accessible-interaction-and-forms/README.md",
+      "sha256": "2da5e792a9f8779fcf34f1d860868379960a1c3078b8e10a04c574f08bda2a67"
+    },
+    {
+      "path": "modules/05/lessons/24-guided-build-javascript-fundamentals/README.md",
+      "sha256": "8a2350331b71ce732f1c565f59352186b302bc043245e1452d2666f870cf4759"
+    },
+    {
+      "path": "modules/05/lessons/25-challenge-and-review-javascript-fundamentals/README.md",
+      "sha256": "80e7d0a89559aa417912b85ac56e25a8044c76120cb010ff71f3669782e2bd92"
+    }
+  ],
+  "courseEntry": {
+    "path": "README.md",
+    "sha256": "100b8c438145f538883945af1dc7bf2aada34a1a278acbefc5bf5914eb3846a7",
+    "kind": "course entry and complete lesson-companion setup index; integrated reference is optional"
+  }
+}

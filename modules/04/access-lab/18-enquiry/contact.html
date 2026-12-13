@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Cedar Lane Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner shell">
+      <a class="site-brand" href="index.html">Cedar Lane Studio</a>
+      <details class="site-menu">
+        <summary>Menu</summary>
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html" aria-current="page">Enquire</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main>
+    <header class="page-intro shell">
+      <h1>Contact</h1>
+      <p>Start a conversation about your space.</p>
+    </header>
+    <div class="page-content shell">
+      <p>Tell us what you are planning and what you would like to achieve.</p>
+      <p>We can begin by discussing the kind of support your project needs.</p>
+    </div>
+    <div class="page-content shell">
+      <p>Tell us what you need, and we can discuss the next step.</p>
+      <form class="enquiry-form" action="/enquiries" method="post">
+        <p>All fields are required. Please don't include payment information.</p>
+
+        <label for="enquiry-name">Your name (required)</label>
+        <input id="enquiry-name" name="name" type="text" autocomplete="name" required>
+
+        <label for="enquiry-email">Email address (required)</label>
+        <input id="enquiry-email" name="email" type="email" autocomplete="email" required aria-describedby="email-help">
+        <p id="email-help">We'll use this address to reply about your enquiry.</p>
+
+        <label for="enquiry-service">Service needed (required)</label>
+        <select id="enquiry-service" name="service" required>
+          <option value="">Choose a service</option>
+          <option value="consultation">Consultation</option>
+          <option value="maintenance">Maintenance</option>
+          <option value="other">Other service</option>
+        </select>
+
+        <label for="enquiry-details">Tell us about your enquiry (required)</label>
+        <textarea id="enquiry-details" name="details" rows="6" required aria-describedby="details-help"></textarea>
+        <p id="details-help">Briefly describe what you need and where the work would take place.</p>
+
+        <button type="submit">Send enquiry</button>
+        <p>This local draft does not deliver enquiries yet.</p>
+      </form>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="shell"><p>Cedar Lane Studio</p></div></footer>
+</body>
+</html>

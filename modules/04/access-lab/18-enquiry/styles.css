@@ -1,0 +1,239 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #17313b;
+  background: #f7f9f7;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: #075a43;
+  text-underline-offset: 0.18em;
+}
+
+h1, h2, h3 {
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 1.6rem + 3vw, 4rem);
+}
+
+h2 {
+  font-size: clamp(1.45rem, 1.2rem + 1vw, 2rem);
+}
+
+.shell {
+  width: min(calc(100% - 2rem), 72rem);
+  margin-inline: auto;
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #d4dfd9;
+}
+
+.site-header__inner {
+  display: grid;
+  gap: 1rem;
+  padding-block: 1rem;
+}
+
+.site-brand {
+  width: fit-content;
+  color: #17313b;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  display: inline-block;
+  padding-block: 0.4rem;
+}
+
+.hero {
+  display: grid;
+  gap: 1.5rem;
+  padding-block: 3rem;
+}
+
+.hero__heading {
+  display: grid;
+  justify-items: start;
+  gap: 1.25rem;
+}
+
+.hero__heading h1,
+.hero__summary {
+  margin: 0;
+}
+
+.hero__summary {
+  max-width: 40rem;
+  font-size: 1.125rem;
+}
+
+.primary-link {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.4rem;
+  background: #075a43;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.primary-link:hover {
+  text-decoration: underline;
+}
+
+.page-intro {
+  padding-block: 3rem 1rem;
+}
+
+.page-intro > * {
+  max-width: 44rem;
+}
+
+.page-intro > * + * {
+  margin-block-start: 1rem;
+}
+
+.page-content {
+  padding-block: 1rem 3rem;
+}
+
+.page-content > * {
+  max-width: 45rem;
+}
+
+.page-content > * + * {
+  margin-block-start: 1rem;
+}
+
+.services {
+  padding-block: 1rem 3rem;
+}
+
+.services > h2 {
+  margin-block: 0 1.25rem;
+}
+
+.card-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.service-card {
+  padding: 1.5rem;
+  border: 1px solid #d4dfd9;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.service-card > * + * {
+  margin-block-start: 0.75rem;
+}
+
+.site-footer {
+  padding-block: 1.5rem;
+  border-top: 1px solid #d4dfd9;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (min-width: 42em) {
+  .site-header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero {
+    padding-block: 4rem;
+  }
+}
+
+@media (min-width: 72em) {
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+    align-items: center;
+  }
+}
+
+.site-menu summary {
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.site-menu ul {
+  list-style: none;
+  margin: 0.5rem 0;
+  padding: 0;
+}
+
+.site-menu a {
+  display: block;
+  padding: 0.5rem;
+}
+
+.enquiry-form {
+  max-width: 38rem;
+}
+
+.enquiry-form label {
+  display: block;
+  margin-top: 1.25rem;
+  font-weight: 600;
+}
+
+.enquiry-form input,
+.enquiry-form select,
+.enquiry-form textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.75rem;
+}
+
+.enquiry-form button {
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.25rem;
+}
+
+.site-menu summary:focus-visible,
+.site-menu a:focus-visible,
+.enquiry-form :focus-visible {
+  outline: 3px solid #174b8a;
+  outline-offset: 3px;
+}

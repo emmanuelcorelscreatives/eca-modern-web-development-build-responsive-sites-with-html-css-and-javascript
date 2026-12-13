@@ -1,0 +1,23 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 27: DOM updates
+Resource: local-server-commands
+Purpose: Commands for serving and opening the demonstration locally.
+
+macOS or Linux
+
+cd dom-update-demo
+python3 -m http.server 5500
+
+Windows PowerShell
+
+cd dom-update-demo
+py -m http.server 5500
+
+Open in a browser
+
+http://localhost:5500
+
+Stop the server
+
+Ctrl+C
+
+Verified course plan date: 2026-11-03

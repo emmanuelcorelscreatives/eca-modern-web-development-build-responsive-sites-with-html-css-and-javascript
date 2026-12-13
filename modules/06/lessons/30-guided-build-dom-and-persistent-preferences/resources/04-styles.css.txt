@@ -1,0 +1,9 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 30: Guided build: DOM and persistent preferences
+Resource: styles.css
+Purpose: The small rule needed when existing list-item display styles would otherwise override the hidden state; retain the project’s other styles.
+
+[hidden] {
+  display: none !important;
+}
+
+Verified course plan date: 2026-11-03

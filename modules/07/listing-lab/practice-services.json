@@ -1,0 +1,5 @@
+{
+  "services": [
+    { "id": "local-review", "name": "Site review (local JSON)", "summary": "Synthetic response served by this preview." }
+  ]
+}

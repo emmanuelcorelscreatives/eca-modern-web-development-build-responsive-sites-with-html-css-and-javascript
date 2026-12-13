@@ -1,0 +1,77 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 40: Performance
+Resource: Measured Page Load Worksheet
+Purpose: Record repeatable load conditions, identify one evidence-backed performance issue, and compare the result after one targeted change.
+
+MEASURED PAGE LOAD WORKSHEET
+
+TEST CONDITIONS
+Page address:
+Page or journey tested:
+Browser and version:
+Viewport width and height:
+Network condition:
+Cache enabled or disabled:
+Preserve log enabled or disabled:
+Other tabs, downloads, or extensions that may affect the run:
+
+BASELINE NETWORK CAPTURE
+Request count:
+Transferred total:
+Resource total:
+Largest image request:
+Largest image transferred size:
+Where that image appears on the page:
+Does its transfer cost appear reasonable for its role? Why or why not?
+Repeated or potentially unnecessary request:
+Complete request address:
+Initiator:
+Reason it appears necessary or unnecessary:
+
+BASELINE LAYOUT CAPTURE
+Was a layout-shift marker recorded? Yes / No
+Shift timing:
+Affected element or region:
+Potential culprit shown by DevTools:
+What visibly moved in the screenshot sequence?
+
+SELECT ONE ISSUE
+Issue type: Image weight / Layout stability / Unnecessary request
+Measured evidence:
+Likely cause:
+Targeted change:
+Signal expected to improve:
+Signal expected to remain approximately unchanged:
+
+COMPARISON RUN
+Were the page, viewport, connection, and cache conditions unchanged? Yes / No
+Comparison request count:
+Comparison transferred total:
+Comparison resource total:
+Comparison largest-image size:
+Comparison layout-shift observation:
+Comparison request-activity observation:
+
+CONCLUSION
+Did the expected signal improve? Yes / No
+What evidence supports the conclusion?
+Did another issue remain for a separate measured change?
+
+QUICK PROCEDURE
+1. Open the page and Chrome DevTools.
+2. Select "Network".
+3. Clear the Requests table.
+4. Leave "Preserve log" unchecked.
+5. Check "Disable cache".
+6. Choose one repeatable throttling setting, such as "Slow 4G".
+7. Reload once and wait for activity to stop.
+8. Record the request count, transferred total, and resource total.
+9. Select "Img" and sort by "Size" to inspect image weight.
+10. Return to "All" and inspect "Initiator" for repeated requests.
+11. Select "Performance" and use "Record and reload".
+12. Inspect the "Layout shifts" track and screenshot sequence.
+13. Connect one measured signal to a specific resource or element.
+14. Make one targeted change.
+15. Repeat the same capture under the same conditions.
+16. Compare the signal related to the change and record the result.
+
+Verified course plan date: 2026-11-03

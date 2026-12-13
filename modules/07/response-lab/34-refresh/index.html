@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services</title>
+  <style>
+    body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem; font: 1rem/1.5 system-ui, sans-serif; }
+    #controls { display: flex; flex-wrap: wrap; gap: .5rem; }
+    button { padding: .5rem .75rem; font: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Services</h1>
+    <div id="controls">
+      <button type="button" data-case="normal">Load services</button>
+      <button type="button" data-case="empty">Empty result</button>
+      <button type="button" data-case="http">HTTP 503</button>
+      <button type="button" data-case="slow">Slow result</button>
+      <button type="button" data-case="slow-http">Slow HTTP 503</button>
+    </div>
+    <p id="status" role="status">Choose a view to load services.</p>
+    <ul id="services"></ul>
+  </main>
+  <script>
+    const controls = document.querySelector('#controls');
+    const status = document.querySelector('#status');
+    const list = document.querySelector('#services');
+    let activeController = null;
+    let newestRequest = 0;
+    let lastResult = 'none';
+
+    async function loadServices(kind) {
+      const requestId = ++newestRequest;
+      activeController?.abort();
+      const controller = new AbortController();
+      activeController = controller;
+      status.textContent = lastResult === 'list'
+        ? 'Loading services. Showing the last loaded list until this finishes.'
+        : 'Loading services.';
+
+      try {
+        const response = await fetch(`/services?case=${encodeURIComponent(kind)}`, {
+          signal: controller.signal
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const services = await response.json();
+        if (requestId !== newestRequest) return;
+
+        const nodes = services.map(({ name }) => {
+          const item = document.createElement('li');
+          item.textContent = name;
+          return item;
+        });
+        list.replaceChildren(...nodes);
+        lastResult = services.length ? 'list' : 'empty';
+        status.textContent = services.length
+          ? 'Services updated.'
+          : 'No services available.';
+      } catch (error) {
+        if (requestId !== newestRequest || controller.signal.aborted) return;
+        status.textContent = lastResult === 'list'
+          ? 'Could not refresh services. Showing the last loaded list. Try again.'
+          : lastResult === 'empty'
+            ? 'Could not refresh services. The last result was empty. Try again.'
+            : 'Could not load services. Try again.';
+      } finally {
+        if (requestId === newestRequest) activeController = null;
+      }
+    }
+
+    controls.addEventListener('click', (event) => {
+      const button = event.target.closest('button[data-case]');
+      if (!button || !controls.contains(button)) return;
+      loadServices(button.dataset.case);
+    });
+  </script>
+</body>
+</html>

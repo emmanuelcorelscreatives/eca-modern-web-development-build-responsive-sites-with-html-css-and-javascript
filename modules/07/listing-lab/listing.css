@@ -1,0 +1,11 @@
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+.service-card {
+  border: 1px solid currentColor;
+  padding: 1rem;
+}

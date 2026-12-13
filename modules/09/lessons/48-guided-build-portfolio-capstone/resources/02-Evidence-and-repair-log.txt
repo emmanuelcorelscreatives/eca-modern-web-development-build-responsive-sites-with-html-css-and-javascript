@@ -1,0 +1,23 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 48: Guided build: Portfolio capstone
+Resource: Evidence and repair log
+Purpose: Record representative checks without confusing expected behavior, observed behavior, and simulation.
+
+Use one row per execution. Keep failed runs and their retests as separate rows.
+
+Date/time | Commit | Environment and address | Feature | Input/action | Expected | Observed | Status: passed, failed, pending, or not run | Evidence location | Data source: live, fixture, or not applicable
+
+Suggested rows to complete from actual executions:
+- Estimator: ordinary input and expected calculation.
+- Estimator: boundary or invalid input and expected handling.
+- Preference: choose non-sensitive value, refresh, inspect restored state.
+- Enquiry: invalid email; inspect text feedback and retained fields.
+- Enquiry: valid sample values; distinguish displayed confirmation from confirmed delivery.
+- Listings: load and filter; identify actual data source.
+- Listings: Chrome DevTools offline simulation after page load; inspect actual failure or fallback behavior.
+- Navigation: observed failed link; record requested address and actual page.
+- Navigation retest: changed file, commit, actual local result, and actual deployed result.
+
+Repair record: [symptom] → [file and change] → [local retest record] → [deployed retest record].
+Evidence files: save only captures you actually take; identify the page, version, and condition in the log. Do not include real customer data, credentials, or private configuration.
+
+Verified course plan date: 2026-11-03

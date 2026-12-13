@@ -1,0 +1,11 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 37: Challenge and review: API-driven content
+Resource: local-run-commands
+Purpose: Start a local server for the supplied practice file.
+
+From the directory containing services-review.html:
+macOS or Linux: python3 -m http.server 8000
+Windows, when the Python launcher is installed: py -m http.server 8000
+Open in the browser: http://localhost:8000/services-review.html?fixtures=1
+The query parameter enables in-file response fixtures. Without it, the example attempts its placeholder /api/services path; substitute the actual project endpoint before using that path for a live review.
+
+Verified course plan date: 2026-11-03

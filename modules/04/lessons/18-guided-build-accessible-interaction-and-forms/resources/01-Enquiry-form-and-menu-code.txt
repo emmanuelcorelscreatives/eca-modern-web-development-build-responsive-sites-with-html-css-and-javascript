@@ -1,0 +1,96 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 18: Guided build: Accessible interaction and forms
+Resource: Enquiry form and menu code
+Purpose: Copyable navigation, form, and styling from the demonstrated build.
+
+Replace the existing header navigation on each page; retain the surrounding header. This is the contact.html version. In index.html, move aria-current="page" to Home. In services.html, move it to Services.
+
+<details class="site-menu">
+  <summary>Menu</summary>
+  <nav aria-label="Primary">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" aria-current="page">Enquire</a></li>
+    </ul>
+  </nav>
+</details>
+
+Place this content beneath the enquiry heading inside the existing main area of contact.html. Replace example service choices with the site's real choices.
+
+<p>Tell us what you need, and we can discuss the next step.</p>
+<form class="enquiry-form" action="/enquiries" method="post">
+  <p>All fields are required. Please don't include payment information.</p>
+
+  <label for="enquiry-name">Your name (required)</label>
+  <input id="enquiry-name" name="name" type="text" autocomplete="name" required>
+
+  <label for="enquiry-email">Email address (required)</label>
+  <input id="enquiry-email" name="email" type="email" autocomplete="email" required aria-describedby="email-help">
+  <p id="email-help">We'll use this address to reply about your enquiry.</p>
+
+  <label for="enquiry-service">Service needed (required)</label>
+  <select id="enquiry-service" name="service" required>
+    <option value="">Choose a service</option>
+    <option value="consultation">Consultation</option>
+    <option value="maintenance">Maintenance</option>
+    <option value="other">Other service</option>
+  </select>
+
+  <label for="enquiry-details">Tell us about your enquiry (required)</label>
+  <textarea id="enquiry-details" name="details" rows="6" required aria-describedby="details-help"></textarea>
+  <p id="details-help">Briefly describe what you need and where the work would take place.</p>
+
+  <button type="submit">Send enquiry</button>
+  <p>This local draft does not deliver enquiries yet.</p>
+</form>
+
+Append to styles.css:
+
+.site-menu summary {
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.site-menu ul {
+  list-style: none;
+  margin: 0.5rem 0;
+  padding: 0;
+}
+
+.site-menu a {
+  display: block;
+  padding: 0.5rem;
+}
+
+.enquiry-form {
+  max-width: 38rem;
+}
+
+.enquiry-form label {
+  display: block;
+  margin-top: 1.25rem;
+  font-weight: 600;
+}
+
+.enquiry-form input,
+.enquiry-form select,
+.enquiry-form textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.75rem;
+}
+
+.enquiry-form button {
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.25rem;
+}
+
+.site-menu summary:focus-visible,
+.site-menu a:focus-visible,
+.enquiry-form :focus-visible {
+  outline: 3px solid #174b8a;
+  outline-offset: 3px;
+}
+
+Verified course plan date: 2026-11-03

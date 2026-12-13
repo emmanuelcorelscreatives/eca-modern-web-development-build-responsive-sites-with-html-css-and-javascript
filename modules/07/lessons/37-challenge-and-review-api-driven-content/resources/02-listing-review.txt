@@ -1,0 +1,39 @@
+Modern Web Development: Build Responsive Sites with HTML, CSS and JavaScript — Lesson 37: Challenge and review: API-driven content
+Resource: listing-review.txt
+Purpose: Record an expected state, a before-repair observation, and an after-repair observation for each supplied response.
+
+For each attempt, write what you saw while the request was pending and what remained after it settled. Source for this exercise: fixture simulation, not a live service.
+
+Slow response
+Expected: Existing services remain readable during the delay; status reports progress; healthy replacement appears afterward.
+Observed before repair, during:
+Observed before repair, after:
+Observed after repair, during:
+Observed after repair, after:
+Source: fixture simulation
+
+Malformed response: valid JSON containing a service with name: null
+Expected: Reject the replacement; retain the last good list; report the failed update.
+Observed before repair:
+Observed after repair:
+Source: fixture simulation
+
+Failed response: simulated server-error status
+Expected: Retain the last good list; report the failed update; allow another attempt.
+Observed before repair:
+Observed after repair:
+Source: fixture simulation
+
+Healthy response following a failure
+Expected: Accept the suitable replacement and display its service.
+Observed after repair:
+Source: fixture simulation
+
+Failed response following that healthy replacement
+Expected: Retain the newly displayed service, not an older sample list.
+Observed after repair:
+Source: fixture simulation
+
+If you also review your project against a real service, record that attempt on a separate line marked live response. Record only states you actually observed.
+
+Verified course plan date: 2026-11-03
